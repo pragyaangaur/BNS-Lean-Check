@@ -56,7 +56,7 @@ def main():
            f"namespace IndiaCode.{mod}\n"]
     for num, v in secs.items():
         s = v["sec"]
-        body = ",\n    ".join(lpath(p) for p in v["paths"])
+        body = ",\n    ".join(f"⟨{lpath(p['path'])}, {lstr(p['kind'])}, {lstr(p['text'])}⟩" for p in s["provisions"])
         out.append(f"/-- Section {num}. {s['heading']} -/\ndef {ident(num)} : Sec := ⟨{lstr(num)}, {lstr(s['heading'])}, {lstr(s['chapter'] or '')},\n  [{body}]⟩\n")
     out.append("set_option maxRecDepth 100000 in")
     out.append(f"def act : List Sec := [{', '.join(ident(n) for n in secs)}]\n")

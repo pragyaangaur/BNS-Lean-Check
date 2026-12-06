@@ -1,22 +1,34 @@
 /-!
 # Basic structure of an Act
 
-A section is its number, heading, chapter and the list of provision paths found in it.
-A path is a list of labels such as `["2", "b", "i"]` for sub-section (2), clause (b),
-sub-clause (i), or `["1", "proviso2"]` for the second proviso to sub-section (1).
+A section is its number, heading, chapter and its provisions in order. Each provision
+keeps its path, its kind and its exact text. A path is a list of labels such as
+`["2", "b", "i"]` for sub-section (2), clause (b), sub-clause (i), or `["1", "proviso2"]`
+for the second proviso to sub-section (1).
 
 A cross-reference resolves when its target path is a prefix of some provision path in
 the target section. Generated files state one theorem per reference, so the Lean kernel
 checks every reference the parser found.
+
+A punishment rule is one "shall be punished with ..." clause turned into typed fields,
+next to the exact clause text. Terms are in months. Severity puts every punishment on
+one scale: a term in months, then life, then life for the remainder of natural life,
+then death.
 -/
 
 namespace IndiaCode
+
+structure Prov where
+  path : List String
+  kind : String
+  text : String
+  deriving Repr
 
 structure Sec where
   num : String
   heading : String
   chapter : String
-  paths : List (List String)
+  provs : List Prov
   deriving Repr
 
 /-- `p` is a prefix of `q`. -/
@@ -28,6 +40,56 @@ def isPrefix : List String → List String → Bool
 /-- The target path (labels below the section number) exists in the section.
 The empty path is the section itself. -/
 def Sec.has (s : Sec) (p : List String) : Bool :=
-  p.isEmpty || s.paths.any (isPrefix p)
+  p.isEmpty || s.provs.any (fun q => isPrefix p q.path)
+
+inductive Fine where
+  | none | optional | mandatory
+  deriving Repr, DecidableEq
+
+structure Rule where
+  section_ : String
+  path : List String
+  text : String
+  death : Bool
+  life : Bool
+  lifeNatural : Bool
+  imprisonment : String
+  minMonths : Option Nat
+  maxMonths : Option Nat
+  fine : Fine
+  fineMin : Option Nat
+  fineMax : Option Nat
+  communityService : Bool
+  /-- The clause points to another punishment ("in the same manner as ...") instead of stating one. -/
+  relative : Bool
+  /-- The clause offers a fine on its own as an alternative ("or with fine"). -/
+  fineAlone : Bool
+  deriving Repr
+
+def Rule.severity (r : Rule) : Nat :=
+  if r.death then 100002
+  else if r.lifeNatural then 100001
+  else if r.life then 100000
+  else r.maxMonths.getD 0
+
+/-- A stated minimum term is no longer than the stated maximum (or life). -/
+def Rule.minLeMax (r : Rule) : Bool :=
+  match r.minMonths with
+  | none => true
+  | some m => decide (m ≤ r.severity)
+
+/-- A minimum fine is no larger than a maximum fine. -/
+def Rule.fineBounds (r : Rule) : Bool :=
+  match r.fineMin, r.fineMax with
+  | some a, some b => decide (a ≤ b)
+  | _, _ => true
+
+/-- A mandatory minimum term is not undercut by a fine-alone alternative. -/
+def Rule.minimumBinds (r : Rule) : Bool :=
+  r.minMonths.isNone || !r.fineAlone
+
+/-- The highest severity among a list of rules (for a provision with several clauses). -/
+def maxSeverity (rs : List Rule) : Nat :=
+  rs.foldl (fun a r => max a r.severity) 0
 
 end IndiaCode
