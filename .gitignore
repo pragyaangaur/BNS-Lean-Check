@@ -1,0 +1,10 @@
+# Private notes, never published
+AGENTS.md
+HANDOFF.md
+
+# Source pages and PDFs stay local
+sources/
+
+# Lean build output
+lean/.lake/
+.DS_Store
