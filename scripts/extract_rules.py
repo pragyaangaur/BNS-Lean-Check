@@ -53,7 +53,7 @@ def months(n, unit):
 
 
 TERM = re.compile(r"(" + NUMWORD + r")\s*(years?|months?|days?)", re.I)
-CLAUSE = re.compile(r"(shall\s+(?:also\s+)?be\s+(?:punished|punishable)|be punished)(.*?)(?=(?:;\s*and\s+(?:shall\s+)?be punished)|(?:\s+and\s+in\s+case\s+of\s+(?:a\s+)?second)|(?:\.\s|\.$)|$)", re.I | re.S)
+CLAUSE = re.compile(r"(shall\s+(?:also\s+)?be\s+(?:punished|punishable)|be punished|be liable to a penalty)(.*?)(?=(?:;\s*and\s+(?:shall\s+)?be punished)|(?:\s+and\s+in\s+case\s+of\s+(?:a\s+)?second)|(?:\.\s|\.$)|$)", re.I | re.S)
 
 
 def parse_clause(c):
@@ -82,6 +82,9 @@ def parse_clause(c):
     if r["min_months"] is not None and r["max_months"] is None and not r["life"]:
         # "not less than seven years" with no stated upper limit
         r["max_months"] = r["min_months"]
+    pm = re.search(r"penalty\s+not\s+exceeding\s+(" + NUMWORD + r")\s*rupees", c, re.I)
+    if pm:
+        r["fine"], r["fine_max"], r["relative"] = "mandatory", words_to_int(pm.group(1)), False
     if "fine" in low:
         if re.search(r"(shall\s+also\s+be\s+liable\s+to\s+fine|and\s+(?:with|shall\s+also\s+be\s+liable\s+to)\s+fine|and\s+fine)", low):
             r["fine"] = "mandatory"
