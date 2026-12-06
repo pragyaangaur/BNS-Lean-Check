@@ -90,12 +90,26 @@ def classify(label, prev_clause):
     return "clause"
 
 
+REFWORD = re.compile(r"(?:clauses?|sub-clauses?|sections?|sub-sections?|items?|paragraphs?|and|or|of|to|,)\s*$", re.I)
+
+
 def split_runins(text):
     parts = RUNIN.split(text)
     out = []
     for p in parts:
         out.extend(SPLIT_NEXT.split(p))
-    return [p.strip() for p in out if p.strip()]
+    # Also split a run-in list glued to its stem, as in "done(a) an illegal act" or "(6) (a) The".
+    res = []
+    for p in out:
+        cut = [0]
+        for m in re.finditer(r"\((?:a|i)\)\s", p):
+            if m.start() == 0 or REFWORD.search(p[:m.start()]):
+                continue
+            if re.match(r"^\(\d+[A-Z]?\)\s*$", p[:m.start()]) or re.search(r"[A-Za-z,\-:]\s?$", p[:m.start()]):
+                cut.append(m.start())
+        cut.append(len(p))
+        res.extend(p[a:b] for a, b in zip(cut, cut[1:]))
+    return [p.strip() for p in res if p.strip()]
 
 
 def parse(path):
@@ -137,13 +151,26 @@ def parse(path):
 
 
 def build_tree(s):
-    """Assign each block a path like ['2', 'b', 'i'] or ['2', 'proviso1'] or ['explanation2']."""
+    """Assign each block a path like ['2', 'b', 'i'] or ['2', 'proviso1'] or ['2', 'explanation2'].
+    Lettered Illustrations get paths like ['3', 'illustration', 'a'] and kind 'illustration'."""
     provs = []
     sub = clause = subclause = None
     prov_n = {}
+    last_clause = {}  # parent tuple -> last clause letter seen under it
+    in_illus = False
     for blk in s["blocks"]:
         m = LEAD.match(blk)
-        kind = None
+        if re.match(r"^Illustrations?\b", blk):
+            in_illus = True
+            provs.append({"path": ([sub] if sub else []) + ["illustration"], "kind": "illustration", "text": blk})
+            continue
+        if m and in_illus and re.fullmatch(r"[a-z]{1,2}", m.group(1)) and classify(m.group(1), None) != "sub":
+            provs.append({"path": ([sub] if sub else []) + ["illustration", m.group(1)], "kind": "illustration", "text": blk})
+            continue
+        if in_illus and not m and not re.match(r"^(Provided|Explanation)\b", blk):
+            provs.append({"path": ([sub] if sub else []) + ["illustration"], "kind": "illustration", "text": blk})
+            continue
+        in_illus = False
         if m:
             label = m.group(1)
             level = classify(label, clause)
@@ -151,7 +178,11 @@ def build_tree(s):
                 sub, clause, subclause = label, None, None
                 path = [sub]
             elif level == "clause":
+                prev = chr(ord(label[0]) - 1) if len(label) == 1 and label != "a" else None
+                if prev and sub and last_clause.get((sub,)) != prev and last_clause.get(()) == prev:
+                    sub = None  # an outer list resumes after a nested numbered list
                 clause, subclause = label, None
+                last_clause[(sub,) if sub else ()] = label
                 path = ([sub] if sub else []) + [clause]
             else:
                 subclause = label
@@ -169,9 +200,6 @@ def build_tree(s):
             path = ([sub] if sub else []) + ["explanation" + n]
             kind = "explanation"
             clause = subclause = None
-        elif re.match(r"^Illustrations?\b", blk) or re.match(r"^\([a-z]\) [A-Z]\b", blk):
-            path = ["illustration"]
-            kind = "illustration"
         else:
             path = ([sub] if sub else []) + ([clause] if clause else []) + ([subclause] if subclause else [])
             kind = "text"
