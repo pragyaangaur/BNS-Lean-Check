@@ -1,0 +1,126 @@
+[
+ {
+  "check": "minimumBinds",
+  "section": "320",
+  "path": [],
+  "text": "Whoever dishonestly or fraudulently removes, conceals or delivers to any person, or transfers or causes to be transferred to any person, without adequate consideration, any property, intending thereby to prevent, or knowing it to be likely that he will thereby prevent, the distribution of that property according to law among his creditors or the creditors of any other person, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to two years, or with fine, or with both."
+ },
+ {
+  "check": "aggravation base has no punishment",
+  "section": "75",
+  "path": [
+   "2"
+  ],
+  "target": [
+   "75",
+   "1",
+   "i"
+  ],
+  "text": "(2) Any man who commits the offence specified in clause (i) or clause (ii) or clause (iii) of sub-section (1) shall be punished with rigorous imprisonment for a term which may extend to three years, or with fine, or with both."
+ },
+ {
+  "check": "aggravation base has no punishment",
+  "section": "75",
+  "path": [
+   "3"
+  ],
+  "target": [
+   "75",
+   "1",
+   "iv"
+  ],
+  "text": "(3) Any man who commits the offence specified in clause (iv) of sub-section (1) shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both."
+ },
+ {
+  "check": "aggravation base has no punishment",
+  "section": "117",
+  "path": [
+   "3"
+  ],
+  "target": [
+   "117",
+   "1"
+  ],
+  "text": "(3) Whoever commits an offence under sub-section (1) and in the course of such commission causes any hurt to a person which causes that person to be in permanent disability or in persistent vegetative state, shall be punished with rigorous imprisonment for a term which shall not be less than ten years but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life."
+ },
+ {
+  "check": "punishment points to a provision with no punishment",
+  "section": "212",
+  "path": [],
+  "target": [
+   "309",
+   "2"
+  ],
+  "text": "In section 211 and in this section the word \"offence\" include any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and the word \"offender\" includes any person who is alleged to have been guilty of any such act."
+ },
+ {
+  "check": "punishment points to a provision with no punishment",
+  "section": "212",
+  "path": [],
+  "target": [
+   "309",
+   "3"
+  ],
+  "text": "In section 211 and in this section the word \"offence\" include any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and the word \"offender\" includes any person who is alleged to have been guilty of any such act."
+ },
+ {
+  "check": "punishment points to a provision with no punishment",
+  "section": "240",
+  "path": [
+   "explanation1"
+  ],
+  "target": [
+   "309",
+   "2"
+  ],
+  "text": "Explanation. - In sections 238 and 239 and in this section the word \"offence\" includes any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332."
+ },
+ {
+  "check": "punishment points to a provision with no punishment",
+  "section": "240",
+  "path": [
+   "explanation1"
+  ],
+  "target": [
+   "309",
+   "3"
+  ],
+  "text": "Explanation. - In sections 238 and 239 and in this section the word \"offence\" includes any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332."
+ },
+ {
+  "check": "punishment points to a provision with no punishment",
+  "section": "249",
+  "path": [
+   "explanation1"
+  ],
+  "target": [
+   "309",
+   "2"
+  ],
+  "text": "Explanation. - \"Offence\" in this section includes any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and every such act shall, for the purposes of this section, be deemed to be punishable as if the accused person had been guilty of it in India."
+ },
+ {
+  "check": "punishment points to a provision with no punishment",
+  "section": "249",
+  "path": [
+   "explanation1"
+  ],
+  "target": [
+   "309",
+   "3"
+  ],
+  "text": "Explanation. - \"Offence\" in this section includes any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and every such act shall, for the purposes of this section, be deemed to be punishable as if the accused person had been guilty of it in India."
+ },
+ {
+  "check": "punishment points to a provision with no punishment",
+  "section": "351",
+  "path": [
+   "4"
+  ],
+  "target": [
+   "351",
+   "1"
+  ],
+  "text": "(4) Whoever commits the offence of criminal intimidation by an anonymous communication, or having taken precaution to conceal the name or abode of the person from whom the threat comes, shall be punished with imprisonment of either description for a term which may extend to two years, in addition to the punishment provided for the offence under sub-section (1)."
+ }
+]
