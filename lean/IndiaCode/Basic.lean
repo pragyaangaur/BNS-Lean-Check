@@ -92,4 +92,30 @@ def Rule.minimumBinds (r : Rule) : Bool :=
 def maxSeverity (rs : List Rule) : Nat :=
   rs.foldl (fun a r => max a r.severity) 0
 
+
+/-! ## Structure checks computed from the stored provisions -/
+
+/-- Labels of one kind directly under `parent`, in order of first appearance,
+leaving out anything inside an Illustration. -/
+def Sec.labels (s : Sec) (kind : String) (parent : List String) : List String :=
+  ((s.provs.filter (fun p => p.kind == kind && p.path.dropLast == parent
+      && !p.path.contains "illustration")).map (fun p => p.path.getLastD "")).eraseDups
+
+def numberLabels (n : Nat) : List String := (List.range n).map (fun i => toString (i + 1))
+
+def letterLabels (n : Nat) : List String :=
+  (List.range n).map (fun i => (["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o",
+    "p","q","r","s","t","u","v","w","x","y","z"].getD i "?"))
+
+def romanLabels (n : Nat) : List String :=
+  (List.range n).map (fun i => (["i","ii","iii","iv","v","vi","vii","viii","ix","x","xi","xii",
+    "xiii","xiv","xv","xvi"].getD i "?"))
+
+/-- The labels of a kind under a parent run 1, 2, 3 ... or a, b, c ... or i, ii, iii ... with no gap. -/
+def Sec.sequential (s : Sec) (kind : String) (parent : List String) : Bool :=
+  let ls := s.labels kind parent
+  if kind == "sub" then ls == numberLabels ls.length
+  else if kind == "clause" then ls == letterLabels ls.length
+  else ls == romanLabels ls.length
+
 end IndiaCode
