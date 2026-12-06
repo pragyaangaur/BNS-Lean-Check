@@ -1089,13 +1089,13 @@ theorem r360_fineBounds : r360.fineBounds = true := by decide
 theorem r360_minimumBinds : r360.minimumBinds = true := by decide
 theorem r361_minLeMax : r361.minLeMax = true := by decide
 theorem r361_fineBounds : r361.fineBounds = true := by decide
-theorem r361_minimumBinds : r361.minimumBinds = true := by decide
+theorem r361_minimumBinds : r361.minimumBinds = false := by decide
 theorem r362_minLeMax : r362.minLeMax = true := by decide
 theorem r362_fineBounds : r362.fineBounds = true := by decide
 theorem r362_minimumBinds : r362.minimumBinds = true := by decide
 theorem r363_minLeMax : r363.minLeMax = true := by decide
 theorem r363_fineBounds : r363.fineBounds = true := by decide
-theorem r363_minimumBinds : r363.minimumBinds = false := by decide
+theorem r363_minimumBinds : r363.minimumBinds = true := by decide
 theorem r364_minLeMax : r364.minLeMax = true := by decide
 theorem r364_fineBounds : r364.fineBounds = true := by decide
 theorem r364_minimumBinds : r364.minimumBinds = true := by decide
@@ -1303,82 +1303,76 @@ theorem r431_minimumBinds : r431.minimumBinds = true := by decide
 theorem r432_minLeMax : r432.minLeMax = true := by decide
 theorem r432_fineBounds : r432.fineBounds = true := by decide
 theorem r432_minimumBinds : r432.minimumBinds = true := by decide
-theorem r433_minLeMax : r433.minLeMax = true := by decide
-theorem r433_fineBounds : r433.fineBounds = true := by decide
-theorem r433_minimumBinds : r433.minimumBinds = true := by decide
-theorem r434_minLeMax : r434.minLeMax = true := by decide
-theorem r434_fineBounds : r434.fineBounds = true := by decide
-theorem r434_minimumBinds : r434.minimumBinds = true := by decide
 /-- s.66 builds on s.64.1 -/
-theorem agg1 : decide (maxSeverity [r19] ≤ maxSeverity [r23]) = true := by decide
+theorem agg1 : decide (maxSeverity [r16] ≤ maxSeverity [r20]) = true := by decide
 /-- s.71 builds on s.64 -/
-theorem agg2 : decide (maxSeverity [r19, r20] ≤ maxSeverity [r29]) = true := by decide
+theorem agg2 : decide (maxSeverity [r16, r17] ≤ maxSeverity [r26]) = true := by decide
 /-- s.75.2 builds on s.75.1.i: the base provision states no punishment. -/
 theorem agg3_base_has_no_rule : ([] : List Rule).isEmpty = true := by decide
 /-- s.75.3 builds on s.75.1.iv: the base provision states no punishment. -/
 theorem agg4_base_has_no_rule : ([] : List Rule).isEmpty = true := by decide
 /-- s.82.2 builds on s.82.1 -/
-theorem agg5 : decide (maxSeverity [r42] ≤ maxSeverity [r43]) = true := by decide
+theorem agg5 : decide (maxSeverity [r39] ≤ maxSeverity [r40]) = true := by decide
 /-- s.89 builds on s.88 -/
-theorem agg6 : decide (maxSeverity [r48] ≤ maxSeverity [r49]) = true := by decide
+theorem agg6 : decide (maxSeverity [r45] ≤ maxSeverity [r46]) = true := by decide
 /-- s.117.3 builds on s.117.1: the base provision states no punishment. -/
 theorem agg7_base_has_no_rule : ([] : List Rule).isEmpty = true := by decide
 /-- s.196.2 builds on s.196.1 -/
-theorem agg8 : decide (maxSeverity [r196] ≤ maxSeverity [r197]) = true := by decide
+theorem agg8 : decide (maxSeverity [r194] ≤ maxSeverity [r195]) = true := by decide
 /-- s.197.2 builds on s.197.1 -/
-theorem agg9 : decide (maxSeverity [r198] ≤ maxSeverity [r199]) = true := by decide
+theorem agg9 : decide (maxSeverity [r196] ≤ maxSeverity [r197]) = true := by decide
 /-- s.353.3 builds on s.353.2 -/
-theorem agg10 : decide (maxSeverity [r427] ≤ maxSeverity [r428]) = true := by decide
+theorem agg10 : decide (maxSeverity [r425] ≤ maxSeverity [r426]) = true := by decide
 /-- s.66 takes its punishment from s.64.1 -/
-theorem ptr1 : ([r19] : List Rule).isEmpty = false := by decide
+theorem ptr1 : ([r16] : List Rule).isEmpty = false := by decide
 /-- s.66 takes its punishment from s.64.2 -/
-theorem ptr2 : ([r20] : List Rule).isEmpty = false := by decide
+theorem ptr2 : ([r17] : List Rule).isEmpty = false := by decide
 /-- s.71 takes its punishment from s.64 -/
-theorem ptr3 : ([r19, r20] : List Rule).isEmpty = false := by decide
+theorem ptr3 : ([r16, r17] : List Rule).isEmpty = false := by decide
 /-- s.71 takes its punishment from s.65 -/
-theorem ptr4 : ([r21, r22] : List Rule).isEmpty = false := by decide
+theorem ptr4 : ([r18, r19] : List Rule).isEmpty = false := by decide
 /-- s.71 takes its punishment from s.66 -/
-theorem ptr5 : ([r23] : List Rule).isEmpty = false := by decide
+theorem ptr5 : ([r20] : List Rule).isEmpty = false := by decide
 /-- s.71 takes its punishment from s.70 -/
-theorem ptr6 : ([r27, r28] : List Rule).isEmpty = false := by decide
-/-- s.109.2.c takes its punishment from s.109.1 -/
-theorem ptr7 : ([r69] : List Rule).isEmpty = false := by decide
+theorem ptr6 : ([r24, r25] : List Rule).isEmpty = false := by decide
+/-- s.109.2.illustration.c takes its punishment from s.109.1 -/
+theorem ptr7 : ([r66] : List Rule).isEmpty = false := by decide
 /-- s.148 takes its punishment from s.147 -/
-theorem ptr8 : ([r140] : List Rule).isEmpty = false := by decide
+theorem ptr8 : ([r137] : List Rule).isEmpty = false := by decide
 /-- s.189.5.explanation1 takes its punishment from s.189.3 -/
-theorem ptr9 : ([r179] : List Rule).isEmpty = false := by decide
+theorem ptr9 : ([r177] : List Rule).isEmpty = false := by decide
 /-- s.199.c takes its punishment from s.64 -/
-theorem ptr10 : ([r19, r20] : List Rule).isEmpty = false := by decide
+theorem ptr10 : ([r16, r17] : List Rule).isEmpty = false := by decide
 /-- s.199.c takes its punishment from s.65 -/
-theorem ptr11 : ([r21, r22] : List Rule).isEmpty = false := by decide
+theorem ptr11 : ([r18, r19] : List Rule).isEmpty = false := by decide
 /-- s.199.c takes its punishment from s.66 -/
-theorem ptr12 : ([r23] : List Rule).isEmpty = false := by decide
+theorem ptr12 : ([r20] : List Rule).isEmpty = false := by decide
 /-- s.199.c takes its punishment from s.67 -/
-theorem ptr13 : ([r24] : List Rule).isEmpty = false := by decide
+theorem ptr13 : ([r21] : List Rule).isEmpty = false := by decide
 /-- s.199.c takes its punishment from s.68 -/
-theorem ptr14 : ([r25] : List Rule).isEmpty = false := by decide
+theorem ptr14 : ([r22] : List Rule).isEmpty = false := by decide
 /-- s.212 takes its punishment from s.309.2 -/
 theorem ptr15 : ([] : List Rule).isEmpty = true := by decide
 /-- s.212 takes its punishment from s.309.3 -/
 theorem ptr16 : ([] : List Rule).isEmpty = true := by decide
 /-- s.212 takes its punishment from s.309.4 -/
-theorem ptr17 : ([r338] : List Rule).isEmpty = false := by decide
+theorem ptr17 : ([r336] : List Rule).isEmpty = false := by decide
 /-- s.240.explanation1 takes its punishment from s.309.2 -/
 theorem ptr18 : ([] : List Rule).isEmpty = true := by decide
 /-- s.240.explanation1 takes its punishment from s.309.3 -/
 theorem ptr19 : ([] : List Rule).isEmpty = true := by decide
 /-- s.240.explanation1 takes its punishment from s.309.4 -/
-theorem ptr20 : ([r338] : List Rule).isEmpty = false := by decide
+theorem ptr20 : ([r336] : List Rule).isEmpty = false := by decide
 /-- s.249.explanation1 takes its punishment from s.309.2 -/
 theorem ptr21 : ([] : List Rule).isEmpty = true := by decide
 /-- s.249.explanation1 takes its punishment from s.309.3 -/
 theorem ptr22 : ([] : List Rule).isEmpty = true := by decide
 /-- s.249.explanation1 takes its punishment from s.309.4 -/
-theorem ptr23 : ([r338] : List Rule).isEmpty = false := by decide
+theorem ptr23 : ([r336] : List Rule).isEmpty = false := by decide
 /-- s.341.1 takes its punishment from s.338 -/
-theorem ptr24 : ([r403] : List Rule).isEmpty = false := by decide
+theorem ptr24 : ([r401] : List Rule).isEmpty = false := by decide
 /-- s.341.2 takes its punishment from s.338 -/
-theorem ptr25 : ([r403] : List Rule).isEmpty = false := by decide
+theorem ptr25 : ([r401] : List Rule).isEmpty = false := by decide
 /-- s.351.4 takes its punishment from s.351.1 -/
 theorem ptr26 : ([] : List Rule).isEmpty = true := by decide
 end IndiaCode.Bns

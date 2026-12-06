@@ -304,7 +304,7 @@ theorem ref98 : s98.has [] = true := by decide
 /-- s.109.2: "sub-section (1)" -/
 theorem ref99 : s109.has ["1"] = true := by decide
 
-/-- s.109.2.c: "sub-section (1)" -/
+/-- s.109.2.illustration.c: "sub-section (1)" -/
 theorem ref100 : s109.has ["1"] = true := by decide
 
 /-- s.115.2: "sub-section (1) of section 122" -/

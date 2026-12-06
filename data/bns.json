@@ -159,6 +159,7 @@
     },
     {
      "path": [
+      "5",
       "illustration"
      ],
      "kind": "illustration",
@@ -262,6 +263,7 @@
     },
     {
      "path": [
+      "8",
       "illustration"
      ],
      "kind": "illustration",
@@ -270,41 +272,46 @@
     {
      "path": [
       "8",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A writing expressing the terms of a contract, which may be used as evidence of the contract, is a document."
     },
     {
      "path": [
       "8",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A cheque upon a banker is a document."
     },
     {
      "path": [
       "8",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A power-of-attorney is a document."
     },
     {
      "path": [
       "8",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A map or plan which is intended to be used or which may be used as evidence, is a document."
     },
     {
      "path": [
       "8",
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A writing containing directions or instructions is a document."
     },
     {
@@ -317,6 +324,7 @@
     },
     {
      "path": [
+      "8",
       "illustration"
      ],
      "kind": "illustration",
@@ -404,6 +412,7 @@
     },
     {
      "path": [
+      "16",
       "illustration"
      ],
      "kind": "illustration",
@@ -412,9 +421,9 @@
     {
      "path": [
       "16",
-      "ii"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A Magistrate exercising jurisdiction in respect of a charge on which he has power to sentence to fine or imprisonment, with or without appeal, is a Judge;"
     },
     {
@@ -657,6 +666,7 @@
     },
     {
      "path": [
+      "28",
       "illustration"
      ],
      "kind": "illustration",
@@ -665,9 +675,9 @@
     {
      "path": [
       "28",
-      "c"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A Municipal Commissioner is a public servant;"
     },
     {
@@ -693,6 +703,7 @@
     },
     {
      "path": [
+      "31",
       "illustration"
      ],
      "kind": "illustration",
@@ -700,9 +711,10 @@
     },
     {
      "path": [
-      "31"
+      "31",
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A writes his name on the back of a bill of exchange. As the effect of this endorsement is to transfer the right to the bill to any person who may become the lawful holder of it, the endorsement is a \"valuable security\";"
     },
     {
@@ -721,6 +733,7 @@
     },
     {
      "path": [
+      "33",
       "illustration"
      ],
      "kind": "illustration",
@@ -728,9 +741,10 @@
     },
     {
      "path": [
-      "33"
+      "33",
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A sets fire, by night, to an inhabited house in a large town, for the purpose of facilitating a robbery and thus causes the death of a person. Here, A may not have intended to cause death; and may even be sorry that death has been caused by his act; yet, if he knew that he was likely to cause death, he has caused death voluntarily;"
     },
     {
@@ -1318,6 +1332,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -1326,17 +1341,19 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) The sections in this Sanhita, which contain definitions of offences, do not express that a child under seven years of age cannot commit such offences; but the definitions are to be understood subject to the general exception which provides that nothing shall be an offence which is done by a child under seven years of age."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, a police officer, without warrant, apprehends Z, who has committed murder. Here A is not guilty of the offence of wrongful confinement; for he was bound by law to apprehend Z, and therefore the case falls within the general exception which provides that \"nothing is an offence which is done by a person who is bound by law to do it\"."
     },
     {
@@ -1391,6 +1408,7 @@
     },
     {
      "path": [
+      "7",
       "illustration"
      ],
      "kind": "illustration",
@@ -1398,9 +1416,10 @@
     },
     {
      "path": [
-      "7"
+      "7",
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A intentionally causes Z's death, partly by illegally omitting to give Z food, and partly by beating Z. A has committed murder."
     },
     {
@@ -1412,6 +1431,7 @@
     },
     {
      "path": [
+      "8",
       "illustration"
      ],
      "kind": "illustration",
@@ -1420,25 +1440,28 @@
     {
      "path": [
       "8",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A and B agree to murder Z by severally and at different times giving him small doses of poison. A and B administer the poison according to the agreement with intent to murder Z. Z dies from the effects the several doses of poison so administered to him. Here A and B intentionally cooperate in the commission of murder and as each of them does an act by which the death is caused, they are both guilty of the offence though their acts are separate."
     },
     {
      "path": [
       "8",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A and B are joint jailors, and as such have the charge of Z, a prisoner, alternatively for six hours at a time. A and B, intending to cause Z's death, knowingly cooperate in causing that effect by illegally omitting, each during the time of his attendance, to furnish Z with food supplied to them for that purpose. Z dies of hunger. Both A and B are guilty of the murder of Z."
     },
     {
      "path": [
       "8",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A, a jailor, has the charge of Z, a prisoner. A, intending to cause Z's death, illegally omits to supply Z with food; in consequence of which Z is much reduced in strength, but the starvation is not sufficient to cause his death. A is dismissed from his office, and B succeeds him. B, without collusion or cooperation with A, illegally omits to supply Z with food, knowing that he is likely thereby to cause Z's death. Z dies of hunger. B is guilty of murder, but, as A did not cooperate with B. A is guilty only of an attempt to commit murder."
     },
     {
@@ -1450,6 +1473,7 @@
     },
     {
      "path": [
+      "9",
       "illustration"
      ],
      "kind": "illustration",
@@ -1457,9 +1481,10 @@
     },
     {
      "path": [
-      "9"
+      "9",
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A attacks Z under such circumstances of grave provocation that his killing of Z would be only culpable homicide not amounting to murder. B, having ill-will towards Z and intending to kill him, and not having been subject to the provocation, assists A in killing Z. Here, though A and B are both engaged in causing Z's death, B is guilty of murder, and A is guilty only of culpable homicide."
     }
    ],
@@ -1506,7 +1531,6 @@
     },
     {
      "path": [
-      "1",
       "d"
      ],
      "kind": "clause",
@@ -1514,7 +1538,6 @@
     },
     {
      "path": [
-      "1",
       "e"
      ],
      "kind": "clause",
@@ -1522,7 +1545,6 @@
     },
     {
      "path": [
-      "1",
       "f"
      ],
      "kind": "clause",
@@ -1690,7 +1712,15 @@
       "6"
      ],
      "kind": "sub",
-     "text": "(6) (a) The imprisonment which is imposed in default of payment of a fine shall terminate whenever that fine is either paid or levied by process of law;"
+     "text": "(6)"
+    },
+    {
+     "path": [
+      "6",
+      "a"
+     ],
+     "kind": "clause",
+     "text": "(a) The imprisonment which is imposed in default of payment of a fine shall terminate whenever that fine is either paid or levied by process of law;"
     },
     {
      "path": [
@@ -1702,6 +1732,7 @@
     },
     {
      "path": [
+      "6",
       "illustration"
      ],
      "kind": "illustration",
@@ -1710,9 +1741,9 @@
     {
      "path": [
       "6",
-      "b"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A is sentenced to a fine of one thousand rupees and to four months' imprisonment in default of payment. Here, if seven hundred and fifty rupees of the fine be paid or levied before the expiration of one month of the imprisonment, A will be discharged as soon as the first month has expired. If seven hundred and fifty rupees be paid or levied at the time of the expiration of the first month, or at any later time while A continues in imprisonment, A will be immediately discharged. If five hundred rupees of the fine be paid or levied before the expiration of two months of the imprisonment, A will be discharged as soon as the two months are completed. If five hundred rupees be paid or levied at the time of the expiration of those two months, or at any later time while A continues in imprisonment, A will be immediately discharged."
     },
     {
@@ -1763,6 +1794,7 @@
     },
     {
      "path": [
+      "2",
       "illustration"
      ],
      "kind": "illustration",
@@ -1771,17 +1803,19 @@
     {
      "path": [
       "2",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A gives Z fifty strokes with a stick. Here A may have committed the offence of voluntarily causing hurt to Z by the whole beating, and also by each of the blows which make up the whole beating. If A were liable to punishment for every blow, he might be imprisoned for fifty years, one for each blow. But he is liable only to one punishment for the whole beating."
     },
     {
      "path": [
       "2",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) But, if, while A is beating Z, Y interferes, and A intentionally strikes Y, here, as the blow given to Y is no part of the act whereby A voluntarily causes hurt to Z, A is liable to one punishment for voluntarily causing hurt to Z, and to another for the blow given to Y."
     }
    ],
@@ -1884,9 +1918,10 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, a soldier, fires on a mob by the order of his superior officer, in conformity with the commands of the law. A has committed no offence."
     },
     {
@@ -1898,9 +1933,10 @@
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, an officer of a Court, being ordered by that Court to arrest Y, and, after due enquiry, believing Z to be Y, arrests Z. A has committed no offence."
     }
    ],
@@ -1953,8 +1989,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A sees Z commit what appears to A to be a murder. A, in the exercise, to the best of his judgment exerted in good faith, of the power which the law gives to all persons of apprehending murderers in the fact, seizes Z, in order to bring Z before the proper authorities. A has committed no offence, though it may turn out that Z was acting in self-defence."
     }
    ],
@@ -1979,8 +2017,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A is at work with a hatchet; the head flies off and kills a man who is standing by. Here, if there was no want of proper caution on the part of A, his act is excusable and not an offence."
     }
    ],
@@ -2013,9 +2053,10 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, the captain of a vessel, suddenly and without any fault or negligence on his part, finds himself in such a position that, before he can stop his vessel, he must inevitably run down a boat B, with twenty or thirty passengers on board, unless he changes the course of his vessel, and that, by changing his course, he must incur risk of running down a boat C with only two passengers on board, which he may possibly clear. Here, if A alters his course without any intention to run down the boat C and in good faith for the purpose of avoiding the danger to the passengers in the boat B, he is not guilty of an offence, though he may run down the boat C by doing an act which he knew was likely to cause that effect, if it be found as a matter of fact that the danger which he intended to avoid was such as to excuse him in incurring the risk of running down the boat C."
     },
     {
@@ -2027,9 +2068,10 @@
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, in a great fire, pulls down houses in order to prevent the conflagration from spreading. He does this with the intention in good faith of saving human life or property. Here, if it be found that the harm to be prevented was of such a nature and so imminent as to excuse A's act, A is not guilty of the offence."
     }
    ],
@@ -2124,8 +2166,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A and Z agree to fence with each other for amusement. This agreement implies the consent of each to suffer any harm which, in the course of such fencing, may be caused without foul play; and if A, while playing fairly, hurts Z, A commits no offence."
     }
    ],
@@ -2150,8 +2194,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A, a surgeon, knowing that a particular operation is likely to cause the death of Z, who suffers under the painful complaint, but not intending to cause Z's death, and intending, in good faith, Z's benefit, performs that operation on Z, with Z's consent. A has committed no offence."
     }
    ],
@@ -2212,9 +2258,9 @@
     },
     {
      "path": [
-      "d"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A, in good faith, for his child's benefit without his child's consent, has his child cut for the stone by a surgeon knowing it to be likely that the operation will cause the child's death, but not intending to cause the child's death. A is within the exception, in as much as his object was the cure of the child."
     }
    ],
@@ -2369,6 +2415,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -2383,6 +2430,7 @@
     },
     {
      "path": [
+      "2",
       "illustration"
      ],
      "kind": "illustration",
@@ -2397,6 +2445,7 @@
     },
     {
      "path": [
+      "3",
       "illustration"
      ],
      "kind": "illustration",
@@ -2465,8 +2514,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A, a surgeon, in good faith, communicates to a patient his opinion that he cannot live. The patient dies in consequence of the shock. A has committed no offence, though he knew it to be likely that the communication might cause the patient's death."
     }
    ],
@@ -2600,9 +2651,10 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) Z, a person of unsound mind, attempts to kill A; Z is guilty of no offence. But A has the same right of private defence which he would have if Z were sane."
     },
     {
@@ -2614,9 +2666,10 @@
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A enters by night a house which he is legally entitled to enter. Z, in good faith, taking A for a house-breaker, attacks A. Here Z, by attacking A under this misconception, commits no offence. But A has the same right of private defence against Z, which he would have if Z were not acting under that misconception."
     }
    ],
@@ -3000,8 +3053,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A is attacked by a mob who attempt to murder him. He cannot effectually exercise his right of private defence without firing on the mob, and he cannot fire without risk of harming young children who are mingled with the mob. A commits no offence if by so firing he harms any of the children."
     }
    ],
@@ -3054,8 +3109,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A, a public officer, is authorised by a warrant from a Court to apprehend Z. B, knowing that fact and also that C is not Z, wilfully represents to A that C is Z, and thereby intentionally causes A to apprehend C. Here B abets by instigation the apprehension of C."
     },
     {
@@ -3102,9 +3159,10 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A instigates B to murder C. B refuses to do so. A is guilty of abetting B to commit murder."
     },
     {
@@ -3116,9 +3174,10 @@
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A instigates B to murder D. B in pursuance of the instigation stabs D. D recovers from the wound. A is guilty of instigating B to commit murder."
     },
     {
@@ -3137,9 +3196,10 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, with a guilty intention, abets a child or a person of unsound mind to commit an act which would be an offence, if committed by a person capable by law of committing an offence, and having the same intention as A. Here A, whether the act be committed or not, is guilty of abetting an offence."
     },
     {
@@ -3151,9 +3211,10 @@
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, with the intention of murdering Z, instigates B, a child under seven years of age, to do an act which causes Z's death. B, in consequence of the abetment, does the act in the absence of A and thereby causes Z's death. Here, though B was not capable by law of committing an offence, A is liable to be punished in the same manner as if B had been capable by law of committing an offence, and had committed murder, and he is therefore subject to the punishment of death."
     },
     {
@@ -3165,9 +3226,10 @@
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A instigates B to set fire to a dwelling-house. B, in consequence of his unsoundness of mind, being incapable of knowing the nature of the act, or that he is doing what is wrong or contrary to law, sets fire to the house in consequence of A's instigation. B has committed no offence, but A is guilty of abetting the offence of setting fire to a dwelling-house, and is liable to the punishment provided for that offence."
     },
     {
@@ -3179,9 +3241,10 @@
     },
     {
      "path": [
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A, intending to cause a theft to be committed, instigates B to take property belonging to Z out of Z's possession. A induces B to believe that the property belongs to A. B takes the property out of Z's possession, in good faith, believing it to be A's property. B, acting under this misconception, does not take dishonestly, and therefore does not commit theft. But A is guilty of abetting theft, and is liable to the same punishment as if B had committed theft."
     },
     {
@@ -3199,8 +3262,10 @@
      "text": "Illustration"
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A instigates B to instigate C to murder Z. B accordingly instigates C to murder Z, and C commits that offence in consequence of B's instigation. B is liable to be punished for his offence with the punishment for murder; and, as A instigated B to commit the offence, A is also liable to the same punishment."
     },
     {
@@ -3218,8 +3283,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A concerts with B a plan for poisoning Z. It is agreed that A shall administer the poison. B then explains the plan to C mentioning that a third person is to administer the poison, but without mentioning A's name. C agrees to procure the poison, and procures and delivers it to B for the purpose of its being used in the manner explained. A administers the poison; Z dies in consequence. Here, though A and C have not conspired together, yet C has been engaged in the conspiracy in pursuance of which Z has been murdered. C has therefore committed the offence defined in this section and is liable to the punishment for murder."
     }
    ],
@@ -3294,9 +3361,10 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A instigates B to give false evidence. B, in consequence of the instigation, commits that offence. A is guilty of abetting that offence, and is liable to the same punishment as B."
     },
     {
@@ -3308,9 +3376,10 @@
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A and B conspire to poison Z. A, in pursuance of the conspiracy, procures the poison and delivers it to B in order that he may administer it to Z. B, in pursuance of the conspiracy, administers the poison to Z in A's absence and thereby causes Z's death. Here B is guilty of murder. A is guilty of abetting that offence by conspiracy, and is liable to the punishment for murder."
     }
    ],
@@ -3357,9 +3426,10 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A instigates a child to put poison into the food of Z, and gives him poison for that purpose. The child, in consequence of the instigation, by mistake puts the poison into the food of Y, which is by the side of that of Z. Here, if the child was acting under the influence of A's instigation, and the act done was under the circumstances a probable consequence of the abetment, A is liable in the same manner and to the same extent as if he had instigated the child to put the poison into the food of Y."
     },
     {
@@ -3371,9 +3441,10 @@
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A instigates B to burn Z's house, B sets fire to the house and at the same time commits theft of property there. A, though guilty of abetting the burning of the house, is not guilty of abetting the theft; for the theft was a distinct act, and not a probable consequence of the burning."
     },
     {
@@ -3385,9 +3456,10 @@
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A instigates B and C to break into an inhabited house at midnight for the purpose of robbery, and provides them with arms for that purpose. B and C break into the house, and being resisted by Z, one of the inmates, murder Z. Here, if that murder was the probable consequence of the abetment, A is liable to the punishment provided for murder."
     }
    ],
@@ -3412,8 +3484,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A instigates B to resist by force a distress made by a public servant. B, in consequence, resists that distress. In offering the resistance, B voluntarily causes grievous hurt to the officer executing the distress. As B has committed both the offence of resisting the distress, and the offence of voluntarily causing grievous hurt, B is liable to punishment for both these offences; and, if A knew that B was likely voluntarily to cause grievous hurt in resisting the distress, A will also be liable to punishment for each of the offences."
     }
    ],
@@ -3455,8 +3529,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A instigates B to cause grievous hurt to Z. B, in consequence of the instigation, causes grievous hurt to Z. Z dies in consequence. Here, if A knew that the grievous hurt abetted was likely to cause death, A is liable to be punished with the punishment provided for murder."
     }
    ],
@@ -3495,8 +3571,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A instigates B to murder Z. The offence is not committed. If B had murdered Z, he would have been subject to the punishment of death or imprisonment for life. Therefore, A is liable to imprisonment for a term which may extend to seven years and also to a fine; and if any hurt be done to Z in consequence of the abetment, he will be liable to imprisonment for a term which may extend to fourteen years, and to fine."
     }
    ],
@@ -3522,9 +3600,10 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A instigates B to give false evidence. Here, if B does not give false evidence, A has nevertheless committed the offence defined in this section, and is punishable accordingly."
     },
     {
@@ -3536,9 +3615,10 @@
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, a police officer, whose duty it is to prevent robbery, abets the commission of robbery. Here, though the robbery be not committed, A is liable to one-half of the longest term of imprisonment provided for that offence, and also to fine."
     },
     {
@@ -3550,9 +3630,10 @@
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) B abets the commission of a robbery by A, a police officer, whose duty it is to prevent that offence. Here, though the robbery be not committed, B is liable to one-half of the longest term of imprisonment provided for the offence of robbery, and also to fine."
     }
    ],
@@ -3577,8 +3658,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A affixes in a public place a placard instigating a sect consisting of more than ten members to meet at a certain time and place, for the purpose of attacking the members of an adverse sect, while engaged in a procession. A has committed the offence defined in this section."
     }
    ],
@@ -3618,9 +3701,9 @@
     },
     {
      "path": [
-      "b"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A, knowing that dacoity is about to be committed at B, falsely informs the Magistrate that a dacoity is about to be committed at C, a place in an opposite direction, and thereby misleads the Magistrate with intent to facilitate the commission of the offence. The dacoity is committed at B in pursuance of the design. A is punishable under this section."
     }
    ],
@@ -3714,7 +3797,15 @@
       "1"
      ],
      "kind": "sub",
-     "text": "(1) When two or more persons agree with the common object to do, or cause to be done(a) an illegal act; or"
+     "text": "(1) When two or more persons agree with the common object to do, or cause to be done"
+    },
+    {
+     "path": [
+      "1",
+      "a"
+     ],
+     "kind": "clause",
+     "text": "(a) an illegal act; or"
     },
     {
      "path": [
@@ -3764,7 +3855,7 @@
      "text": "(b) other than a criminal conspiracy to commit an offence punishable as aforesaid shall be punished with imprisonment of either description for a term not exceeding six months, or with fine or with both."
     }
    ],
-   "text": "(1) When two or more persons agree with the common object to do, or cause to be done(a) an illegal act; or (b) an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy: Provided that no agreement except an agreement to commit an offence shall amount to a criminal conspiracy unless some act besides the agreement is done by one or more parties to such agreement in pursuance thereof. Explanation. - It is immaterial whether the illegal act is the ultimate object of such agreement, or is merely incidental to that object. (2) Whoever is a party to a criminal conspiracy, (a) to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of two years or upwards, shall, where no express provision is made in this Sanhita for the punishment of such a conspiracy, be punished in the same manner as if he had abetted such offence; (b) other than a criminal conspiracy to commit an offence punishable as aforesaid shall be punished with imprisonment of either description for a term not exceeding six months, or with fine or with both.",
+   "text": "(1) When two or more persons agree with the common object to do, or cause to be done (a) an illegal act; or (b) an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy: Provided that no agreement except an agreement to commit an offence shall amount to a criminal conspiracy unless some act besides the agreement is done by one or more parties to such agreement in pursuance thereof. Explanation. - It is immaterial whether the illegal act is the ultimate object of such agreement, or is merely incidental to that object. (2) Whoever is a party to a criminal conspiracy, (a) to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of two years or upwards, shall, where no express provision is made in this Sanhita for the punishment of such a conspiracy, be punished in the same manner as if he had abetted such offence; (b) other than a criminal conspiracy to commit an offence punishable as aforesaid shall be punished with imprisonment of either description for a term not exceeding six months, or with fine or with both.",
    "refs": []
   },
   {
@@ -3786,9 +3877,10 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A makes an attempt to steal some jewels by breaking open a box, and finds after so opening the box, that there is no jewel in it. He has done an act towards the commission of theft, and therefore is guilty under this section."
     },
     {
@@ -3800,9 +3892,10 @@
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A makes an attempt to pick the pocket of Z by thrusting his hand into Z's pocket. A fails in the attempt in consequence of Z's having nothing in his pocket. A is guilty under this section."
     }
    ],
@@ -5527,8 +5620,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A, knowing that he is likely to cause the death of a pregnant woman, does an act which, if it caused the death of the woman, would amount to culpable homicide. The woman is injured, but does not die; but the death of an unborn quick child with which she is pregnant is thereby caused. A is guilty of the offence defined in this section."
     }
    ],
@@ -5712,30 +5807,33 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A lays sticks and turf over a pit, with the intention of thereby causing death, or with the knowledge that death is likely to be thereby caused. Z, believing the ground to be firm, treads on it, falls in and is killed. A has committed the offence of culpable homicide."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A knows Z to be behind a bush. B does not know it. A, intending to cause, or knowing it to be likely to cause Z's death, induces B to fire at the bush. B fires and kills Z. Here B may be guilty of no offence; but A has committed the offence of culpable homicide."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A, by shooting at a fowl with intent to kill and steal it, kills B, who is behind a bush;"
     },
     {
      "path": [
-      "c"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A not knowing that he was there. Here, although A was doing an unlawful act, he was not guilty of culpable homicide, as he did not intend to kill B, or to cause death by doing an act that he knew was likely to cause death."
     },
     {
@@ -5810,37 +5908,41 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A shoots Z with the intention of killing him. Z dies in consequence. A commits murder."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, knowing that Z is labouring under such a disease that a blow is likely to cause his death, strikes him with the intention of causing bodily injury. Z dies in consequence of the blow. A is guilty of murder, although the blow might not have been sufficient in the ordinary course of nature to cause the death of a person in a sound state of health. But if A, not knowing that Z is labouring under any disease, gives him such a blow as would not in the ordinary course of nature kill a person in a sound state of health, here A, although he may intend to cause bodily injury, is not guilty of murder, if he did not intend to cause death, or such bodily injury as in the ordinary course of nature would cause death."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A intentionally gives Z a sword-cut or club-wound sufficient to cause the death of a man in the ordinary course of nature. Z dies in consequence. Here A is guilty of murder, although he may not have intended to cause Z's death."
     },
     {
      "path": [
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A without any excuse fires a loaded cannon into a crowd of persons and kills one of them. A is guilty of murder, although he may not have had a premeditated design to kill any particular individual."
     },
     {
      "path": [
-      "d"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 1. - Culpable homicide is not murder if the offender, whilst deprived of the power of self-control by grave and sudden provocation, causes the death of the person who gave the provocation or causes the death of any other person by mistake or accident:"
     },
     {
@@ -5887,51 +5989,57 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, under the influence of passion excited by a provocation given by Z, intentionally kills Y, Z's child. This is murder, in as much as the provocation was not given by the child, and the death of the child was not caused by accident or misfortune in doing an act caused by the provocation."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) Y gives grave and sudden provocation to A. A, on this provocation, fires a pistol at Y, neither intending nor knowing himself to be likely to kill Z, who is near him, but out of sight. A kills Z. Here A has not committed murder, but merely culpable homicide."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A is lawfully arrested by Z, a bailiff. A is excited to sudden and violent passion by the arrest, and kills Z. This is murder, in as much as the provocation was given by a thing done by a public servant in the exercise of his powers."
     },
     {
      "path": [
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A appears as a witness before Z, a Magistrate. Z says that he does not believe a word of A's deposition, and that A has perjured himself. A is moved to sudden passion by these words, and kills Z. This is murder."
     },
     {
      "path": [
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A attempts to pull Z's nose. Z, in the exercise of the right of private defence, lays hold of A to prevent him from doing so. A is moved to sudden and violent passion in consequence, and kills Z. This is murder, in as much as the provocation was giving by a thing done in the exercise of the right of private defence."
     },
     {
      "path": [
+      "illustration",
       "f"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(f) Z strikes B. B is by this provocation excited to violent rage. A, a bystander, intending to take advantage of B's rage, and to cause him to kill Z, puts a knife into B's hand for that purpose. B kills Z with the knife. Here B may have committed only culpable homicide, but A is guilty of murder."
     },
     {
      "path": [
-      "f"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 2. - Culpable homicide is not murder if the offender in the exercise in good faith of the right of private defence of person or property, exceeds the power given to him by law and causes the death of the person against whom he is exercising such right of defence without premeditation, and without any intention of doing more harm than is necessary for the purpose of such defence."
     },
     {
@@ -5943,23 +6051,23 @@
     },
     {
      "path": [
-      "f"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Z attempts to horsewhip A, not in such a manner as to cause grievous hurt to A. A draws out a pistol. Z persists in the assault. A believing in good faith that he can by no other means prevent himself from being horsewhipped, shoots Z dead. A has not committed murder, but only culpable homicide."
     },
     {
      "path": [
-      "f"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 3. - Culpable homicide is not murder if the offender, being a public servant or aiding a public servant acting for the advancement of public justice, exceeds the powers given to him by law, and causes death by doing an act which he, in good faith, believes to be lawful and necessary for the due discharge of his duty as such public servant and without ill-will towards the person whose death is caused."
     },
     {
      "path": [
-      "f"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 4. - Culpable homicide is not murder if it is committed without premeditation in a sudden fight in the heat of passion upon a sudden quarrel and without the offender's having taken undue advantage or acted in a cruel or unusual manner."
     },
     {
@@ -5982,8 +6090,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A, by instigation, voluntarily causes Z, a child to commit suicide. Here, on account of Z's youth, he was incapable of giving consent to his own death; A has therefore abetted murder."
     }
    ],
@@ -6135,6 +6245,7 @@
     },
     {
      "path": [
+      "2",
       "illustration"
      ],
      "kind": "illustration",
@@ -6143,33 +6254,37 @@
     {
      "path": [
       "2",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A shoots at Z with intention to kill him, under such circumstances that, if death ensued, A would be guilty of murder. A is liable to punishment under this section."
     },
     {
      "path": [
       "2",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, with the intention of causing the death of a child of tender years, exposes it in a desert place. A has committed the offence defined by this section, though the death of the child does not ensue."
     },
     {
      "path": [
       "2",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A, intending to murder Z, buys a gun and loads it. A has not yet committed the offence. A fires the gun at Z. He has committed the offence defined in this section, and, if by such firing he wounds Z, he is liable to the punishment provided by the latter part of sub-section (1)."
     },
     {
      "path": [
       "2",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A, intending to murder Z by poison, purchases poison and mixes the same with food which remains in A's keeping; A has not yet committed the offence defined in this section. A places the food on Z's table or delivers it to Z's servants to place it on Z's table. A has committed the offence defined in this section."
     }
    ],
@@ -6197,6 +6312,7 @@
      "from": [
       "109",
       "2",
+      "illustration",
       "c"
      ],
      "kind": "internal",
@@ -6232,8 +6348,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A, on grave and sudden provocation, fires a pistol at Z, under such circumstances that if he thereby caused death, he would be guilty of culpable homicide not amounting to murder. A has committed the offence defined in this section."
     }
    ],
@@ -6716,6 +6834,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -6723,9 +6842,10 @@
     },
     {
      "path": [
-      "1"
+      "1",
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A, intending of knowing himself to be likely permanently to disfigure Z's face, gives Z a blow which does not permanently disfigure Z's face, but which causes Z to suffer severe bodily pain for the space of fifteen days. A has voluntarily caused grievous hurt."
     },
     {
@@ -6924,6 +7044,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -6932,25 +7053,28 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, a police officer, tortures Z in order to induce Z to confess that he committed a crime. A is guilty of an offence under this section."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, a police officer, tortures B to induce him to point out where certain stolen property is deposited. A is guilty of an offence under this section."
     },
     {
      "path": [
       "1",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A, a revenue officer, tortures Z in order to compel him to pay certain arrears of revenue due from Z. A is guilty of an offence under this section."
     },
     {
@@ -7181,6 +7305,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -7188,9 +7313,10 @@
     },
     {
      "path": [
-      "1"
+      "1",
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A obstructs a path along which Z has a right to pass, A not believing in good faith that he has a right to stop the path. Z is thereby prevented from passing. A wrongfully restrains Z."
     },
     {
@@ -7218,6 +7344,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -7226,17 +7353,19 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A causes Z to go within a walled space, and locks Z in. Z is thus prevented from proceeding in any direction beyond the circumscribing line of wall. A wrongfully confines Z."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A places men with firearms at the outlets of a building, and tells Z that they will fire at Z if Z attempts to leave the building. A wrongfully confines Z."
     },
     {
@@ -7353,58 +7482,66 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) Z is sitting in a moored boat on a river. A unfastens the moorings, and thus intentionally causes the boat to drift down the stream. Here A intentionally causes motion to Z, and he does this by disposing substances in such a manner that the motion is produced without any other action on any person's part. A has therefore intentionally used force to Z; and if he has done so without Z's consent, in order to the committing of any offence, or intending or knowing it to be likely that this use of force will cause injury, fear or annoyance to Z, A has used criminal force to Z."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) Z is riding in a chariot. A lashes Z's horses, and thereby causes them to quicken their pace. Here A has caused change of motion to Z by inducing the animals to change their motion. A has therefore used force to Z; and if A has done this without Z's consent, intending or knowing it to be likely that he may thereby injure, frighten or annoy Z, A has used criminal force to Z."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) Z is riding in a palanquin. A, intending to rob Z, seizes the pole and stops the palanquin. Here A has caused cessation of motion to Z, and he has done this by his own bodily power. A has therefore used force to Z; and as A has acted thus intentionally, without Z's consent, in order to the commission of an offence. A has used criminal force to Z."
     },
     {
      "path": [
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A intentionally pushes against Z in the street. Here A has by his own bodily power moved his own person so as to bring it into contact with Z. He has therefore intentionally used force to Z; and if he has done so without Z's consent, intending or knowing it to be likely that he may thereby injure, frighten or annoy Z, he has used criminal force to Z."
     },
     {
      "path": [
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A throws a stone, intending or knowing it to be likely that the stone will be thus brought into contact with Z, or with Z's clothes, or with something carried by Z, or that it will strike water and dash up the water against Z's clothes or something carried by Z. Here, if the throwing of the stone produce the effect of causing any substance to come into contact with Z, or Z's clothes, A has used force to Z, and if he did so without Z's consent, intending thereby to injure, frighten or annoy Z, he has used criminal force to Z."
     },
     {
      "path": [
+      "illustration",
       "f"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(f) A intentionally pulls up a woman's veil. Here A intentionally uses force to her, and if he does so without her consent intending or knowing it to be likely that he may thereby injure, frighten or annoy her, he has used criminal force to her."
     },
     {
      "path": [
+      "illustration",
       "g"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(g) Z is bathing. A pours into the bath water which he knows to be boiling. Here A intentionally by his own bodily power causes such motion in the boiling water as brings that water into contact with Z, or with other water so situated that such contact must affect Z's sense of feeling; A has therefore intentionally used force to Z; and if he has done this without Z's consent intending or knowing it to be likely that he may thereby cause injury, fear or annoyance to Z, A has used criminal force."
     },
     {
      "path": [
+      "illustration",
       "h"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(h) A incites a dog to spring upon Z, without Z's consent. Here, if A intends to cause injury, fear or annoyance to Z, he uses criminal force to Z."
     }
    ],
@@ -7437,23 +7574,26 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A shakes his fist at Z, intending or knowing it to be likely that he may thereby cause Z to believe that A is about to strike Z. A has committed an assault."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A begins to unloose the muzzle of a ferocious dog, intending or knowing it to be likely that he may thereby cause Z to believe that he is about to cause the dog to attack Z. A has committed an assault upon Z."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A takes up a stick, saying to Z, \"I will give you a beating\". Here, though the words used by A could in no case amount to an assault, and though the mere gesture, unaccompanied by any other circumstances, might not amount to an assault, the gesture explained by the words may amount to an assault."
     }
    ],
@@ -7755,6 +7895,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -7763,17 +7904,19 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A kidnaps Z from India, intending or knowing it to be likely that Z may be sacrificed to an idol. A has committed the offence defined in this section."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A forcibly carries or entices B away from his home in order that B may be murdered. A has committed the offence defined in this section."
     },
     {
@@ -9411,7 +9554,15 @@
       "1"
      ],
      "kind": "sub",
-     "text": "(1) Whoever(a) by words, either spoken or written, or by signs or by visible representations or through electronic communication or otherwise, promotes or attempts to promote, on grounds of religion, race, place of birth, residence, language, caste or community or any other ground whatsoever, disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities; or"
+     "text": "(1) Whoever"
+    },
+    {
+     "path": [
+      "1",
+      "a"
+     ],
+     "kind": "clause",
+     "text": "(a) by words, either spoken or written, or by signs or by visible representations or through electronic communication or otherwise, promotes or attempts to promote, on grounds of religion, race, place of birth, residence, language, caste or community or any other ground whatsoever, disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities; or"
     },
     {
      "path": [
@@ -9437,7 +9588,7 @@
      "text": "(2) Whoever commits an offence specified in sub-section (1) in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies, shall be punished with imprisonment which may extend to five years and shall also be liable to fine."
     }
    ],
-   "text": "(1) Whoever(a) by words, either spoken or written, or by signs or by visible representations or through electronic communication or otherwise, promotes or attempts to promote, on grounds of religion, race, place of birth, residence, language, caste or community or any other ground whatsoever, disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities; or (b) commits any act which is prejudicial to the maintenance of harmony between different religious, racial, language or regional groups or castes or communities, and which disturbs or is likely to disturb the public tranquillity; or (c) organises any exercise, movement, drill or other similar activity intending that the participants in such activity shall use or be trained to use criminal force or violence or knowing it to be likely that the participants in such activity will use or be trained to use criminal force or violence, or participates in such activity intending to use or be trained to use criminal force or violence or knowing it to be likely that the participants in such activity will use or be trained to use criminal force or violence, against any religious, racial, language or regional group or caste or community and such activity for any reason whatsoever causes or is likely to cause fear or alarm or a feeling of insecurity amongst members of such religious, racial, language or regional group or caste or community, shall be punished with imprisonment which may extend to three years, or with fine, or with both. (2) Whoever commits an offence specified in sub-section (1) in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies, shall be punished with imprisonment which may extend to five years and shall also be liable to fine.",
+   "text": "(1) Whoever (a) by words, either spoken or written, or by signs or by visible representations or through electronic communication or otherwise, promotes or attempts to promote, on grounds of religion, race, place of birth, residence, language, caste or community or any other ground whatsoever, disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities; or (b) commits any act which is prejudicial to the maintenance of harmony between different religious, racial, language or regional groups or castes or communities, and which disturbs or is likely to disturb the public tranquillity; or (c) organises any exercise, movement, drill or other similar activity intending that the participants in such activity shall use or be trained to use criminal force or violence or knowing it to be likely that the participants in such activity will use or be trained to use criminal force or violence, or participates in such activity intending to use or be trained to use criminal force or violence or knowing it to be likely that the participants in such activity will use or be trained to use criminal force or violence, against any religious, racial, language or regional group or caste or community and such activity for any reason whatsoever causes or is likely to cause fear or alarm or a feeling of insecurity amongst members of such religious, racial, language or regional group or caste or community, shall be punished with imprisonment which may extend to three years, or with fine, or with both. (2) Whoever commits an offence specified in sub-section (1) in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies, shall be punished with imprisonment which may extend to five years and shall also be liable to fine.",
    "refs": [
     {
      "from": [
@@ -9551,8 +9702,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A, being an officer directed by law to take property in execution, in order to satisfy a decree pronounced in Z's favour by a Court, knowingly disobeys that direction of law, with the knowledge that he is likely thereby to cause injury to Z. A has committed the offence defined in this section."
     }
    ],
@@ -10021,16 +10174,18 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, being legally bound to appear before a High Court, in obedience to a subpoena issuing from that Court, intentionally omits to appear. A has committed the offence defined in this section."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, being legally bound to appear before a District Judge, as a witness, in obedience to a summons issued by that District Judge intentionally omits to appear. A has committed the offence defined in this section."
     }
    ],
@@ -10102,9 +10257,9 @@
     },
     {
      "path": [
-      "b"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A, being legally bound to produce a document before a District Court, intentionally omits to produce the same. A has committed the offence defined in this section."
     }
    ],
@@ -10185,16 +10340,18 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, a landholder, knowing of the commission of a murder within the limits of his estate, wilfully misinforms the Magistrate of the district that the death has occurred by accident in consequence of the bite of a snake. A is guilty of the offence defined in this section."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, a village watchman, knowing that a considerable body of strangers has passed through his village in order to commit a dacoity in the house of Z, a wealthy merchant residing in a neighbouring place, and being legally bound to give early and punctual information of the above fact to the officer of the nearest police station, wilfully misinforms the police officer that a body of suspicious characters passed through the village with a view to commit dacoity in a certain distant place in a different direction. Here A is guilty of the offence defined in this section."
     },
     {
@@ -10578,23 +10735,26 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A informs a Magistrate that Z, a police officer, subordinate to such Magistrate, has been guilty of neglect of duty or misconduct, knowing such information to be false, and knowing it to be likely that the information will cause the Magistrate to dismiss Z. A has committed the offence defined in this section."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A falsely informs a public servant that Z has contraband salt in a secret place, knowing such information to be false, and knowing that it is likely that the consequence of the information will be a search of Z's premises, attended with annoyance to Z. A has committed the offence defined in this section."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A falsely informs a policeman that he has been assaulted and robbed in the neighbourhood of a particular village. He does not mention the name of any person as one of his assailants, but knows it to be likely that in consequence of this information the police will make enquiries and institute searches in the village to the annoyance of the villagers or some of them. A has committed an offence under this section."
     }
    ],
@@ -10724,8 +10884,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "An order is promulgated by a public servant lawfully empowered to promulgate such order, directing that a religious procession shall not pass down a certain street. A knowingly disobeys the order, and thereby causes danger of riot. A has committed the offence defined in this section."
     }
    ],
@@ -10807,37 +10969,42 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, in support of a just claim which B has against Z for one thousand rupees, falsely swears on a trial that he heard Z admit the justice of B's claim. A has given false evidence."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, being bound by an oath to state the truth, states that he believes a certain signature to be the handwriting of Z, when he does not believe it to be the handwriting of Z. Here A states that which he knows to be false, and therefore gives false evidence."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A, knowing the general character of Z's handwriting, states that he believes a certain signature to be the handwriting of Z; A in good faith believing it to be so. Here A's statement is merely as to his belief, and is true as to his belief, and therefore, although the signature may not be the handwriting of Z, A has not given false evidence."
     },
     {
      "path": [
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A, being bound by an oath to state the truth, states that he knows that Z was at a particular place on a particular day, not knowing anything upon the subject. A gives false evidence whether Z was at that place on the day named or not."
     },
     {
      "path": [
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A, an interpreter or translator, gives or certifies as a true interpretation or translation of a statement or document which he is bound by oath to interpret or translate truly, that which is not and which he does not believe to be a true interpretation or translation. A has given false evidence."
     }
    ],
@@ -10863,23 +11030,26 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A puts jewels into a box belonging to Z, with the intention that they may be found in that box, and that this circumstance may cause Z to be convicted of theft. A has fabricated false evidence."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A makes a false entry in his shop-book for the purpose of using it as corroborative evidence in a Court. A has fabricated false evidence."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A, with the intention of causing Z to be convicted of a criminal conspiracy, writes a letter in imitation of Z's handwriting, purporting to be addressed to an accomplice in such criminal conspiracy, and puts the letter in a place which he knows that the officers of the police are likely to search. A has fabricated false evidence."
     }
    ],
@@ -10923,6 +11093,7 @@
     },
     {
      "path": [
+      "2",
       "illustration"
      ],
      "kind": "illustration",
@@ -10930,9 +11101,10 @@
     },
     {
      "path": [
-      "2"
+      "2",
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A, in an enquiry before a Magistrate for the purpose of ascertaining whether Z ought to be committed for trial, makes on oath a statement which he knows to be false. As this enquiry is a stage of a judicial proceeding, A has given false evidence."
     },
     {
@@ -10945,6 +11117,7 @@
     },
     {
      "path": [
+      "2",
       "illustration"
      ],
      "kind": "illustration",
@@ -10952,9 +11125,10 @@
     },
     {
      "path": [
-      "2"
+      "2",
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A, in an enquiry before an officer deputed by a Court to ascertain on the spot the boundaries of land, makes on oath a statement which he knows to be false. As this enquiry is a stage of a judicial proceeding, A has given false evidence."
     }
    ],
@@ -11058,8 +11232,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A gives false evidence before a Court, intending thereby to cause Z to be convicted of a dacoity. The punishment of dacoity is imprisonment for life, or rigorous imprisonment for a term which may extend to ten years, with or without fine. A, therefore, is liable to imprisonment for life or imprisonment, with or without fine."
     }
    ],
@@ -11243,9 +11419,9 @@
     },
     {
      "path": [
-      "c"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. A is liable to imprisonment of either description for seven years, and also to fine."
     }
    ],
@@ -11655,8 +11831,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A institutes a suit against Z. Z, knowing that A is likely to obtain a decree against him, fraudulently suffers a judgment to pass against him for a larger amount at the suit of B, who has no just claim against him, in order that B, either on his own account or for the benefit of Z, may share in the proceeds of any sale of Z's property which may be made under A's decree. Z has committed an offence under this section."
     }
    ],
@@ -11770,8 +11948,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A, knowing that B has committed dacoity, knowingly conceals B in order to screen him from legal punishment. Here, as B is liable to imprisonment for life, A is liable to imprisonment of either description for a term not exceeding three years, and is also liable to fine."
     }
    ],
@@ -13325,6 +13505,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -13333,129 +13514,145 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A cuts down a tree on Z's ground, with the intention of dishonestly taking the tree out of Z's possession without Z's consent. Here, as soon as A has severed the tree in order to such taking, he has committed theft."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A puts a bait for dogs in his pocket, and thus induces Z's dog to follow it. Here, if A's intention be dishonestly to take the dog out of Z's possession without Z's consent. A has committed theft as soon as Z's dog has begun to follow A."
     },
     {
      "path": [
       "1",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A meets a bullock carrying a box of treasure. He drives the bullock in a certain direction, in order that he may dishonestly take the treasure. As soon as the bullock begins to move, A has committed theft of the treasure."
     },
     {
      "path": [
       "1",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A being Z's servant, and entrusted by Z with the care of Z's plate, dishonestly runs away with the plate, without Z's consent. A has committed theft."
     },
     {
      "path": [
       "1",
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) Z, going on a journey, entrusts his plate to A, the keeper of a warehouse, till Z shall return. A carries the plate to a goldsmith and sells it. Here the plate was not in Z's possession. It could not therefore be taken out of Z's possession, and A has not committed theft, though he may have committed criminal breach of trust."
     },
     {
      "path": [
       "1",
+      "illustration",
       "f"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(f) A finds a ring belonging to Z on a table in the house which Z occupies. Here the ring is in Z's possession, and if A dishonestly removes it, A commits theft."
     },
     {
      "path": [
       "1",
+      "illustration",
       "g"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(g) A finds a ring lying on the highroad, not in the possession of any person. A, by taking it, commits no theft, though he may commit criminal misappropriation of property."
     },
     {
      "path": [
       "1",
+      "illustration",
       "h"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(h) A sees a ring belonging to Z lying on a table in Z's house. Not venturing to misappropriate the ring immediately for fear of search and detection, A hides the ring in a place where it is highly improbable that it will ever be found by Z, with the intention of taking the ring from the hiding place and selling it when the loss is forgotten. Here A, at the time of first moving the ring, commits theft."
     },
     {
      "path": [
       "1",
+      "illustration",
       "i"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(i) A delivers his watch to Z, a jeweler, to be regulated. Z carries it to his shop. A, not owing to the jeweler any debt for which the jeweler might lawfully detain the watch as a security, enters the shop openly, takes his watch by force out of Z's hand, and carries it away. Here A, though he may have committed criminal trespass and assault, has not committed theft, in as much as what he did was not done dishonestly."
     },
     {
      "path": [
       "1",
+      "illustration",
       "j"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(j) If A owes money to Z for repairing the watch, and if Z retains the watch lawfully as a security for the debt, and A takes the watch out of Z's possession, with the intention of depriving Z of the property as a security for his debt, he commits theft, in as much as he takes it dishonestly."
     },
     {
      "path": [
       "1",
+      "illustration",
       "k"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(k) Again, if A, having pawned his watch to Z, takes it out of Z's possession without Z's consent, not having paid what he borrowed on the watch, he commits theft, though the watch is his own property in as much as he takes it dishonestly."
     },
     {
      "path": [
       "1",
+      "illustration",
       "l"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(l) A takes an article belonging to Z out of Z's possession without Z's consent, with the intention of keeping it until he obtains money from Z as a reward for its restoration. Here A takes dishonestly; A has therefore committed theft."
     },
     {
      "path": [
       "1",
+      "illustration",
       "m"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(m) A, being on friendly terms with Z, goes into Z's library in Z's absence, and takes away a book without Z's express consent for the purpose merely of reading it, and with the intention of returning it. Here, it is probable that A may have conceived that he had Z's implied consent to use Z's book. If this was A's impression, A has not committed theft."
     },
     {
      "path": [
       "1",
+      "illustration",
       "n"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(n) A asks charity from Z's wife. She gives A money, food and clothes, which A knows to belong to Z her husband. Here it is probable that A may conceive that Z's wife is authorised to give away alms. If this was A's impression, A has not committed theft."
     },
     {
      "path": [
       "1",
+      "illustration",
       "o"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(o) A is the paramour of Z's wife. She gives a valuable property, which A knows to belong to her husband Z, and to be such property as she has no authority from Z to give. If A takes the property dishonestly, he commits theft."
     },
     {
      "path": [
       "1",
+      "illustration",
       "p"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(p) A, in good faith, believing property belonging to Z to be A's own property, takes that property out of Z's possession. Here, as A does not take dishonestly, he does not commit theft."
     },
     {
@@ -13577,16 +13774,18 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A commits theft on property in Z's possession; and while committing this theft, he has a loaded pistol under his garment, having provided this pistol for the purpose of hurting Z in case Z should resist. A has committed the offence defined in this section."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A picks Z's pocket, having posted several of his companions near him, in order that they may restrain Z, if Z should perceive what is passing and should resist, or should attempt to apprehend A. A has committed the offence defined in this section."
     }
    ],
@@ -13607,6 +13806,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -13615,41 +13815,46 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A threatens to publish a defamatory libel concerning Z unless Z gives him money. He thus induces Z to give him money. A has committed extortion."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A threatens Z that he will keep Z's child in wrongful confinement, unless Z will sign and deliver to A a promissory note binding Z to pay certain monies to A. Z signs and delivers the note. A has committed extortion."
     },
     {
      "path": [
       "1",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A threatens to send club-men to plough up Z's field unless Z will sign and deliver to B a bond binding Z under a penalty to deliver certain produce to B, and thereby induces Z to sign and deliver the bond. A has committed extortion."
     },
     {
      "path": [
       "1",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A, by putting Z in fear of grievous hurt, dishonestly induces Z to sign or affix his seal to a blank paper and deliver it to A. Z signs and delivers the paper to A. Here, as the paper so signed may be converted into a valuable security. A has committed extortion."
     },
     {
      "path": [
       "1",
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A threatens Z by sending a message through an electronic device that \"Your child is in my possession, and will be put to death unless you send me one lakh rupees.\" A thus induces Z to give him money. A has committed extortion."
     },
     {
@@ -13734,6 +13939,7 @@
     },
     {
      "path": [
+      "3",
       "illustration"
      ],
      "kind": "illustration",
@@ -13742,33 +13948,37 @@
     {
      "path": [
       "3",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A holds Z down, and fraudulently takes Z's money and jewels from Z's clothes, without Z's consent. Here A has committed theft, and, in order to the committing of that theft, has voluntarily caused wrongful restraint to Z. A has therefore committed robbery."
     },
     {
      "path": [
       "3",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A meets Z on the high road, shows a pistol, and demands Z's purse. Z, in consequence, surrenders his purse. Here A has extorted the purse from Z by putting him in fear of instant hurt, and being at the time of committing the extortion in his presence. A has therefore committed robbery."
     },
     {
      "path": [
       "3",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A meets Z and Z's child on the high road. A takes the child, and threatens to fling it down a precipice, unless Z delivers his purse. Z, in consequence, delivers his purse. Here A has extorted the purse from Z, by causing Z to be in fear of instant hurt to the child who is there present. A has therefore committed robbery on Z."
     },
     {
      "path": [
       "3",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A obtains property from Z by saying-\"Your child is in the hands of my gang, and will be put to death unless you send us ten thousand rupees\". This is extortion, and punishable as such; but it is not robbery, unless Z is put in fear of the instant death of his child."
     },
     {
@@ -13908,23 +14118,26 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A takes property belonging to Z out of Z's possession, in good faith believing at the time when he takes it, that the property belongs to himself. A is not guilty of theft; but if A, after discovering his mistake, dishonestly appropriates the property to his own use, he is guilty of an offence under this section."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, being on friendly terms with Z, goes into Z's library in Z's absence, and takes away a book without Z's express consent. Here, if A was under the impression that he had Z's implied consent to take the book for the purpose of reading it, A has not committed theft. But, if A afterwards sells the book for his own benefit, he is guilty of an offence under this section."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A and B, being, joint owners of a horse. A takes the horse out of B's possession, intending to use it. Here, as A has a right to use the horse, he does not dishonestly misappropriate it. But, if A sells the horse and appropriates the whole proceeds to his own use, he is guilty of an offence under this section."
     },
     {
@@ -13942,8 +14155,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A finds a Government promissory note belonging to Z, bearing a blank endorsement. A, knowing that the note belongs to Z, pledges it with a banker as a security for a loan, intending at a future time to restore it to Z. A has committed an offence under this section."
     },
     {
@@ -13972,44 +14187,50 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A finds a rupee on the high road, not knowing to whom the rupee belongs, A picks up the rupee. Here A has not committed the offence defined in this section."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A finds a letter on the road, containing a bank-note. From the direction and contents of the letter he learns to whom the note belongs. He appropriates the note. He is guilty of an offence under this section."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A finds a cheque payable to bearer. He can form no conjecture as to the person who has lost the cheque. But the name of the person, who has drawn the cheque, appears. A knows that this person can direct him to the person in whose favour the cheque was drawn. A appropriates the cheque without attempting to discover the owner. He is guilty of an offence under this section."
     },
     {
      "path": [
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A sees Z drop his purse with money in it. A picks up the purse with the intention of restoring it to Z, but afterwards appropriates it to his own use. A has committed an offence under this section."
     },
     {
      "path": [
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A finds a purse with money, not knowing to whom it belongs; he afterwards discovers that it belongs to Z, and appropriates it to his own use. A is guilty of an offence under this section."
     },
     {
      "path": [
+      "illustration",
       "f"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(f) A finds a valuable ring, not knowing to whom it belongs. A sells it immediately without attempting to discover the owner. A is guilty of an offence under this section."
     }
    ],
@@ -14034,8 +14255,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "Z dies in possession of furniture and money. His servant A, before the money comes into the possession of any person entitled to such possession, dishonestly misappropriates it. A has committed the offence defined in this section."
     }
    ],
@@ -14072,6 +14295,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -14080,49 +14304,55 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, being executor to the will of a deceased person, dishonestly disobeys the law which directs him to divide the effects according to the will, and appropriates them to his own use. A has committed criminal breach of trust."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A is a warehouse-keeper Z going on a journey, entrusts his furniture to A, under a contract that it shall be returned on payment of a stipulated sum for warehouse room. A dishonestly sells the goods. A has committed criminal breach of trust."
     },
     {
      "path": [
       "1",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A, residing in Kolkata, is agent for Z, residing at Delhi. There is an express or implied contract between A and Z, that all sums remitted by Z to A shall be invested by A, according to Z's direction. Z remits one lakh of rupees to A, with directions to A to invest the same in Company's paper. A dishonestly disobeys the directions and employs the money in his own business. A has committed criminal breach of trust."
     },
     {
      "path": [
       "1",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) But if A, in illustration (c), not dishonestly but in good faith, believing that it will be more for Z's advantage to hold shares in the Bank of Bengal, disobeys Z's directions, and buys shares in the Bank of Bengal, for Z, instead of buying Company's paper, here, though Z should suffer loss, and should be entitled to bring a civil action against A, on account of that loss, yet A, not having acted dishonestly, has not committed criminal breach of trust."
     },
     {
      "path": [
       "1",
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A, a revenue-officer, is entrusted with public money and is either directed by law, or bound by a contract, express or implied, with the Government, to pay into a certain treasury all the public money which he holds. A dishonestly appropriates the money. A has committed criminal breach of trust."
     },
     {
      "path": [
       "1",
+      "illustration",
       "f"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(f) A, a carrier, is entrusted by Z with property to be carried by land or by water. A dishonestly misappropriates the property. A has committed criminal breach of trust."
     },
     {
@@ -14235,6 +14465,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -14243,73 +14474,82 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, by falsely pretending to be in the Civil Service, intentionally deceives Z, and thus dishonestly induces Z to let him have on credit goods for which he does not mean to pay. A cheats."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, by putting a counterfeit mark on an article, intentionally deceives Z into a belief that this article was made by a certain celebrated manufacturer, and thus dishonestly induces Z to buy and pay for the article. A cheats."
     },
     {
      "path": [
       "1",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A, by exhibiting to Z a false sample of an article intentionally deceives Z into believing that the article corresponds with the sample, and thereby dishonestly induces Z to buy and pay for the article. A cheats."
     },
     {
      "path": [
       "1",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A, by tendering in payment for an article a bill on a house with which A keeps no money, and by which A expects that the bill will be dishonoured, intentionally deceives Z, and thereby dishonestly induces Z to deliver the article, intending not to pay for it. A cheats."
     },
     {
      "path": [
       "1",
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A, by pledging as diamonds articles which he knows are not diamonds, intentionally deceives Z, and thereby dishonestly induces Z to lend money. A cheats."
     },
     {
      "path": [
       "1",
+      "illustration",
       "f"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(f) A intentionally deceives Z into a belief that A means to repay any money that Z may lend to him and thereby dishonestly induces Z to lend him money, A not intending to repay it. A cheats."
     },
     {
      "path": [
       "1",
+      "illustration",
       "g"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(g) A intentionally deceives Z into a belief that A means to deliver to Z a certain quantity of indigo plant which he does not intend to deliver, and thereby dishonestly induces Z to advance money upon the faith of such delivery. A cheats; but if A, at the time of obtaining the money, intends to deliver the indigo plant, and afterwards breaks his contract and does not deliver it, he does not cheat, but is liable only to a civil action for breach of contract."
     },
     {
      "path": [
       "1",
+      "illustration",
       "h"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(h) A intentionally deceives Z into a belief that A has performed A's part of a contract made with Z, which he has not performed, and thereby dishonestly induces Z to pay money. A cheats."
     },
     {
      "path": [
       "1",
+      "illustration",
       "i"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(i) A sells and conveys an estate to B. A, knowing that in consequence of such sale he has no right to the property, sells or mortgages the same to Z, without disclosing the fact of the previous sale and conveyance to B, and receives the purchase or mortgage money from Z. A cheats."
     },
     {
@@ -14359,6 +14599,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -14367,17 +14608,19 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A cheats by pretending to be a certain rich banker of the same name. A cheats by personation."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A cheats by pretending to be B, a person who is deceased. A cheats by personation."
     },
     {
@@ -14477,6 +14720,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -14485,65 +14729,73 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A voluntarily burns a valuable security belonging to Z intending to cause wrongful loss to Z. A has committed mischief."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A introduces water into an ice-house belonging to Z and thus causes the ice to melt, intending wrongful loss to Z. A has committed mischief."
     },
     {
      "path": [
       "1",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A voluntarily throws into a river a ring belonging to Z, with the intention of thereby causing wrongful loss to Z. A has committed mischief."
     },
     {
      "path": [
       "1",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A, knowing that his effects are about to be taken in execution in order to satisfy a debt due from him to Z, destroys those effects, with the intention of thereby preventing Z from obtaining satisfaction of the debt, and of thus causing damage to Z. A has committed mischief."
     },
     {
      "path": [
       "1",
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A having insured a ship, voluntarily causes the same to be cast away, with the intention of causing damage to the underwriters. A has committed mischief."
     },
     {
      "path": [
       "1",
+      "illustration",
       "f"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(f) A causes a ship to be cast away, intending thereby to cause damage to Z who has lent money on bottomry on the ship. A has committed mischief."
     },
     {
      "path": [
       "1",
+      "illustration",
       "g"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(g) A, having joint property with Z in a horse, shoots the horse, intending thereby to cause wrongful loss to Z. A has committed mischief."
     },
     {
      "path": [
       "1",
+      "illustration",
       "h"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(h) A causes cattle to enter upon a field belonging to Z, intending to cause and knowing that he is likely to cause damage to Z's crop. A has committed mischief."
     },
     {
@@ -14840,6 +15092,7 @@
     },
     {
      "path": [
+      "2",
       "illustration"
      ],
      "kind": "illustration",
@@ -14848,65 +15101,73 @@
     {
      "path": [
       "2",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A commits house-trespass by making a hole through the wall of Z's house, and putting his hand through the aperture. This is house-breaking."
     },
     {
      "path": [
       "2",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A commits house-trespass by creeping into a ship at a port-hole between decks. This is house-breaking."
     },
     {
      "path": [
       "2",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A commits house-trespass by entering Z's house through a window. This is house-breaking."
     },
     {
      "path": [
       "2",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A commits house-trespass by entering Z's house through the door, having opened a door which was fastened. This is house-breaking."
     },
     {
      "path": [
       "2",
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A commits house-trespass by entering Z's house through the door, having lifted a latch by putting a wire through a hole in the door. This is house-breaking."
     },
     {
      "path": [
       "2",
+      "illustration",
       "f"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(f) A finds the key of Z's house door, which Z had lost, and commits house-trespass by entering Z's house, having opened the door with that key. This is house-breaking."
     },
     {
      "path": [
       "2",
+      "illustration",
       "g"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(g) Z is standing in his doorway. A forces a passage by knocking Z down, and commits house-trespass by entering the house. This is house-breaking."
     },
     {
      "path": [
       "2",
+      "illustration",
       "h"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(h) Z, the door-keeper of Y, is standing in Y's doorway. A commits house-trespass by entering the house, having deterred Z from opposing him by threatening to beat him. This is house-breaking."
     }
    ],
@@ -15123,79 +15384,90 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A has a letter of credit upon B for rupees 10,000, written by Z. A, in order to defraud B, adds cipher to the 10,000, and makes the sum 1,00,000 intending that it may be believed by B that Z so wrote the letter. A has committed forgery."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, without Z's authority, affixes Z's seal to a document purporting to be a conveyance of an estate from Z to A, with the intention of selling the estate to B and thereby of obtaining from B the purchase-money. A has committed forgery."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A picks up a cheque on a banker signed by B, payable to bearer, but without any sum having been inserted in the cheque. A fraudulently fills up the cheque by inserting the sum of ten thousand rupees. A commits forgery."
     },
     {
      "path": [
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A leaves with B, his agent, a cheque on a banker, signed by A, without inserting the sum payable and authorises B to fill up the cheque by inserting a sum not exceeding ten thousand rupees for the purpose of making certain payments. B fraudulently fills up the cheque by inserting the sum of twenty thousand rupees. B commits forgery."
     },
     {
      "path": [
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A draws a bill of exchange on himself in the name of B without B's authority, intending to discount it as a genuine bill with a banker and intending to take up the bill on its maturity. Here, as A draws the bill with intent to deceive the banker by leading him to suppose that he had the security of B, and thereby to discount the bill, A is guilty of forgery."
     },
     {
      "path": [
+      "illustration",
       "f"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(f) Z's will contains these words-\"I direct that all my remaining property be equally divided between A, B and C\". A dishonestly scratches out B's name, intending that it may be believed that the whole was left to himself and C. A has committed forgery."
     },
     {
      "path": [
+      "illustration",
       "g"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(g) A endorses a Government promissory note and makes it payable to Z or his order by writing on the bill the words \"Pay to Z or his order\" and signing the endorsement. B dishonestly erases the words \"Pay to Z or his order\", and thereby converts the special endorsement into a blank endorsement. B commits forgery."
     },
     {
      "path": [
+      "illustration",
       "h"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(h) A sells and conveys an estate to Z. A afterwards, in order to defraud Z of his estate, executes a conveyance of the same estate to B, dated six months earlier than the date of the conveyance to Z, intending it to be believed that he had conveyed the estate to B before he conveyed it to Z. A has committed forgery."
     },
     {
      "path": [
+      "illustration",
       "i"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(i) Z dictates his will to A. A intentionally writes down a different legatee from the legatee named by Z, and by representing to Z that he has prepared the will according to his instructions, induces Z to sign the will. A has committed forgery."
     },
     {
      "path": [
+      "illustration",
       "j"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(j) A writes a letter and signs it with B's name without B's authority, certifying that A is a man of good character and in distressed circumstances from unforeseen misfortune, intending by means of such letter to obtain alms from Z and other persons. Here, as A made a false document in order to induce Z to part with property, A has committed forgery."
     },
     {
      "path": [
+      "illustration",
       "k"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(k) A without B's authority writes a letter and signs it in B's name certifying to A's character, intending thereby to obtain employment under Z. A has committed forgery in as much as he intended to deceive Z by the forged certificate, and thereby to induce Z to enter into an express or implied contract for service."
     },
     {
@@ -15214,37 +15486,42 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A signs his own name to a bill of exchange, intending that it may be believed that the bill was drawn by another person of the same name. A has committed forgery."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A writes the word \"accepted\" on a piece of paper and signs it with Z's name, in order that B may afterwards write on the paper a bill of exchange drawn by B upon Z, and negotiate the bill as though it had been accepted by Z. A is guilty of forgery; and if B, knowing the fact, draws the bill upon the paper pursuant to A's intention, B is also guilty of forgery."
     },
     {
      "path": [
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A picks up a bill of exchange payable to the order of a different person of the same name. A endorses the bill in his own name, intending to cause it to be believed that it was endorsed by the person to whose order it was payable; here A has committed forgery."
     },
     {
      "path": [
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A purchases an estate sold under execution of a decree against B. B, after the seizure of the estate, in collusion with Z, executes a lease of the estate, to Z at a nominal rent and for a long period and dates the lease six months prior to the seizure, with intent to defraud A, and to cause it to be believed that the lease was granted before the seizure. B, though he executes the lease in his own name, commits forgery by antedating it."
     },
     {
      "path": [
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) A, a trader, in anticipation of insolvency, lodges effects with B for A's benefit, and with intent to defraud his creditors; and in order to give a colour to the transaction, writes a promissory note binding himself to pay to B a sum for value received, and antedates the note, intending that it may be believed to have been made before A was on the point of insolvency. A has committed forgery under the first head of the definition."
     },
     {
@@ -15262,8 +15539,10 @@
      "text": "Illustration."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "illustration"
+     ],
+     "kind": "illustration",
      "text": "A draws a bill of exchange upon a fictitious person, and fraudulently accepts the bill in the name of such fictitious person with intent to negotiate it. A commits forgery."
     },
     {
@@ -15804,6 +16083,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -15811,9 +16091,10 @@
     },
     {
      "path": [
-      "1"
+      "1",
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A, for the purpose of inducing B to resist from prosecuting a civil suit, threatens to burn B's house. A is guilty of criminal intimidation."
     },
     {
@@ -15973,16 +16254,18 @@
     },
     {
      "path": [
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A sits dharna at Z's door with the intention of causing it to be believed that, by so sitting, he renders Z an object of Divine displeasure. A has committed the offence defined in this section."
     },
     {
      "path": [
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A threatens Z that, unless Z performs a certain act, A will kill one of A's own children, under such circumstances that the killing would be believed to render Z an object of Divine displeasure. A has committed the offence defined in this section."
     }
    ],
@@ -16049,6 +16332,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -16057,53 +16341,57 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A says- \"Z is an honest man; he never stole B's watch\"; intending to cause it to be believed that Z did steal B's watch. This is defamation, unless it falls within one of the exceptions."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A is asked who stole B's watch. A points to Z, intending to cause it to be believed that Z stole B's watch. This is defamation, unless it falls within one of the exceptions."
     },
     {
      "path": [
       "1",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) A draws a picture of Z running away with B's watch, intending it to be believed that Z stole B's watch. This is defamation, unless it falls within one of the exceptions."
     },
     {
      "path": [
       "1",
-      "c"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 1. - It is not defamation to impute anything which is true concerning any person, if it be for the public good that the imputation should be made or published. Whether or not it is for the public good is a question of fact."
     },
     {
      "path": [
       "1",
-      "c"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 2. - It is not defamation to express in good faith any opinion whatever respecting the conduct of a public servant in the discharge of his public functions, or respecting his character, so far as his character appears in that conduct, and no further."
     },
     {
      "path": [
       "1",
-      "c"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 3. - It is not defamation to express in good faith any opinion whatever respecting the conduct of any person touching any public question, and respecting his character, so far as his character appears in that conduct, and no further."
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -16112,17 +16400,17 @@
     {
      "path": [
       "1",
-      "c"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "It is not defamation in A to express in good faith any opinion whatever respecting Z's conduct in petitioning Government on a public question, in signing a requisition for a meeting on a public question, in presiding or attending at such meeting, in forming or joining any society which invites the public support, in voting or canvassing for a particular candidate for any situation in the efficient discharge of the duties of which the public is interested."
     },
     {
      "path": [
       "1",
-      "c"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 4. - It is not defamation to publish substantially true report of the proceedings of a Court, or of the result of any such proceedings."
     },
     {
@@ -16142,6 +16430,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -16150,25 +16439,27 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A says-\"I think Z's evidence on that trial is so contradictory that he must be stupid or dishonest\". A is within this exception if he says this in good faith, in as much as the opinion which he expresses respects Z's character as it appears in Z's conduct as a witness, and no further."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) But if A says-\"I do not believe what Z asserted at that trial because I know him to be a man without veracity\"; A is not within this exception, in as much as the opinion which expresses of Z's character, is an opinion not founded on Z's conduct as a witness."
     },
     {
      "path": [
       "1",
-      "b"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 6. - It is not defamation to express in good faith any opinion respecting the merits of any performance which its author has submitted to the judgment of the public, or respecting the character of the author so far as his character appears in such performance, and no further."
     },
     {
@@ -16181,6 +16472,7 @@
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -16189,53 +16481,59 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A person who publishes a book, submits that book to the judgment of the public."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A person who makes a speech in public, submits that speech to the judgment of the public."
     },
     {
      "path": [
       "1",
+      "illustration",
       "c"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(c) An actor or singer who appears on a public stage, submits his acting or singing to the judgment of the public."
     },
     {
      "path": [
       "1",
+      "illustration",
       "d"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(d) A says of a book published by Z-\"Z's book is foolish; Z must be a weak man. Z's book is indecent; Z must be a man of impure mind\". A is within the exception, if he says this in good faith, in as much as the opinion which he expresses of Z respects Z's character only so far as it appears in Z's book, and no further."
     },
     {
      "path": [
       "1",
+      "illustration",
       "e"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(e) But if A says \"I am not surprised that Z's book is foolish and indecent, for he is a weak man and a libertine\". A is not within this exception, in as much as the opinion which he expresses of Z's character is an opinion not founded on Z's book."
     },
     {
      "path": [
       "1",
-      "e"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 7. - It is not defamation in a person having over another any authority, either conferred by law or arising out of a lawful contract made with that other, to pass in good faith any censure on the conduct of that other in matters to which such lawful authority relates."
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -16244,21 +16542,22 @@
     {
      "path": [
       "1",
-      "e"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A Judge censuring in good faith the conduct of a witness, or of an officer of the Court; a head of a department censuring in good faith those who are under his orders, a parent censuring in good faith a child in the presence of other children; a school master, whose authority is derived from a parent, censuring in good faith a pupil in the presence of other pupils; a master censuring a servant in good faith for remissness in service; a banker censuring in good faith the cashier of his bank for the conduct of such cashier as such cashier are within this exception."
     },
     {
      "path": [
       "1",
-      "e"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 8. - It is not defamation to prefer in good faith an accusation against any person to any of those who have lawful authority over that person with respect to the subject-matter of accusation."
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -16267,21 +16566,22 @@
     {
      "path": [
       "1",
-      "e"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "If A in good faith accuses Z before a Magistrate; if A in good faith complains of the conduct of Z, a servant, to Z's master; if A in good faith complains of the conduct of Z, a child, to Z's father, A is within this exception."
     },
     {
      "path": [
       "1",
-      "e"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 9. - It is not defamation to make an imputation on the character of another provided that the imputation be made in good faith for the protection of the interests of the person making it, or of any other person, or for the public good."
     },
     {
      "path": [
+      "1",
       "illustration"
      ],
      "kind": "illustration",
@@ -16290,25 +16590,27 @@
     {
      "path": [
       "1",
+      "illustration",
       "a"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(a) A, a shopkeeper, says to B, who manages his business-\"Sell nothing to Z unless he pays you ready money, for I have no opinion of his honesty\". A is within the exception, if he has made this imputation on Z in good faith for the protection of his own interests."
     },
     {
      "path": [
       "1",
+      "illustration",
       "b"
      ],
-     "kind": "clause",
+     "kind": "illustration",
      "text": "(b) A, a Magistrate, in making a report to his own superior officer, casts an imputation on the character of Z. Here, if the imputation is made in good faith, and for the public good, A is within the exception."
     },
     {
      "path": [
       "1",
-      "b"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "Exception 10. - It is not defamation to convey a caution, in good faith, to one person against another, provided that such caution be intended for the good of the person to whom it is conveyed, or of some person in whom that person is interested, or for the public good."
     },
     {

@@ -59,44 +59,6 @@
   "severity": 0
  },
  {
-  "death": true,
-  "life": false,
-  "life_natural": false,
-  "kind": "none",
-  "min_months": null,
-  "max_months": null,
-  "fine": "none",
-  "fine_min": null,
-  "fine_max": null,
-  "community_service": false,
-  "relative": true,
-  "section": "46",
-  "path": [
-   "b"
-  ],
-  "text": "be punished in the same manner as if B had been capable by law of committing an offence, and had committed murder, and he is therefore subject to the punishment of death",
-  "provision": "(b) A, with the intention of murdering Z, instigates B, a child under seven years of age, to do an act which causes Z's death. B, in consequence of the abetment, does the act in the absence of A and thereby causes Z's death. Here, though B was not capable by law of committing an offence, A is liable to be punished in the same manner as if B had been capable by law of committing an offence, and had committed murder, and he is therefore subject to the punishment of death.",
-  "severity": 100002
- },
- {
-  "death": false,
-  "life": false,
-  "life_natural": false,
-  "kind": "none",
-  "min_months": null,
-  "max_months": null,
-  "fine": "none",
-  "fine_min": null,
-  "fine_max": null,
-  "community_service": false,
-  "relative": true,
-  "section": "46",
-  "path": [],
-  "text": "be punished for his offence with the punishment for murder; and, as A instigated B to commit the offence, A is also liable to the same punishment",
-  "provision": "A instigates B to instigate C to murder Z. B accordingly instigates C to murder Z, and C commits that offence in consequence of B's instigation. B is liable to be punished for his offence with the punishment for murder; and, as A instigated B to commit the offence, A is also liable to the same punishment.",
-  "severity": 0
- },
- {
   "death": false,
   "life": false,
   "life_natural": false,
@@ -130,24 +92,6 @@
   "path": [],
   "text": "be punished with the punishment provided for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other",
   "provision": "Whoever abets the commission of an offence shall, if the person abetted does the act with a different intention or knowledge from that of the abettor, be punished with the punishment provided for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other.",
-  "severity": 0
- },
- {
-  "death": false,
-  "life": false,
-  "life_natural": false,
-  "kind": "none",
-  "min_months": null,
-  "max_months": null,
-  "fine": "none",
-  "fine_min": null,
-  "fine_max": null,
-  "community_service": false,
-  "relative": true,
-  "section": "53",
-  "path": [],
-  "text": "be punished with the punishment provided for murder",
-  "provision": "A instigates B to cause grievous hurt to Z. B, in consequence of the instigation, causes grievous hurt to Z. Z dies in consequence. Here, if A knew that the grievous hurt abetted was likely to cause death, A is liable to be punished with the punishment provided for murder.",
   "severity": 0
  },
  {
@@ -3026,6 +2970,24 @@
   "text": "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine or with both",
   "provision": "Whoever, except as hereinafter excepted, knowing or having reason to believe that an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, has deserted, harbours such officer, soldier, sailor or airman, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine or with both.",
   "severity": 24
+ },
+ {
+  "death": false,
+  "life": false,
+  "life_natural": false,
+  "kind": "none",
+  "min_months": null,
+  "max_months": null,
+  "fine": "mandatory",
+  "fine_min": null,
+  "fine_max": 3000,
+  "community_service": false,
+  "relative": false,
+  "section": "165",
+  "path": [],
+  "text": "be liable to a penalty not exceeding three thousand rupees, if he might have known of such concealment but for some neglect of his duty as such master or person in charge, or but for some want of discipline on board of the vessel",
+  "provision": "The master or person in charge of a merchant vessel, on board of which any deserter from the Army, Navy or Air Force of the Government of India is concealed, shall, though ignorant of such concealment, be liable to a penalty not exceeding three thousand rupees, if he might have known of such concealment but for some neglect of his duty as such master or person in charge, or but for some want of discipline on board of the vessel.",
+  "severity": 0
  },
  {
   "death": false,

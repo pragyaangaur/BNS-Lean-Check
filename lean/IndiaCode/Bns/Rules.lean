@@ -59,44 +59,8 @@ def r2 : Rule where
   relative := true
   fineAlone := false
 
-/-- Section 46(b) -/
-def r3 : Rule where
-  section_ := "46"
-  path := ["b"]
-  text := "be punished in the same manner as if B had been capable by law of committing an offence, and had committed murder, and he is therefore subject to the punishment of death"
-  death := true
-  life := false
-  lifeNatural := false
-  imprisonment := "none"
-  minMonths := none
-  maxMonths := none
-  fine := .none
-  fineMin := none
-  fineMax := none
-  communityService := false
-  relative := true
-  fineAlone := false
-
-/-- Section 46 -/
-def r4 : Rule where
-  section_ := "46"
-  path := []
-  text := "be punished for his offence with the punishment for murder; and, as A instigated B to commit the offence, A is also liable to the same punishment"
-  death := false
-  life := false
-  lifeNatural := false
-  imprisonment := "none"
-  minMonths := none
-  maxMonths := none
-  fine := .none
-  fineMin := none
-  fineMax := none
-  communityService := false
-  relative := true
-  fineAlone := false
-
 /-- Section 49 -/
-def r5 : Rule where
+def r3 : Rule where
   section_ := "49"
   path := []
   text := "be punished with the punishment provided for the offence"
@@ -114,7 +78,7 @@ def r5 : Rule where
   fineAlone := false
 
 /-- Section 50 -/
-def r6 : Rule where
+def r4 : Rule where
   section_ := "50"
   path := []
   text := "be punished with the punishment provided for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other"
@@ -131,26 +95,8 @@ def r6 : Rule where
   relative := true
   fineAlone := false
 
-/-- Section 53 -/
-def r7 : Rule where
-  section_ := "53"
-  path := []
-  text := "be punished with the punishment provided for murder"
-  death := false
-  life := false
-  lifeNatural := false
-  imprisonment := "none"
-  minMonths := none
-  maxMonths := none
-  fine := .none
-  fineMin := none
-  fineMax := none
-  communityService := false
-  relative := true
-  fineAlone := false
-
 /-- Section 54 -/
-def r8 : Rule where
+def r5 : Rule where
   section_ := "54"
   path := []
   text := "be punished as an abettor, is present when the act or offence for which he would be punishable in consequence of the abetment is committed, he shall be deemed to have committed such act or offence"
@@ -168,7 +114,7 @@ def r8 : Rule where
   fineAlone := false
 
 /-- Section 55 -/
-def r9 : Rule where
+def r6 : Rule where
   section_ := "55"
   path := []
   text := "be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; and if any act for which the abettor is liable in consequence of the abetment, and which causes hurt to any person, is done, the abettor shall be liable to imprisonment of either description for a term which may extend to fourteen years, and shall also be liable to fine"
@@ -186,7 +132,7 @@ def r9 : Rule where
   fineAlone := false
 
 /-- Section 56 -/
-def r10 : Rule where
+def r7 : Rule where
   section_ := "56"
   path := []
   text := "be punished with imprisonment of any description provided for that offence for a term which may extend to one-fourth part of the longest term provided for that offence; or with such fine as is provided for that offence, or with both; and if the abettor or the person abetted is a public servant, whose duty it is to prevent the commission of such offence, the abettor shall be punished with imprisonment of any description provided for that offence, for a term which may extend to one-half of the longest term provided for that offence, or with such fine as is provided for the offence, or with both"
@@ -204,7 +150,7 @@ def r10 : Rule where
   fineAlone := false
 
 /-- Section 57 -/
-def r11 : Rule where
+def r8 : Rule where
   section_ := "57"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years and with fine"
@@ -222,7 +168,7 @@ def r11 : Rule where
   fineAlone := false
 
 /-- Section 58(a) -/
-def r12 : Rule where
+def r9 : Rule where
   section_ := "58"
   path := ["a"]
   text := "be punished with imprisonment of either description for a term which may extend to seven years; or"
@@ -240,7 +186,7 @@ def r12 : Rule where
   fineAlone := false
 
 /-- Section 59(a) -/
-def r13 : Rule where
+def r10 : Rule where
   section_ := "59"
   path := ["a"]
   text := "be punished with imprisonment of any description provided for the offence, for a term which may extend to one-half of the longest term of such imprisonment, or with such fine as is provided for that offence, or with both; or"
@@ -258,7 +204,7 @@ def r13 : Rule where
   fineAlone := false
 
 /-- Section 59(c) -/
-def r14 : Rule where
+def r11 : Rule where
   section_ := "59"
   path := ["c"]
   text := "shall be punished with imprisonment of any description provided for the offence for a term which may extend to one-fourth part of the longest term of such imprisonment or with such fine as is provided for the offence, or with both"
@@ -276,7 +222,7 @@ def r14 : Rule where
   fineAlone := false
 
 /-- Section 60(a) -/
-def r15 : Rule where
+def r12 : Rule where
   section_ := "60"
   path := ["a"]
   text := "be punished with imprisonment of the description provided for the offence, for a term which may extend to one-fourth; and"
@@ -294,7 +240,7 @@ def r15 : Rule where
   fineAlone := false
 
 /-- Section 61(2)(a) -/
-def r16 : Rule where
+def r13 : Rule where
   section_ := "61"
   path := ["2", "a"]
   text := "be punished in the same manner as if he had abetted such offence;"
@@ -312,7 +258,7 @@ def r16 : Rule where
   fineAlone := false
 
 /-- Section 61(2)(b) -/
-def r17 : Rule where
+def r14 : Rule where
   section_ := "61"
   path := ["2", "b"]
   text := "shall be punished with imprisonment of either description for a term not exceeding six months, or with fine or with both"
@@ -330,7 +276,7 @@ def r17 : Rule where
   fineAlone := true
 
 /-- Section 62 -/
-def r18 : Rule where
+def r15 : Rule where
   section_ := "62"
   path := []
   text := "be punished with imprisonment of any description provided for the offence, for a term which may extend to one-half of the imprisonment for life or, as the case may be, one-half of the longest term of imprisonment provided for that offence, or with such fine as is provided for the offence, or with both"
@@ -348,7 +294,7 @@ def r18 : Rule where
   fineAlone := false
 
 /-- Section 64(1) -/
-def r19 : Rule where
+def r16 : Rule where
   section_ := "64"
   path := ["1"]
   text := "shall be punished with rigorous imprisonment of either description for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine"
@@ -366,7 +312,7 @@ def r19 : Rule where
   fineAlone := false
 
 /-- Section 64(2)(m) -/
-def r20 : Rule where
+def r17 : Rule where
   section_ := "64"
   path := ["2", "m"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than ten years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and shall also be liable to fine"
@@ -384,7 +330,7 @@ def r20 : Rule where
   fineAlone := false
 
 /-- Section 65(1) -/
-def r21 : Rule where
+def r18 : Rule where
   section_ := "65"
   path := ["1"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and shall also be liable to fine:"
@@ -402,7 +348,7 @@ def r21 : Rule where
   fineAlone := false
 
 /-- Section 65(2) -/
-def r22 : Rule where
+def r19 : Rule where
   section_ := "65"
   path := ["2"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and with fine or with death:"
@@ -420,7 +366,7 @@ def r22 : Rule where
   fineAlone := false
 
 /-- Section 66 -/
-def r23 : Rule where
+def r20 : Rule where
   section_ := "66"
   path := []
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, or with death"
@@ -438,7 +384,7 @@ def r23 : Rule where
   fineAlone := false
 
 /-- Section 67 -/
-def r24 : Rule where
+def r21 : Rule where
   section_ := "67"
   path := []
   text := "shall be punished with imprisonment of either description for a term which shall not be less than two years but which may extend to seven years, and shall also be liable to fine"
@@ -456,7 +402,7 @@ def r24 : Rule where
   fineAlone := false
 
 /-- Section 68(d) -/
-def r25 : Rule where
+def r22 : Rule where
   section_ := "68"
   path := ["d"]
   text := "shall be punished with rigorous imprisonment of either description for a term which shall not be less than five years, but which may extend to ten years, and shall also be liable to fine"
@@ -474,7 +420,7 @@ def r25 : Rule where
   fineAlone := false
 
 /-- Section 69 -/
-def r26 : Rule where
+def r23 : Rule where
   section_ := "69"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years and shall also be liable to fine"
@@ -492,7 +438,7 @@ def r26 : Rule where
   fineAlone := false
 
 /-- Section 70(1) -/
-def r27 : Rule where
+def r24 : Rule where
   section_ := "70"
   path := ["1"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life which shall mean imprisonment for the remainder of that person's natural life, and with fine:"
@@ -510,7 +456,7 @@ def r27 : Rule where
   fineAlone := false
 
 /-- Section 70(2) -/
-def r28 : Rule where
+def r25 : Rule where
   section_ := "70"
   path := ["2"]
   text := "shall be punished with imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and with fine, or with death:"
@@ -528,7 +474,7 @@ def r28 : Rule where
   fineAlone := false
 
 /-- Section 71 -/
-def r29 : Rule where
+def r26 : Rule where
   section_ := "71"
   path := []
   text := "shall be punished with imprisonment for life which shall mean imprisonment for the remainder of that person's natural life, or with death"
@@ -546,7 +492,7 @@ def r29 : Rule where
   fineAlone := false
 
 /-- Section 72(1) -/
-def r30 : Rule where
+def r27 : Rule where
   section_ := "72"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years and shall also be liable to fine"
@@ -564,7 +510,7 @@ def r30 : Rule where
   fineAlone := false
 
 /-- Section 73 -/
-def r31 : Rule where
+def r28 : Rule where
   section_ := "73"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years and shall also be liable to fine"
@@ -582,7 +528,7 @@ def r31 : Rule where
   fineAlone := false
 
 /-- Section 74 -/
-def r32 : Rule where
+def r29 : Rule where
   section_ := "74"
   path := []
   text := "shall be punished with imprisonment of either description for a term which shall not be less than one year but which may extend to five years, and shall also be liable to fine"
@@ -600,7 +546,7 @@ def r32 : Rule where
   fineAlone := false
 
 /-- Section 75(2) -/
-def r33 : Rule where
+def r30 : Rule where
   section_ := "75"
   path := ["2"]
   text := "shall be punished with rigorous imprisonment for a term which may extend to three years, or with fine, or with both"
@@ -618,7 +564,7 @@ def r33 : Rule where
   fineAlone := true
 
 /-- Section 75(3) -/
-def r34 : Rule where
+def r31 : Rule where
   section_ := "75"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -636,7 +582,7 @@ def r34 : Rule where
   fineAlone := true
 
 /-- Section 76 -/
-def r35 : Rule where
+def r32 : Rule where
   section_ := "76"
   path := []
   text := "shall be punished with imprisonment of either description for a term which shall not be less than three years but which may extend to seven years, and shall also be liable to fine"
@@ -654,7 +600,7 @@ def r35 : Rule where
   fineAlone := false
 
 /-- Section 77 -/
-def r36 : Rule where
+def r33 : Rule where
   section_ := "77"
   path := []
   text := "shall be punished on first conviction with imprisonment of either description for a term which shall not be less than one year, but which may extend to three years, and shall also be liable to fine, and be punished on a second or subsequent conviction, with imprisonment of either description for a term which shall not be less than three years, but which may extend to seven years, and shall also be liable to fine"
@@ -672,7 +618,7 @@ def r36 : Rule where
   fineAlone := false
 
 /-- Section 78(2) -/
-def r37 : Rule where
+def r34 : Rule where
   section_ := "78"
   path := ["2"]
   text := "shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -690,7 +636,7 @@ def r37 : Rule where
   fineAlone := false
 
 /-- Section 78(2) -/
-def r38 : Rule where
+def r35 : Rule where
   section_ := "78"
   path := ["2"]
   text := "be punished on a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine"
@@ -708,7 +654,7 @@ def r38 : Rule where
   fineAlone := false
 
 /-- Section 79 -/
-def r39 : Rule where
+def r36 : Rule where
   section_ := "79"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to three years, and also with fine"
@@ -726,7 +672,7 @@ def r39 : Rule where
   fineAlone := false
 
 /-- Section 80(2) -/
-def r40 : Rule where
+def r37 : Rule where
   section_ := "80"
   path := ["2"]
   text := "shall be punished with imprisonment for a term which shall not be less than seven years but which may extend to imprisonment for life"
@@ -744,7 +690,7 @@ def r40 : Rule where
   fineAlone := false
 
 /-- Section 81 -/
-def r41 : Rule where
+def r38 : Rule where
   section_ := "81"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -762,7 +708,7 @@ def r41 : Rule where
   fineAlone := false
 
 /-- Section 82(1) -/
-def r42 : Rule where
+def r39 : Rule where
   section_ := "82"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -780,7 +726,7 @@ def r42 : Rule where
   fineAlone := false
 
 /-- Section 82(2) -/
-def r43 : Rule where
+def r40 : Rule where
   section_ := "82"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -798,7 +744,7 @@ def r43 : Rule where
   fineAlone := false
 
 /-- Section 83 -/
-def r44 : Rule where
+def r41 : Rule where
   section_ := "83"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -816,7 +762,7 @@ def r44 : Rule where
   fineAlone := false
 
 /-- Section 84 -/
-def r45 : Rule where
+def r42 : Rule where
   section_ := "84"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -834,7 +780,7 @@ def r45 : Rule where
   fineAlone := true
 
 /-- Section 85 -/
-def r46 : Rule where
+def r43 : Rule where
   section_ := "85"
   path := []
   text := "shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine"
@@ -852,7 +798,7 @@ def r46 : Rule where
   fineAlone := false
 
 /-- Section 87 -/
-def r47 : Rule where
+def r44 : Rule where
   section_ := "87"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine; and whoever, by means of criminal intimidation as defined in this Sanhita or of abuse of authority or any other method of compulsion, induces any woman to go from any place with intent that she may be, or knowing that it is likely that she will be, forced or seduced to illicit intercourse with another person shall also be punishable as aforesaid"
@@ -870,7 +816,7 @@ def r47 : Rule where
   fineAlone := false
 
 /-- Section 88 -/
-def r48 : Rule where
+def r45 : Rule where
   section_ := "88"
   path := []
   text := "be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both; and, if the woman be quick with child, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -888,7 +834,7 @@ def r48 : Rule where
   fineAlone := true
 
 /-- Section 89 -/
-def r49 : Rule where
+def r46 : Rule where
   section_ := "89"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -906,7 +852,7 @@ def r49 : Rule where
   fineAlone := false
 
 /-- Section 90(1) -/
-def r50 : Rule where
+def r47 : Rule where
   section_ := "90"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -924,7 +870,7 @@ def r50 : Rule where
   fineAlone := false
 
 /-- Section 90(2) -/
-def r51 : Rule where
+def r48 : Rule where
   section_ := "90"
   path := ["2"]
   text := "shall be punishable either with imprisonment for life, or with the punishment specified in said sub-section"
@@ -942,7 +888,7 @@ def r51 : Rule where
   fineAlone := false
 
 /-- Section 91 -/
-def r52 : Rule where
+def r49 : Rule where
   section_ := "91"
   path := []
   text := "be punished with imprisonment of either description for a term which may extend to ten years, or with fine, or with both"
@@ -960,7 +906,7 @@ def r52 : Rule where
   fineAlone := true
 
 /-- Section 92 -/
-def r53 : Rule where
+def r50 : Rule where
   section_ := "92"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -978,7 +924,7 @@ def r53 : Rule where
   fineAlone := false
 
 /-- Section 93 -/
-def r54 : Rule where
+def r51 : Rule where
   section_ := "93"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
@@ -996,7 +942,7 @@ def r54 : Rule where
   fineAlone := true
 
 /-- Section 94 -/
-def r55 : Rule where
+def r52 : Rule where
   section_ := "94"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -1014,7 +960,7 @@ def r55 : Rule where
   fineAlone := true
 
 /-- Section 95 -/
-def r56 : Rule where
+def r53 : Rule where
   section_ := "95"
   path := []
   text := "shall be punished with imprisonment of either description which shall not be less than three years but which may extend to ten years, and with fine; and if the offence be committed shall also be punished with the punishment provided for that offence as if the offence has been committed by such person himself"
@@ -1032,7 +978,7 @@ def r56 : Rule where
   fineAlone := false
 
 /-- Section 96 -/
-def r57 : Rule where
+def r54 : Rule where
   section_ := "96"
   path := []
   text := "shall be punishable with imprisonment which may extend to ten years, and shall also be liable to fine"
@@ -1050,7 +996,7 @@ def r57 : Rule where
   fineAlone := false
 
 /-- Section 97 -/
-def r58 : Rule where
+def r55 : Rule where
   section_ := "97"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -1068,7 +1014,7 @@ def r58 : Rule where
   fineAlone := false
 
 /-- Section 98 -/
-def r59 : Rule where
+def r56 : Rule where
   section_ := "98"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -1086,7 +1032,7 @@ def r59 : Rule where
   fineAlone := false
 
 /-- Section 99 -/
-def r60 : Rule where
+def r57 : Rule where
   section_ := "99"
   path := []
   text := "shall be punished with imprisonment of either description for a term which shall not be less than seven years but which may extend to fourteen years, and shall also be liable to fine"
@@ -1104,7 +1050,7 @@ def r60 : Rule where
   fineAlone := false
 
 /-- Section 103(1) -/
-def r61 : Rule where
+def r58 : Rule where
   section_ := "103"
   path := ["1"]
   text := "shall be punished with death or imprisonment for life, and shall also be liable to fine"
@@ -1122,7 +1068,7 @@ def r61 : Rule where
   fineAlone := false
 
 /-- Section 103(2) -/
-def r62 : Rule where
+def r59 : Rule where
   section_ := "103"
   path := ["2"]
   text := "shall be punished with death or with imprisonment for life, and shall also be liable to fine"
@@ -1140,7 +1086,7 @@ def r62 : Rule where
   fineAlone := false
 
 /-- Section 104 -/
-def r63 : Rule where
+def r60 : Rule where
   section_ := "104"
   path := []
   text := "shall be punished with death or with imprisonment for life, which shall mean the remainder of that person's natural life"
@@ -1158,7 +1104,7 @@ def r63 : Rule where
   fineAlone := false
 
 /-- Section 105 -/
-def r64 : Rule where
+def r61 : Rule where
   section_ := "105"
   path := []
   text := "shall be punished with imprisonment for life, or imprisonment of either description for a term which shall not be less than five years but which may extend to ten years, and shall also be liable to fine, if the act by which the death is caused is done with the intention of causing death, or of causing such bodily injury as is likely to cause death; or with imprisonment of either description for a term which may extend to ten years and with fine, if the act is done with the knowledge that it is likely to cause death, but without any intention to cause death, or to cause such bodily injury as is likely to cause death"
@@ -1176,7 +1122,7 @@ def r64 : Rule where
   fineAlone := false
 
 /-- Section 106(1) -/
-def r65 : Rule where
+def r62 : Rule where
   section_ := "106"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and if such act is done by a registered medical practitioner while performing medical procedure, he shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine"
@@ -1194,7 +1140,7 @@ def r65 : Rule where
   fineAlone := false
 
 /-- Section 106(2) -/
-def r66 : Rule where
+def r63 : Rule where
   section_ := "106"
   path := ["2"]
   text := "shall be punished with imprisonment of either description of a term which may extend to ten years, and shall also be liable to fine"
@@ -1212,7 +1158,7 @@ def r66 : Rule where
   fineAlone := false
 
 /-- Section 107 -/
-def r67 : Rule where
+def r64 : Rule where
   section_ := "107"
   path := []
   text := "shall be punished with death or imprisonment for life, or imprisonment for a term not exceeding ten years, and shall also be liable to fine"
@@ -1230,7 +1176,7 @@ def r67 : Rule where
   fineAlone := false
 
 /-- Section 108 -/
-def r68 : Rule where
+def r65 : Rule where
   section_ := "108"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -1248,7 +1194,7 @@ def r68 : Rule where
   fineAlone := false
 
 /-- Section 109(1) -/
-def r69 : Rule where
+def r66 : Rule where
   section_ := "109"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine; and if hurt is caused to any person by such act, the offender shall be liable either to imprisonment for life, or to such punishment as is hereinbefore mentioned"
@@ -1266,7 +1212,7 @@ def r69 : Rule where
   fineAlone := false
 
 /-- Section 109(2) -/
-def r70 : Rule where
+def r67 : Rule where
   section_ := "109"
   path := ["2"]
   text := "be punished with death or with imprisonment for life, which shall mean the remainder of that person's natural life"
@@ -1284,7 +1230,7 @@ def r70 : Rule where
   fineAlone := false
 
 /-- Section 110 -/
-def r71 : Rule where
+def r68 : Rule where
   section_ := "110"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both; and, if hurt is caused to any person by such act, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
@@ -1302,7 +1248,7 @@ def r71 : Rule where
   fineAlone := true
 
 /-- Section 111(2)(a) -/
-def r72 : Rule where
+def r69 : Rule where
   section_ := "111"
   path := ["2", "a"]
   text := "be punished with death or imprisonment for life, and shall also be liable to fine which shall not be less than ten lakh rupees;"
@@ -1320,7 +1266,7 @@ def r72 : Rule where
   fineAlone := false
 
 /-- Section 111(2)(b) -/
-def r73 : Rule where
+def r70 : Rule where
   section_ := "111"
   path := ["2", "b"]
   text := "be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees"
@@ -1338,7 +1284,7 @@ def r73 : Rule where
   fineAlone := false
 
 /-- Section 111(3) -/
-def r74 : Rule where
+def r71 : Rule where
   section_ := "111"
   path := ["3"]
   text := "shall be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees"
@@ -1356,7 +1302,7 @@ def r74 : Rule where
   fineAlone := false
 
 /-- Section 111(4) -/
-def r75 : Rule where
+def r72 : Rule where
   section_ := "111"
   path := ["4"]
   text := "shall be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees"
@@ -1374,7 +1320,7 @@ def r75 : Rule where
   fineAlone := false
 
 /-- Section 111(5) -/
-def r76 : Rule where
+def r73 : Rule where
   section_ := "111"
   path := ["5"]
   text := "shall be punished with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees:"
@@ -1392,7 +1338,7 @@ def r76 : Rule where
   fineAlone := false
 
 /-- Section 111(6) -/
-def r77 : Rule where
+def r74 : Rule where
   section_ := "111"
   path := ["6"]
   text := "shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for life and shall also be liable to fine which shall not be less than two lakh rupees"
@@ -1410,7 +1356,7 @@ def r77 : Rule where
   fineAlone := false
 
 /-- Section 111(7) -/
-def r78 : Rule where
+def r75 : Rule where
   section_ := "111"
   path := ["7"]
   text := "shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for ten years and shall also be liable to fine which shall not be less than one lakh rupees"
@@ -1428,7 +1374,7 @@ def r78 : Rule where
   fineAlone := false
 
 /-- Section 112(2) -/
-def r79 : Rule where
+def r76 : Rule where
   section_ := "112"
   path := ["2"]
   text := "shall be punished with imprisonment for a term which shall not be less than one year but which may extend to seven years, and shall also be liable to fine"
@@ -1446,7 +1392,7 @@ def r79 : Rule where
   fineAlone := false
 
 /-- Section 113(2)(a) -/
-def r80 : Rule where
+def r77 : Rule where
   section_ := "113"
   path := ["2", "a"]
   text := "be punished with death or imprisonment for life, and shall also be liable to fine;"
@@ -1464,7 +1410,7 @@ def r80 : Rule where
   fineAlone := false
 
 /-- Section 113(2)(b) -/
-def r81 : Rule where
+def r78 : Rule where
   section_ := "113"
   path := ["2", "b"]
   text := "be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine"
@@ -1482,7 +1428,7 @@ def r81 : Rule where
   fineAlone := false
 
 /-- Section 113(3) -/
-def r82 : Rule where
+def r79 : Rule where
   section_ := "113"
   path := ["3"]
   text := "shall be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine"
@@ -1500,7 +1446,7 @@ def r82 : Rule where
   fineAlone := false
 
 /-- Section 113(4) -/
-def r83 : Rule where
+def r80 : Rule where
   section_ := "113"
   path := ["4"]
   text := "shall be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine"
@@ -1518,7 +1464,7 @@ def r83 : Rule where
   fineAlone := false
 
 /-- Section 113(5) -/
-def r84 : Rule where
+def r81 : Rule where
   section_ := "113"
   path := ["5"]
   text := "shall be punished with imprisonment for a term which may extend to imprisonment for life, and shall also be liable to fine"
@@ -1536,7 +1482,7 @@ def r84 : Rule where
   fineAlone := false
 
 /-- Section 113(6) -/
-def r85 : Rule where
+def r82 : Rule where
   section_ := "113"
   path := ["6"]
   text := "shall be punished with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for life, and shall also be liable to fine:"
@@ -1554,7 +1500,7 @@ def r85 : Rule where
   fineAlone := false
 
 /-- Section 113(7) -/
-def r86 : Rule where
+def r83 : Rule where
   section_ := "113"
   path := ["7"]
   text := "shall be punished with imprisonment for a term which may extend to imprisonment for life, and shall also be liable to fine"
@@ -1572,7 +1518,7 @@ def r86 : Rule where
   fineAlone := false
 
 /-- Section 115(2) -/
-def r87 : Rule where
+def r84 : Rule where
   section_ := "115"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to ten thousand rupees, or with both"
@@ -1590,7 +1536,7 @@ def r87 : Rule where
   fineAlone := true
 
 /-- Section 117(2) -/
-def r88 : Rule where
+def r85 : Rule where
   section_ := "117"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -1608,7 +1554,7 @@ def r88 : Rule where
   fineAlone := false
 
 /-- Section 117(3) -/
-def r89 : Rule where
+def r86 : Rule where
   section_ := "117"
   path := ["3"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than ten years but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life"
@@ -1626,7 +1572,7 @@ def r89 : Rule where
   fineAlone := false
 
 /-- Section 117(4) -/
-def r90 : Rule where
+def r87 : Rule where
   section_ := "117"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -1644,7 +1590,7 @@ def r90 : Rule where
   fineAlone := false
 
 /-- Section 118(1) -/
-def r91 : Rule where
+def r88 : Rule where
   section_ := "118"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to twenty thousand rupees, or with both"
@@ -1662,7 +1608,7 @@ def r91 : Rule where
   fineAlone := true
 
 /-- Section 118(2) -/
-def r92 : Rule where
+def r89 : Rule where
   section_ := "118"
   path := ["2"]
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which shall not be less than one year but which may extend to ten years, and shall also be liable to fine"
@@ -1680,7 +1626,7 @@ def r92 : Rule where
   fineAlone := false
 
 /-- Section 119(1) -/
-def r93 : Rule where
+def r90 : Rule where
   section_ := "119"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -1698,7 +1644,7 @@ def r93 : Rule where
   fineAlone := false
 
 /-- Section 119(2) -/
-def r94 : Rule where
+def r91 : Rule where
   section_ := "119"
   path := ["2"]
   text := "shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -1716,7 +1662,7 @@ def r94 : Rule where
   fineAlone := false
 
 /-- Section 120(1) -/
-def r95 : Rule where
+def r92 : Rule where
   section_ := "120"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -1734,7 +1680,7 @@ def r95 : Rule where
   fineAlone := false
 
 /-- Section 120(2) -/
-def r96 : Rule where
+def r93 : Rule where
   section_ := "120"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -1752,7 +1698,7 @@ def r96 : Rule where
   fineAlone := false
 
 /-- Section 121(1) -/
-def r97 : Rule where
+def r94 : Rule where
   section_ := "121"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both"
@@ -1770,7 +1716,7 @@ def r97 : Rule where
   fineAlone := true
 
 /-- Section 121(2) -/
-def r98 : Rule where
+def r95 : Rule where
   section_ := "121"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which shall not be less than one year but which may extend to ten years, and shall also be liable to fine"
@@ -1788,7 +1734,7 @@ def r98 : Rule where
   fineAlone := false
 
 /-- Section 122(1) -/
-def r99 : Rule where
+def r96 : Rule where
   section_ := "122"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both"
@@ -1806,7 +1752,7 @@ def r99 : Rule where
   fineAlone := true
 
 /-- Section 122(2) -/
-def r100 : Rule where
+def r97 : Rule where
   section_ := "122"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine which may extend to ten thousand rupees, or with both"
@@ -1824,7 +1770,7 @@ def r100 : Rule where
   fineAlone := true
 
 /-- Section 123 -/
-def r101 : Rule where
+def r98 : Rule where
   section_ := "123"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -1842,7 +1788,7 @@ def r101 : Rule where
   fineAlone := false
 
 /-- Section 124(1) -/
-def r102 : Rule where
+def r99 : Rule where
   section_ := "124"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which shall not be less than ten years but which may extend to imprisonment for life, and with fine:"
@@ -1860,7 +1806,7 @@ def r102 : Rule where
   fineAlone := false
 
 /-- Section 124(2) -/
-def r103 : Rule where
+def r100 : Rule where
   section_ := "124"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which shall not be less than five years but which may extend to seven years, and shall also be liable to fine"
@@ -1878,7 +1824,7 @@ def r103 : Rule where
   fineAlone := false
 
 /-- Section 125 -/
-def r104 : Rule where
+def r101 : Rule where
   section_ := "125"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three months or with fine which may extend to two thousand five hundred rupees, or with both, but"
@@ -1896,7 +1842,7 @@ def r104 : Rule where
   fineAlone := true
 
 /-- Section 125(a) -/
-def r105 : Rule where
+def r102 : Rule where
   section_ := "125"
   path := ["a"]
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both;"
@@ -1914,7 +1860,7 @@ def r105 : Rule where
   fineAlone := true
 
 /-- Section 125(b) -/
-def r106 : Rule where
+def r103 : Rule where
   section_ := "125"
   path := ["b"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to ten thousand rupees, or with both"
@@ -1932,7 +1878,7 @@ def r106 : Rule where
   fineAlone := true
 
 /-- Section 126(2) -/
-def r107 : Rule where
+def r104 : Rule where
   section_ := "126"
   path := ["2"]
   text := "shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both"
@@ -1950,7 +1896,7 @@ def r107 : Rule where
   fineAlone := true
 
 /-- Section 127(2) -/
-def r108 : Rule where
+def r105 : Rule where
   section_ := "127"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both"
@@ -1968,7 +1914,7 @@ def r108 : Rule where
   fineAlone := true
 
 /-- Section 127(3) -/
-def r109 : Rule where
+def r106 : Rule where
   section_ := "127"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to ten thousand rupees, or with both"
@@ -1986,7 +1932,7 @@ def r109 : Rule where
   fineAlone := true
 
 /-- Section 127(4) -/
-def r110 : Rule where
+def r107 : Rule where
   section_ := "127"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine which shall not be less than ten thousand rupees"
@@ -2004,7 +1950,7 @@ def r110 : Rule where
   fineAlone := false
 
 /-- Section 127(5) -/
-def r111 : Rule where
+def r108 : Rule where
   section_ := "127"
   path := ["5"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years in addition to any term of imprisonment to which he may be liable under any other section of this Chapter and shall also be liable to fine"
@@ -2022,7 +1968,7 @@ def r111 : Rule where
   fineAlone := false
 
 /-- Section 127(6) -/
-def r112 : Rule where
+def r109 : Rule where
   section_ := "127"
   path := ["6"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years in addition to any other punishment to which he may be liable for such wrongful confinement and shall also be liable to fine"
@@ -2040,7 +1986,7 @@ def r112 : Rule where
   fineAlone := false
 
 /-- Section 127(7) -/
-def r113 : Rule where
+def r110 : Rule where
   section_ := "127"
   path := ["7"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -2058,7 +2004,7 @@ def r113 : Rule where
   fineAlone := false
 
 /-- Section 127(8) -/
-def r114 : Rule where
+def r111 : Rule where
   section_ := "127"
   path := ["8"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -2076,7 +2022,7 @@ def r114 : Rule where
   fineAlone := false
 
 /-- Section 131 -/
-def r115 : Rule where
+def r112 : Rule where
   section_ := "131"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to one thousand rupees, or with both"
@@ -2094,7 +2040,7 @@ def r115 : Rule where
   fineAlone := true
 
 /-- Section 132 -/
-def r116 : Rule where
+def r113 : Rule where
   section_ := "132"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -2112,7 +2058,7 @@ def r116 : Rule where
   fineAlone := true
 
 /-- Section 133 -/
-def r117 : Rule where
+def r114 : Rule where
   section_ := "133"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -2130,7 +2076,7 @@ def r117 : Rule where
   fineAlone := true
 
 /-- Section 134 -/
-def r118 : Rule where
+def r115 : Rule where
   section_ := "134"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -2148,7 +2094,7 @@ def r118 : Rule where
   fineAlone := true
 
 /-- Section 135 -/
-def r119 : Rule where
+def r116 : Rule where
   section_ := "135"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both"
@@ -2166,7 +2112,7 @@ def r119 : Rule where
   fineAlone := true
 
 /-- Section 136 -/
-def r120 : Rule where
+def r117 : Rule where
   section_ := "136"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to one thousand rupees, or with both"
@@ -2184,7 +2130,7 @@ def r120 : Rule where
   fineAlone := true
 
 /-- Section 137(2) -/
-def r121 : Rule where
+def r118 : Rule where
   section_ := "137"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -2202,7 +2148,7 @@ def r121 : Rule where
   fineAlone := false
 
 /-- Section 139(1) -/
-def r122 : Rule where
+def r119 : Rule where
   section_ := "139"
   path := ["1"]
   text := "shall be punishable with rigorous imprisonment for a term which shall not be less than ten years but which may extend to imprisonment for life, and shall also be liable to fine"
@@ -2220,7 +2166,7 @@ def r122 : Rule where
   fineAlone := false
 
 /-- Section 139(2) -/
-def r123 : Rule where
+def r120 : Rule where
   section_ := "139"
   path := ["2"]
   text := "shall be punishable with imprisonment which shall not be less than twenty years, but which may extend to life which shall mean imprisonment for the remainder of that person's natural life, and with fine"
@@ -2238,7 +2184,7 @@ def r123 : Rule where
   fineAlone := false
 
 /-- Section 140(1) -/
-def r124 : Rule where
+def r121 : Rule where
   section_ := "140"
   path := ["1"]
   text := "shall be punished with imprisonment for life or rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine"
@@ -2256,7 +2202,7 @@ def r124 : Rule where
   fineAlone := false
 
 /-- Section 140(2) -/
-def r125 : Rule where
+def r122 : Rule where
   section_ := "140"
   path := ["2"]
   text := "shall be punishable with death, or imprisonment for life, and shall also be liable to fine"
@@ -2274,7 +2220,7 @@ def r125 : Rule where
   fineAlone := false
 
 /-- Section 140(3) -/
-def r126 : Rule where
+def r123 : Rule where
   section_ := "140"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -2292,7 +2238,7 @@ def r126 : Rule where
   fineAlone := false
 
 /-- Section 140(4) -/
-def r127 : Rule where
+def r124 : Rule where
   section_ := "140"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -2310,7 +2256,7 @@ def r127 : Rule where
   fineAlone := false
 
 /-- Section 141 -/
-def r128 : Rule where
+def r125 : Rule where
   section_ := "141"
   path := []
   text := "shall be punishable with imprisonment which may extend to ten years and shall also be liable to fine"
@@ -2328,7 +2274,7 @@ def r128 : Rule where
   fineAlone := false
 
 /-- Section 142 -/
-def r129 : Rule where
+def r126 : Rule where
   section_ := "142"
   path := []
   text := "shall be punished in the same manner as if he had kidnapped or abducted such person with the same intention or knowledge, or for the same purpose as that with or for which he conceals or detains such person in confinement"
@@ -2346,7 +2292,7 @@ def r129 : Rule where
   fineAlone := false
 
 /-- Section 143(2) -/
-def r130 : Rule where
+def r127 : Rule where
   section_ := "143"
   path := ["2"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than seven years, but which may extend to ten years, and shall also be liable to fine"
@@ -2364,7 +2310,7 @@ def r130 : Rule where
   fineAlone := false
 
 /-- Section 143(3) -/
-def r131 : Rule where
+def r128 : Rule where
   section_ := "143"
   path := ["3"]
   text := "shall be punishable with rigorous imprisonment for a term which shall not be less than ten years but which may extend to imprisonment for life, and shall also be liable to fine"
@@ -2382,7 +2328,7 @@ def r131 : Rule where
   fineAlone := false
 
 /-- Section 143(4) -/
-def r132 : Rule where
+def r129 : Rule where
   section_ := "143"
   path := ["4"]
   text := "shall be punishable with rigorous imprisonment for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine"
@@ -2400,7 +2346,7 @@ def r132 : Rule where
   fineAlone := false
 
 /-- Section 143(5) -/
-def r133 : Rule where
+def r130 : Rule where
   section_ := "143"
   path := ["5"]
   text := "shall be punishable with rigorous imprisonment for a term which shall not be less than fourteen years, but which may extend to imprisonment for life, and shall also be liable to fine"
@@ -2418,7 +2364,7 @@ def r133 : Rule where
   fineAlone := false
 
 /-- Section 143(6) -/
-def r134 : Rule where
+def r131 : Rule where
   section_ := "143"
   path := ["6"]
   text := "shall be punished with imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and shall also be liable to fine"
@@ -2436,7 +2382,7 @@ def r134 : Rule where
   fineAlone := false
 
 /-- Section 143(7) -/
-def r135 : Rule where
+def r132 : Rule where
   section_ := "143"
   path := ["7"]
   text := "shall be punished with imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and shall also be liable to fine"
@@ -2454,7 +2400,7 @@ def r135 : Rule where
   fineAlone := false
 
 /-- Section 144(1) -/
-def r136 : Rule where
+def r133 : Rule where
   section_ := "144"
   path := ["1"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than five years, but which may extend to ten years, and shall also be liable to fine"
@@ -2472,7 +2418,7 @@ def r136 : Rule where
   fineAlone := false
 
 /-- Section 144(2) -/
-def r137 : Rule where
+def r134 : Rule where
   section_ := "144"
   path := ["2"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than three years, but which may extend to seven years, and shall also be liable to fine"
@@ -2490,7 +2436,7 @@ def r137 : Rule where
   fineAlone := false
 
 /-- Section 145 -/
-def r138 : Rule where
+def r135 : Rule where
   section_ := "145"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine"
@@ -2508,7 +2454,7 @@ def r138 : Rule where
   fineAlone := false
 
 /-- Section 146 -/
-def r139 : Rule where
+def r136 : Rule where
   section_ := "146"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -2526,7 +2472,7 @@ def r139 : Rule where
   fineAlone := true
 
 /-- Section 147 -/
-def r140 : Rule where
+def r137 : Rule where
   section_ := "147"
   path := []
   text := "shall be punished with death, or imprisonment for life and shall also be liable to fine"
@@ -2544,7 +2490,7 @@ def r140 : Rule where
   fineAlone := false
 
 /-- Section 148 -/
-def r141 : Rule where
+def r138 : Rule where
   section_ := "148"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine"
@@ -2562,7 +2508,7 @@ def r141 : Rule where
   fineAlone := false
 
 /-- Section 149 -/
-def r142 : Rule where
+def r139 : Rule where
   section_ := "149"
   path := []
   text := "shall be punished with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine"
@@ -2580,7 +2526,7 @@ def r142 : Rule where
   fineAlone := false
 
 /-- Section 150 -/
-def r143 : Rule where
+def r140 : Rule where
   section_ := "150"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -2598,7 +2544,7 @@ def r143 : Rule where
   fineAlone := false
 
 /-- Section 151 -/
-def r144 : Rule where
+def r141 : Rule where
   section_ := "151"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -2616,7 +2562,7 @@ def r144 : Rule where
   fineAlone := false
 
 /-- Section 152 -/
-def r145 : Rule where
+def r142 : Rule where
   section_ := "152"
   path := []
   text := "shall be punished with imprisonment for life or with imprisonment which may extend to seven years, and shall also be liable to fine"
@@ -2634,7 +2580,7 @@ def r145 : Rule where
   fineAlone := false
 
 /-- Section 153 -/
-def r146 : Rule where
+def r143 : Rule where
   section_ := "153"
   path := []
   text := "shall be punished with imprisonment for life, to which fine may be added, or with imprisonment of either description for a term which may extend to seven years, to which fine may be added, or with fine"
@@ -2652,7 +2598,7 @@ def r146 : Rule where
   fineAlone := true
 
 /-- Section 154 -/
-def r147 : Rule where
+def r144 : Rule where
   section_ := "154"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine and to forfeiture of any property used or intended to be used in committing such depredation, or acquired by such depredation"
@@ -2670,7 +2616,7 @@ def r147 : Rule where
   fineAlone := false
 
 /-- Section 155 -/
-def r148 : Rule where
+def r145 : Rule where
   section_ := "155"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine and to forfeiture of the property so received"
@@ -2688,7 +2634,7 @@ def r148 : Rule where
   fineAlone := false
 
 /-- Section 156 -/
-def r149 : Rule where
+def r146 : Rule where
   section_ := "156"
   path := []
   text := "shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -2706,7 +2652,7 @@ def r149 : Rule where
   fineAlone := false
 
 /-- Section 157 -/
-def r150 : Rule where
+def r147 : Rule where
   section_ := "157"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to three years, and shall also be liable to fine"
@@ -2724,7 +2670,7 @@ def r150 : Rule where
   fineAlone := false
 
 /-- Section 158 -/
-def r151 : Rule where
+def r148 : Rule where
   section_ := "158"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -2742,7 +2688,7 @@ def r151 : Rule where
   fineAlone := false
 
 /-- Section 159 -/
-def r152 : Rule where
+def r149 : Rule where
   section_ := "159"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -2760,7 +2706,7 @@ def r152 : Rule where
   fineAlone := false
 
 /-- Section 160 -/
-def r153 : Rule where
+def r150 : Rule where
   section_ := "160"
   path := []
   text := "be punished with death or with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -2778,7 +2724,7 @@ def r153 : Rule where
   fineAlone := false
 
 /-- Section 161 -/
-def r154 : Rule where
+def r151 : Rule where
   section_ := "161"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -2796,7 +2742,7 @@ def r154 : Rule where
   fineAlone := false
 
 /-- Section 162 -/
-def r155 : Rule where
+def r152 : Rule where
   section_ := "162"
   path := []
   text := "be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -2814,7 +2760,7 @@ def r155 : Rule where
   fineAlone := false
 
 /-- Section 163 -/
-def r156 : Rule where
+def r153 : Rule where
   section_ := "163"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -2832,7 +2778,7 @@ def r156 : Rule where
   fineAlone := true
 
 /-- Section 164 -/
-def r157 : Rule where
+def r154 : Rule where
   section_ := "164"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine or with both"
@@ -2849,8 +2795,26 @@ def r157 : Rule where
   relative := false
   fineAlone := true
 
+/-- Section 165 -/
+def r155 : Rule where
+  section_ := "165"
+  path := []
+  text := "be liable to a penalty not exceeding three thousand rupees, if he might have known of such concealment but for some neglect of his duty as such master or person in charge, or but for some want of discipline on board of the vessel"
+  death := false
+  life := false
+  lifeNatural := false
+  imprisonment := "none"
+  minMonths := none
+  maxMonths := none
+  fine := .mandatory
+  fineMin := none
+  fineMax := some 3000
+  communityService := false
+  relative := false
+  fineAlone := false
+
 /-- Section 166 -/
-def r158 : Rule where
+def r156 : Rule where
   section_ := "166"
   path := []
   text := "be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -2868,7 +2832,7 @@ def r158 : Rule where
   fineAlone := true
 
 /-- Section 168 -/
-def r159 : Rule where
+def r157 : Rule where
   section_ := "168"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to two thousand rupees, or with both"
@@ -2886,7 +2850,7 @@ def r159 : Rule where
   fineAlone := true
 
 /-- Section 173 -/
-def r160 : Rule where
+def r158 : Rule where
   section_ := "173"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both:"
@@ -2904,7 +2868,7 @@ def r160 : Rule where
   fineAlone := true
 
 /-- Section 173(proviso1) -/
-def r161 : Rule where
+def r159 : Rule where
   section_ := "173"
   path := ["proviso1"]
   text := "shall be punished with fine only"
@@ -2922,7 +2886,7 @@ def r161 : Rule where
   fineAlone := false
 
 /-- Section 174 -/
-def r162 : Rule where
+def r160 : Rule where
   section_ := "174"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year or with fine, or with both"
@@ -2940,7 +2904,7 @@ def r162 : Rule where
   fineAlone := true
 
 /-- Section 175 -/
-def r163 : Rule where
+def r161 : Rule where
   section_ := "175"
   path := []
   text := "shall be punished with fine"
@@ -2958,7 +2922,7 @@ def r163 : Rule where
   fineAlone := false
 
 /-- Section 176 -/
-def r164 : Rule where
+def r162 : Rule where
   section_ := "176"
   path := []
   text := "shall be punished with fine which may extend to ten thousand rupees:"
@@ -2976,7 +2940,7 @@ def r164 : Rule where
   fineAlone := false
 
 /-- Section 177 -/
-def r165 : Rule where
+def r163 : Rule where
   section_ := "177"
   path := []
   text := "shall be punished with fine which may extend to five thousand rupees"
@@ -2994,7 +2958,7 @@ def r165 : Rule where
   fineAlone := false
 
 /-- Section 178 -/
-def r166 : Rule where
+def r164 : Rule where
   section_ := "178"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -3012,7 +2976,7 @@ def r166 : Rule where
   fineAlone := false
 
 /-- Section 179 -/
-def r167 : Rule where
+def r165 : Rule where
   section_ := "179"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -3030,7 +2994,7 @@ def r167 : Rule where
   fineAlone := false
 
 /-- Section 180 -/
-def r168 : Rule where
+def r166 : Rule where
   section_ := "180"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
@@ -3048,7 +3012,7 @@ def r168 : Rule where
   fineAlone := true
 
 /-- Section 181 -/
-def r169 : Rule where
+def r167 : Rule where
   section_ := "181"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -3066,7 +3030,7 @@ def r169 : Rule where
   fineAlone := false
 
 /-- Section 182(1) -/
-def r170 : Rule where
+def r168 : Rule where
   section_ := "182"
   path := ["1"]
   text := "shall be punished with fine which may extend to three hundred rupees"
@@ -3084,7 +3048,7 @@ def r170 : Rule where
   fineAlone := false
 
 /-- Section 182(2) -/
-def r171 : Rule where
+def r169 : Rule where
   section_ := "182"
   path := ["2"]
   text := "shall be punished with fine which may extend to six hundred rupees"
@@ -3102,7 +3066,7 @@ def r171 : Rule where
   fineAlone := false
 
 /-- Section 183 -/
-def r172 : Rule where
+def r170 : Rule where
   section_ := "183"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -3120,7 +3084,7 @@ def r172 : Rule where
   fineAlone := true
 
 /-- Section 184 -/
-def r173 : Rule where
+def r171 : Rule where
   section_ := "184"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -3138,7 +3102,7 @@ def r173 : Rule where
   fineAlone := true
 
 /-- Section 185 -/
-def r174 : Rule where
+def r172 : Rule where
   section_ := "185"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -3156,7 +3120,7 @@ def r174 : Rule where
   fineAlone := true
 
 /-- Section 186(1)(c) -/
-def r175 : Rule where
+def r173 : Rule where
   section_ := "186"
   path := ["1", "c"]
   text := "shall be punished with fine which may extend to two hundred rupees"
@@ -3174,7 +3138,7 @@ def r175 : Rule where
   fineAlone := false
 
 /-- Section 187 -/
-def r176 : Rule where
+def r174 : Rule where
   section_ := "187"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -3192,7 +3156,7 @@ def r176 : Rule where
   fineAlone := false
 
 /-- Section 188 -/
-def r177 : Rule where
+def r175 : Rule where
   section_ := "188"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -3210,7 +3174,7 @@ def r177 : Rule where
   fineAlone := false
 
 /-- Section 189(2) -/
-def r178 : Rule where
+def r176 : Rule where
   section_ := "189"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -3228,7 +3192,7 @@ def r178 : Rule where
   fineAlone := true
 
 /-- Section 189(3) -/
-def r179 : Rule where
+def r177 : Rule where
   section_ := "189"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -3246,7 +3210,7 @@ def r179 : Rule where
   fineAlone := true
 
 /-- Section 189(4) -/
-def r180 : Rule where
+def r178 : Rule where
   section_ := "189"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -3264,7 +3228,7 @@ def r180 : Rule where
   fineAlone := true
 
 /-- Section 189(5) -/
-def r181 : Rule where
+def r179 : Rule where
   section_ := "189"
   path := ["5"]
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -3282,7 +3246,7 @@ def r181 : Rule where
   fineAlone := true
 
 /-- Section 189(5)(explanation1) -/
-def r182 : Rule where
+def r180 : Rule where
   section_ := "189"
   path := ["5", "explanation1"]
   text := "shall be punishable under sub-section (3)"
@@ -3300,7 +3264,7 @@ def r182 : Rule where
   fineAlone := false
 
 /-- Section 189(6) -/
-def r183 : Rule where
+def r181 : Rule where
   section_ := "189"
   path := ["6"]
   text := "shall be punishable as a member of such unlawful assembly, and for any offence which may be committed by any such person as a member of such unlawful assembly in pursuance of such hiring, engagement or employment, in the same manner as if he had been a member of such unlawful assembly, or himself had committed such offence"
@@ -3318,7 +3282,7 @@ def r183 : Rule where
   fineAlone := false
 
 /-- Section 189(7) -/
-def r184 : Rule where
+def r182 : Rule where
   section_ := "189"
   path := ["7"]
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -3336,7 +3300,7 @@ def r184 : Rule where
   fineAlone := true
 
 /-- Section 189(8) -/
-def r185 : Rule where
+def r183 : Rule where
   section_ := "189"
   path := ["8"]
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -3354,7 +3318,7 @@ def r185 : Rule where
   fineAlone := true
 
 /-- Section 189(9) -/
-def r186 : Rule where
+def r184 : Rule where
   section_ := "189"
   path := ["9"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -3372,7 +3336,7 @@ def r186 : Rule where
   fineAlone := true
 
 /-- Section 191(2) -/
-def r187 : Rule where
+def r185 : Rule where
   section_ := "191"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -3390,7 +3354,7 @@ def r187 : Rule where
   fineAlone := true
 
 /-- Section 191(3) -/
-def r188 : Rule where
+def r186 : Rule where
   section_ := "191"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both"
@@ -3408,7 +3372,7 @@ def r188 : Rule where
   fineAlone := true
 
 /-- Section 192 -/
-def r189 : Rule where
+def r187 : Rule where
   section_ := "192"
   path := []
   text := "be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both; and if the offence of rioting be not committed, with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -3426,7 +3390,7 @@ def r189 : Rule where
   fineAlone := true
 
 /-- Section 193(1) -/
-def r190 : Rule where
+def r188 : Rule where
   section_ := "193"
   path := ["1"]
   text := "shall be punishable with fine not exceeding one thousand rupees, if he or his agent or manager, knowing that such offence is being or has been committed, or having reason to believe it is likely to be committed, do not give the earliest notice thereof in his or their power to the officer in charge at the nearest police station, and do not, in the case of his or their having reason to believe that it was about to be committed, use all lawful means in his or their power to prevent it and, in the event of its taking place, do not use all lawful means in his or their power to disperse or suppress the riot or unlawful assembly"
@@ -3444,7 +3408,7 @@ def r190 : Rule where
   fineAlone := false
 
 /-- Section 193(2) -/
-def r191 : Rule where
+def r189 : Rule where
   section_ := "193"
   path := ["2"]
   text := "shall be punishable with fine, if he or his agent or manager, having reason to believe that such riot was likely to be committed or that the unlawful assembly by which such riot was committed was likely to be held, shall not respectively use all lawful means in his or their power to prevent such assembly or riot from taking place, and for suppressing and dispersing the same"
@@ -3462,7 +3426,7 @@ def r191 : Rule where
   fineAlone := false
 
 /-- Section 193(3) -/
-def r192 : Rule where
+def r190 : Rule where
   section_ := "193"
   path := ["3"]
   text := "shall be punishable with fine, if such agent or manager, having reason to believe that such riot was likely to be committed, or that the unlawful assembly by which such riot was committed was likely to be held, shall not use all lawful means in his power to prevent such riot or assembly from taking place and for suppressing and dispersing the same"
@@ -3480,7 +3444,7 @@ def r192 : Rule where
   fineAlone := false
 
 /-- Section 194(2) -/
-def r193 : Rule where
+def r191 : Rule where
   section_ := "194"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to one thousand rupees, or with both"
@@ -3498,7 +3462,7 @@ def r193 : Rule where
   fineAlone := true
 
 /-- Section 195(1) -/
-def r194 : Rule where
+def r192 : Rule where
   section_ := "195"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which shall not be less than twenty-five thousand rupees, or with both"
@@ -3516,7 +3480,7 @@ def r194 : Rule where
   fineAlone := true
 
 /-- Section 195(2) -/
-def r195 : Rule where
+def r193 : Rule where
   section_ := "195"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -3534,7 +3498,7 @@ def r195 : Rule where
   fineAlone := true
 
 /-- Section 196(1)(c) -/
-def r196 : Rule where
+def r194 : Rule where
   section_ := "196"
   path := ["1", "c"]
   text := "shall be punished with imprisonment which may extend to three years, or with fine, or with both"
@@ -3552,7 +3516,7 @@ def r196 : Rule where
   fineAlone := true
 
 /-- Section 196(2) -/
-def r197 : Rule where
+def r195 : Rule where
   section_ := "196"
   path := ["2"]
   text := "shall be punished with imprisonment which may extend to five years and shall also be liable to fine"
@@ -3570,7 +3534,7 @@ def r197 : Rule where
   fineAlone := false
 
 /-- Section 197(1)(d) -/
-def r198 : Rule where
+def r196 : Rule where
   section_ := "197"
   path := ["1", "d"]
   text := "shall be punished with imprisonment which may extend to three years, or with fine, or with both"
@@ -3588,7 +3552,7 @@ def r198 : Rule where
   fineAlone := true
 
 /-- Section 197(2) -/
-def r199 : Rule where
+def r197 : Rule where
   section_ := "197"
   path := ["2"]
   text := "shall be punished with imprisonment which may extend to five years and shall also be liable to fine"
@@ -3606,7 +3570,7 @@ def r199 : Rule where
   fineAlone := false
 
 /-- Section 198 -/
-def r200 : Rule where
+def r198 : Rule where
   section_ := "198"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both"
@@ -3624,7 +3588,7 @@ def r200 : Rule where
   fineAlone := true
 
 /-- Section 199(c) -/
-def r201 : Rule where
+def r199 : Rule where
   section_ := "199"
   path := ["c"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine"
@@ -3642,7 +3606,7 @@ def r201 : Rule where
   fineAlone := false
 
 /-- Section 200 -/
-def r202 : Rule where
+def r200 : Rule where
   section_ := "200"
   path := []
   text := "shall be punished with imprisonment for a term which may extend to one year, or with fine, or with both"
@@ -3660,7 +3624,7 @@ def r202 : Rule where
   fineAlone := true
 
 /-- Section 201 -/
-def r203 : Rule where
+def r201 : Rule where
   section_ := "201"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -3678,7 +3642,7 @@ def r203 : Rule where
   fineAlone := true
 
 /-- Section 202 -/
-def r204 : Rule where
+def r202 : Rule where
   section_ := "202"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both or with community service"
@@ -3696,7 +3660,7 @@ def r204 : Rule where
   fineAlone := true
 
 /-- Section 203 -/
-def r205 : Rule where
+def r203 : Rule where
   section_ := "203"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both; and the property, if purchased, shall be confiscated"
@@ -3714,7 +3678,7 @@ def r205 : Rule where
   fineAlone := true
 
 /-- Section 204 -/
-def r206 : Rule where
+def r204 : Rule where
   section_ := "204"
   path := []
   text := "shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to three years and with fine"
@@ -3732,7 +3696,7 @@ def r206 : Rule where
   fineAlone := false
 
 /-- Section 205 -/
-def r207 : Rule where
+def r205 : Rule where
   section_ := "205"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both"
@@ -3750,7 +3714,7 @@ def r207 : Rule where
   fineAlone := true
 
 /-- Section 206(a) -/
-def r208 : Rule where
+def r206 : Rule where
   section_ := "206"
   path := ["a"]
   text := "shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both;"
@@ -3768,7 +3732,7 @@ def r208 : Rule where
   fineAlone := true
 
 /-- Section 206(b) -/
-def r209 : Rule where
+def r207 : Rule where
   section_ := "206"
   path := ["b"]
   text := "shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both"
@@ -3786,7 +3750,7 @@ def r209 : Rule where
   fineAlone := true
 
 /-- Section 207(a) -/
-def r210 : Rule where
+def r208 : Rule where
   section_ := "207"
   path := ["a"]
   text := "shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both;"
@@ -3804,7 +3768,7 @@ def r210 : Rule where
   fineAlone := true
 
 /-- Section 208(a) -/
-def r211 : Rule where
+def r209 : Rule where
   section_ := "208"
   path := ["a"]
   text := "shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both;"
@@ -3822,7 +3786,7 @@ def r211 : Rule where
   fineAlone := true
 
 /-- Section 209 -/
-def r212 : Rule where
+def r210 : Rule where
   section_ := "209"
   path := []
   text := "shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both, or with community service, and where a declaration has been made under sub-section (4) of that section pronouncing him as a proclaimed offender, he shall be punished with imprisonment for a term which may extend to seven years and shall also be liable to fine"
@@ -3840,7 +3804,7 @@ def r212 : Rule where
   fineAlone := true
 
 /-- Section 210(a) -/
-def r213 : Rule where
+def r211 : Rule where
   section_ := "210"
   path := ["a"]
   text := "shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both;"
@@ -3858,7 +3822,7 @@ def r213 : Rule where
   fineAlone := true
 
 /-- Section 211(a) -/
-def r214 : Rule where
+def r212 : Rule where
   section_ := "211"
   path := ["a"]
   text := "shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both;"
@@ -3876,7 +3840,7 @@ def r214 : Rule where
   fineAlone := true
 
 /-- Section 212(a) -/
-def r215 : Rule where
+def r213 : Rule where
   section_ := "212"
   path := ["a"]
   text := "shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both;"
@@ -3894,7 +3858,7 @@ def r215 : Rule where
   fineAlone := true
 
 /-- Section 213 -/
-def r216 : Rule where
+def r214 : Rule where
   section_ := "213"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -3912,7 +3876,7 @@ def r216 : Rule where
   fineAlone := true
 
 /-- Section 214 -/
-def r217 : Rule where
+def r215 : Rule where
   section_ := "214"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -3930,7 +3894,7 @@ def r217 : Rule where
   fineAlone := true
 
 /-- Section 215 -/
-def r218 : Rule where
+def r216 : Rule where
   section_ := "215"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to three months, or with fine which may extend to three thousand rupees, or with both"
@@ -3948,7 +3912,7 @@ def r218 : Rule where
   fineAlone := true
 
 /-- Section 216 -/
-def r219 : Rule where
+def r217 : Rule where
   section_ := "216"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -3966,7 +3930,7 @@ def r219 : Rule where
   fineAlone := false
 
 /-- Section 217(b) -/
-def r220 : Rule where
+def r218 : Rule where
   section_ := "217"
   path := ["b"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to ten thousand rupees, or with both"
@@ -3984,7 +3948,7 @@ def r220 : Rule where
   fineAlone := true
 
 /-- Section 218 -/
-def r221 : Rule where
+def r219 : Rule where
   section_ := "218"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both"
@@ -4002,7 +3966,7 @@ def r221 : Rule where
   fineAlone := true
 
 /-- Section 219 -/
-def r222 : Rule where
+def r220 : Rule where
   section_ := "219"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both"
@@ -4020,7 +3984,7 @@ def r222 : Rule where
   fineAlone := true
 
 /-- Section 220 -/
-def r223 : Rule where
+def r221 : Rule where
   section_ := "220"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to two hundred rupees, or with both"
@@ -4038,7 +4002,7 @@ def r223 : Rule where
   fineAlone := true
 
 /-- Section 221 -/
-def r224 : Rule where
+def r222 : Rule where
   section_ := "221"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to two thousand and five hundred rupees, or with both"
@@ -4056,7 +4020,7 @@ def r224 : Rule where
   fineAlone := true
 
 /-- Section 222(a) -/
-def r225 : Rule where
+def r223 : Rule where
   section_ := "222"
   path := ["a"]
   text := "shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to two thousand and five hundred rupees, or with both;"
@@ -4074,7 +4038,7 @@ def r225 : Rule where
   fineAlone := true
 
 /-- Section 222(b) -/
-def r226 : Rule where
+def r224 : Rule where
   section_ := "222"
   path := ["b"]
   text := "shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -4092,7 +4056,7 @@ def r226 : Rule where
   fineAlone := true
 
 /-- Section 223(a) -/
-def r227 : Rule where
+def r225 : Rule where
   section_ := "223"
   path := ["a"]
   text := "be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to two thousand and five hundred rupees, or with both;"
@@ -4110,7 +4074,7 @@ def r227 : Rule where
   fineAlone := true
 
 /-- Section 223(b) -/
-def r228 : Rule where
+def r226 : Rule where
   section_ := "223"
   path := ["b"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both"
@@ -4128,7 +4092,7 @@ def r228 : Rule where
   fineAlone := true
 
 /-- Section 224 -/
-def r229 : Rule where
+def r227 : Rule where
   section_ := "224"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -4146,7 +4110,7 @@ def r229 : Rule where
   fineAlone := true
 
 /-- Section 225 -/
-def r230 : Rule where
+def r228 : Rule where
   section_ := "225"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -4164,7 +4128,7 @@ def r230 : Rule where
   fineAlone := true
 
 /-- Section 226 -/
-def r231 : Rule where
+def r229 : Rule where
   section_ := "226"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both, or with community service"
@@ -4182,7 +4146,7 @@ def r231 : Rule where
   fineAlone := true
 
 /-- Section 229(1) -/
-def r232 : Rule where
+def r230 : Rule where
   section_ := "229"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine which may extend to ten thousand rupees"
@@ -4200,7 +4164,7 @@ def r232 : Rule where
   fineAlone := false
 
 /-- Section 229(2) -/
-def r233 : Rule where
+def r231 : Rule where
   section_ := "229"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine which may extend to five thousand rupees"
@@ -4218,7 +4182,7 @@ def r233 : Rule where
   fineAlone := false
 
 /-- Section 230(1) -/
-def r234 : Rule where
+def r232 : Rule where
   section_ := "230"
   path := ["1"]
   text := "shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine which may extend to fifty thousand rupees"
@@ -4236,7 +4200,7 @@ def r234 : Rule where
   fineAlone := false
 
 /-- Section 230(2) -/
-def r235 : Rule where
+def r233 : Rule where
   section_ := "230"
   path := ["2"]
   text := "shall be punished either with death or the punishment specified in sub-section (1)"
@@ -4254,7 +4218,7 @@ def r235 : Rule where
   fineAlone := false
 
 /-- Section 231 -/
-def r236 : Rule where
+def r234 : Rule where
   section_ := "231"
   path := []
   text := "shall be punished as a person convicted of that offence would be liable to be punished"
@@ -4272,7 +4236,7 @@ def r236 : Rule where
   fineAlone := false
 
 /-- Section 232(1) -/
-def r237 : Rule where
+def r235 : Rule where
   section_ := "232"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
@@ -4290,7 +4254,7 @@ def r237 : Rule where
   fineAlone := true
 
 /-- Section 232(2) -/
-def r238 : Rule where
+def r236 : Rule where
   section_ := "232"
   path := ["2"]
   text := "shall be punished with the same punishment and sentence in the same manner and to the same extent such innocent person is punished and sentenced"
@@ -4308,7 +4272,7 @@ def r238 : Rule where
   fineAlone := false
 
 /-- Section 233 -/
-def r239 : Rule where
+def r237 : Rule where
   section_ := "233"
   path := []
   text := "shall be punished in the same manner as if he gave or fabricated false evidence"
@@ -4326,7 +4290,7 @@ def r239 : Rule where
   fineAlone := false
 
 /-- Section 234 -/
-def r240 : Rule where
+def r238 : Rule where
   section_ := "234"
   path := []
   text := "shall be punished in the same manner as if he gave false evidence"
@@ -4344,7 +4308,7 @@ def r240 : Rule where
   fineAlone := false
 
 /-- Section 235 -/
-def r241 : Rule where
+def r239 : Rule where
   section_ := "235"
   path := []
   text := "shall be punished in the same manner as if he gave false evidence"
@@ -4362,7 +4326,7 @@ def r241 : Rule where
   fineAlone := false
 
 /-- Section 236 -/
-def r242 : Rule where
+def r240 : Rule where
   section_ := "236"
   path := []
   text := "shall be punished in the same manner as if he gave false evidence"
@@ -4380,7 +4344,7 @@ def r242 : Rule where
   fineAlone := false
 
 /-- Section 237 -/
-def r243 : Rule where
+def r241 : Rule where
   section_ := "237"
   path := []
   text := "shall be punished in the same manner as if he gave false evidence"
@@ -4398,7 +4362,7 @@ def r243 : Rule where
   fineAlone := false
 
 /-- Section 238(a) -/
-def r244 : Rule where
+def r242 : Rule where
   section_ := "238"
   path := ["a"]
   text := "be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;"
@@ -4416,7 +4380,7 @@ def r244 : Rule where
   fineAlone := false
 
 /-- Section 238(b) -/
-def r245 : Rule where
+def r243 : Rule where
   section_ := "238"
   path := ["b"]
   text := "be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine;"
@@ -4434,7 +4398,7 @@ def r245 : Rule where
   fineAlone := false
 
 /-- Section 238(c) -/
-def r246 : Rule where
+def r244 : Rule where
   section_ := "238"
   path := ["c"]
   text := "be punished with imprisonment of the description provided for the offence, for a term which may extend to one-fourth part of the longest term of the imprisonment provided for the offence, or with fine, or with both"
@@ -4452,7 +4416,7 @@ def r246 : Rule where
   fineAlone := true
 
 /-- Section 239 -/
-def r247 : Rule where
+def r245 : Rule where
   section_ := "239"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -4470,7 +4434,7 @@ def r247 : Rule where
   fineAlone := true
 
 /-- Section 240 -/
-def r248 : Rule where
+def r246 : Rule where
   section_ := "240"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -4488,7 +4452,7 @@ def r248 : Rule where
   fineAlone := true
 
 /-- Section 241 -/
-def r249 : Rule where
+def r247 : Rule where
   section_ := "241"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to five thousand rupees, or with both"
@@ -4506,7 +4470,7 @@ def r249 : Rule where
   fineAlone := true
 
 /-- Section 242 -/
-def r250 : Rule where
+def r248 : Rule where
   section_ := "242"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -4524,7 +4488,7 @@ def r250 : Rule where
   fineAlone := true
 
 /-- Section 243 -/
-def r251 : Rule where
+def r249 : Rule where
   section_ := "243"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to five thousand rupees, or with both"
@@ -4542,7 +4506,7 @@ def r251 : Rule where
   fineAlone := true
 
 /-- Section 244 -/
-def r252 : Rule where
+def r250 : Rule where
   section_ := "244"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -4560,7 +4524,7 @@ def r252 : Rule where
   fineAlone := true
 
 /-- Section 245 -/
-def r253 : Rule where
+def r251 : Rule where
   section_ := "245"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -4578,7 +4542,7 @@ def r253 : Rule where
   fineAlone := true
 
 /-- Section 246 -/
-def r254 : Rule where
+def r252 : Rule where
   section_ := "246"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine"
@@ -4596,7 +4560,7 @@ def r254 : Rule where
   fineAlone := false
 
 /-- Section 247 -/
-def r255 : Rule where
+def r253 : Rule where
   section_ := "247"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -4614,7 +4578,7 @@ def r255 : Rule where
   fineAlone := true
 
 /-- Section 248(a) -/
-def r256 : Rule where
+def r254 : Rule where
   section_ := "248"
   path := ["a"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine which may extend to two lakh rupees, or with both;"
@@ -4632,7 +4596,7 @@ def r256 : Rule where
   fineAlone := true
 
 /-- Section 248(b) -/
-def r257 : Rule where
+def r255 : Rule where
   section_ := "248"
   path := ["b"]
   text := "shall be punishable with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -4650,7 +4614,7 @@ def r257 : Rule where
   fineAlone := false
 
 /-- Section 249(a) -/
-def r258 : Rule where
+def r256 : Rule where
   section_ := "249"
   path := ["a"]
   text := "be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine;"
@@ -4668,7 +4632,7 @@ def r258 : Rule where
   fineAlone := false
 
 /-- Section 249(b) -/
-def r259 : Rule where
+def r257 : Rule where
   section_ := "249"
   path := ["b"]
   text := "be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine;"
@@ -4686,7 +4650,7 @@ def r259 : Rule where
   fineAlone := false
 
 /-- Section 249(c) -/
-def r260 : Rule where
+def r258 : Rule where
   section_ := "249"
   path := ["c"]
   text := "be punished with imprisonment of the description provided for the offence for a term which may extend to one-fourth part of the longest term of imprisonment provided for the offence, or with fine, or with both"
@@ -4704,7 +4668,7 @@ def r260 : Rule where
   fineAlone := true
 
 /-- Section 250(a) -/
-def r261 : Rule where
+def r259 : Rule where
   section_ := "250"
   path := ["a"]
   text := "be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;"
@@ -4722,7 +4686,7 @@ def r261 : Rule where
   fineAlone := false
 
 /-- Section 250(b) -/
-def r262 : Rule where
+def r260 : Rule where
   section_ := "250"
   path := ["b"]
   text := "be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine;"
@@ -4740,7 +4704,7 @@ def r262 : Rule where
   fineAlone := false
 
 /-- Section 250(c) -/
-def r263 : Rule where
+def r261 : Rule where
   section_ := "250"
   path := ["c"]
   text := "be punished with imprisonment of the description provided for the offence for a term which may extend to one-fourth part of the longest term of imprisonment provided for the offence, or with fine, or with both"
@@ -4758,7 +4722,7 @@ def r263 : Rule where
   fineAlone := true
 
 /-- Section 251(a) -/
-def r264 : Rule where
+def r262 : Rule where
   section_ := "251"
   path := ["a"]
   text := "be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;"
@@ -4776,7 +4740,7 @@ def r264 : Rule where
   fineAlone := false
 
 /-- Section 251(b) -/
-def r265 : Rule where
+def r263 : Rule where
   section_ := "251"
   path := ["b"]
   text := "be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine;"
@@ -4794,7 +4758,7 @@ def r265 : Rule where
   fineAlone := false
 
 /-- Section 251(c) -/
-def r266 : Rule where
+def r264 : Rule where
   section_ := "251"
   path := ["c"]
   text := "be punished with imprisonment of the description provided for the offence for a term which may extend to one-fourth part of the longest term of imprisonment provided for the offence, or with fine, or with both"
@@ -4812,7 +4776,7 @@ def r266 : Rule where
   fineAlone := true
 
 /-- Section 252 -/
-def r267 : Rule where
+def r265 : Rule where
   section_ := "252"
   path := []
   text := "be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -4830,7 +4794,7 @@ def r267 : Rule where
   fineAlone := true
 
 /-- Section 253 -/
-def r268 : Rule where
+def r266 : Rule where
   section_ := "253"
   path := []
   text := "shall be punished in the manner following, namely:-"
@@ -4848,7 +4812,7 @@ def r268 : Rule where
   fineAlone := false
 
 /-- Section 253(a) -/
-def r269 : Rule where
+def r267 : Rule where
   section_ := "253"
   path := ["a"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;"
@@ -4866,7 +4830,7 @@ def r269 : Rule where
   fineAlone := false
 
 /-- Section 253(b) -/
-def r270 : Rule where
+def r268 : Rule where
   section_ := "253"
   path := ["b"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, with or without fine;"
@@ -4884,7 +4848,7 @@ def r270 : Rule where
   fineAlone := false
 
 /-- Section 253(c) -/
-def r271 : Rule where
+def r269 : Rule where
   section_ := "253"
   path := ["c"]
   text := "shall be punished with imprisonment of the description provided for the offence for a term which may extend to one-fourth part of the longest term of the imprisonment provided for such offence, or with fine, or with both"
@@ -4902,7 +4866,7 @@ def r271 : Rule where
   fineAlone := true
 
 /-- Section 254 -/
-def r272 : Rule where
+def r270 : Rule where
   section_ := "254"
   path := []
   text := "shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine"
@@ -4920,7 +4884,7 @@ def r272 : Rule where
   fineAlone := false
 
 /-- Section 255 -/
-def r273 : Rule where
+def r271 : Rule where
   section_ := "255"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -4938,7 +4902,7 @@ def r273 : Rule where
   fineAlone := true
 
 /-- Section 256 -/
-def r274 : Rule where
+def r272 : Rule where
   section_ := "256"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -4956,7 +4920,7 @@ def r274 : Rule where
   fineAlone := true
 
 /-- Section 257 -/
-def r275 : Rule where
+def r273 : Rule where
   section_ := "257"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
@@ -4974,7 +4938,7 @@ def r275 : Rule where
   fineAlone := true
 
 /-- Section 258 -/
-def r276 : Rule where
+def r274 : Rule where
   section_ := "258"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
@@ -4992,7 +4956,7 @@ def r276 : Rule where
   fineAlone := true
 
 /-- Section 259 -/
-def r277 : Rule where
+def r275 : Rule where
   section_ := "259"
   path := []
   text := "shall be punished,-"
@@ -5010,7 +4974,7 @@ def r277 : Rule where
   fineAlone := false
 
 /-- Section 260 -/
-def r278 : Rule where
+def r276 : Rule where
   section_ := "260"
   path := []
   text := "shall be punished,-"
@@ -5028,7 +4992,7 @@ def r278 : Rule where
   fineAlone := false
 
 /-- Section 261 -/
-def r279 : Rule where
+def r277 : Rule where
   section_ := "261"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both"
@@ -5046,7 +5010,7 @@ def r279 : Rule where
   fineAlone := true
 
 /-- Section 262 -/
-def r280 : Rule where
+def r278 : Rule where
   section_ := "262"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -5064,7 +5028,7 @@ def r280 : Rule where
   fineAlone := true
 
 /-- Section 263(a) -/
-def r281 : Rule where
+def r279 : Rule where
   section_ := "263"
   path := ["a"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both; or"
@@ -5082,7 +5046,7 @@ def r281 : Rule where
   fineAlone := true
 
 /-- Section 263(b) -/
-def r282 : Rule where
+def r280 : Rule where
   section_ := "263"
   path := ["b"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; or"
@@ -5100,7 +5064,7 @@ def r282 : Rule where
   fineAlone := false
 
 /-- Section 263(c) -/
-def r283 : Rule where
+def r281 : Rule where
   section_ := "263"
   path := ["c"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; or"
@@ -5118,7 +5082,7 @@ def r283 : Rule where
   fineAlone := false
 
 /-- Section 263(d) -/
-def r284 : Rule where
+def r282 : Rule where
   section_ := "263"
   path := ["d"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; or"
@@ -5136,7 +5100,7 @@ def r284 : Rule where
   fineAlone := false
 
 /-- Section 263(e) -/
-def r285 : Rule where
+def r283 : Rule where
   section_ := "263"
   path := ["e"]
   text := "shall be punished with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine"
@@ -5154,7 +5118,7 @@ def r285 : Rule where
   fineAlone := false
 
 /-- Section 264 -/
-def r286 : Rule where
+def r284 : Rule where
   section_ := "264"
   path := []
   text := "shall be punished-"
@@ -5172,7 +5136,7 @@ def r286 : Rule where
   fineAlone := false
 
 /-- Section 265 -/
-def r287 : Rule where
+def r285 : Rule where
   section_ := "265"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -5190,7 +5154,7 @@ def r287 : Rule where
   fineAlone := true
 
 /-- Section 266 -/
-def r288 : Rule where
+def r286 : Rule where
   section_ := "266"
   path := []
   text := "shall be punished with the punishment to which he was originally sentenced, if he has already suffered no part of that punishment, and if he has suffered any part of that punishment, then with so much of that punishment as he has not already suffered"
@@ -5208,7 +5172,7 @@ def r288 : Rule where
   fineAlone := false
 
 /-- Section 267 -/
-def r289 : Rule where
+def r287 : Rule where
   section_ := "267"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5226,7 +5190,7 @@ def r289 : Rule where
   fineAlone := true
 
 /-- Section 268 -/
-def r290 : Rule where
+def r288 : Rule where
   section_ := "268"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -5244,7 +5208,7 @@ def r290 : Rule where
   fineAlone := true
 
 /-- Section 269 -/
-def r291 : Rule where
+def r289 : Rule where
   section_ := "269"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -5262,7 +5226,7 @@ def r291 : Rule where
   fineAlone := true
 
 /-- Section 271 -/
-def r292 : Rule where
+def r290 : Rule where
   section_ := "271"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -5280,7 +5244,7 @@ def r292 : Rule where
   fineAlone := true
 
 /-- Section 272 -/
-def r293 : Rule where
+def r291 : Rule where
   section_ := "272"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -5298,7 +5262,7 @@ def r293 : Rule where
   fineAlone := true
 
 /-- Section 273 -/
-def r294 : Rule where
+def r292 : Rule where
   section_ := "273"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -5316,7 +5280,7 @@ def r294 : Rule where
   fineAlone := true
 
 /-- Section 274 -/
-def r295 : Rule where
+def r293 : Rule where
   section_ := "274"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5334,7 +5298,7 @@ def r295 : Rule where
   fineAlone := true
 
 /-- Section 275 -/
-def r296 : Rule where
+def r294 : Rule where
   section_ := "275"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5352,7 +5316,7 @@ def r296 : Rule where
   fineAlone := true
 
 /-- Section 276 -/
-def r297 : Rule where
+def r295 : Rule where
   section_ := "276"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both"
@@ -5370,7 +5334,7 @@ def r297 : Rule where
   fineAlone := true
 
 /-- Section 277 -/
-def r298 : Rule where
+def r296 : Rule where
   section_ := "277"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5388,7 +5352,7 @@ def r298 : Rule where
   fineAlone := true
 
 /-- Section 278 -/
-def r299 : Rule where
+def r297 : Rule where
   section_ := "278"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5406,7 +5370,7 @@ def r299 : Rule where
   fineAlone := true
 
 /-- Section 279 -/
-def r300 : Rule where
+def r298 : Rule where
   section_ := "279"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5424,7 +5388,7 @@ def r300 : Rule where
   fineAlone := true
 
 /-- Section 280 -/
-def r301 : Rule where
+def r299 : Rule where
   section_ := "280"
   path := []
   text := "shall be punished with fine which may extend to one thousand rupees"
@@ -5442,7 +5406,7 @@ def r301 : Rule where
   fineAlone := false
 
 /-- Section 281 -/
-def r302 : Rule where
+def r300 : Rule where
   section_ := "281"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both"
@@ -5460,7 +5424,7 @@ def r302 : Rule where
   fineAlone := true
 
 /-- Section 282 -/
-def r303 : Rule where
+def r301 : Rule where
   section_ := "282"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both"
@@ -5478,7 +5442,7 @@ def r303 : Rule where
   fineAlone := true
 
 /-- Section 283 -/
-def r304 : Rule where
+def r302 : Rule where
   section_ := "283"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and with fine which shall not be less than ten thousand rupees"
@@ -5496,7 +5460,7 @@ def r304 : Rule where
   fineAlone := false
 
 /-- Section 284 -/
-def r305 : Rule where
+def r303 : Rule where
   section_ := "284"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5514,7 +5478,7 @@ def r305 : Rule where
   fineAlone := true
 
 /-- Section 285 -/
-def r306 : Rule where
+def r304 : Rule where
   section_ := "285"
   path := []
   text := "shall be punished with fine which may extend to five thousand rupees"
@@ -5532,7 +5496,7 @@ def r306 : Rule where
   fineAlone := false
 
 /-- Section 286 -/
-def r307 : Rule where
+def r305 : Rule where
   section_ := "286"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5550,7 +5514,7 @@ def r307 : Rule where
   fineAlone := true
 
 /-- Section 287 -/
-def r308 : Rule where
+def r306 : Rule where
   section_ := "287"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to two thousand rupees, or with both"
@@ -5568,7 +5532,7 @@ def r308 : Rule where
   fineAlone := true
 
 /-- Section 288 -/
-def r309 : Rule where
+def r307 : Rule where
   section_ := "288"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5586,7 +5550,7 @@ def r309 : Rule where
   fineAlone := true
 
 /-- Section 289 -/
-def r310 : Rule where
+def r308 : Rule where
   section_ := "289"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5604,7 +5568,7 @@ def r310 : Rule where
   fineAlone := true
 
 /-- Section 290 -/
-def r311 : Rule where
+def r309 : Rule where
   section_ := "290"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5622,7 +5586,7 @@ def r311 : Rule where
   fineAlone := true
 
 /-- Section 291 -/
-def r312 : Rule where
+def r310 : Rule where
   section_ := "291"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5640,7 +5604,7 @@ def r312 : Rule where
   fineAlone := true
 
 /-- Section 292 -/
-def r313 : Rule where
+def r311 : Rule where
   section_ := "292"
   path := []
   text := "shall be punished with fine which may extend to one thousand rupees"
@@ -5658,7 +5622,7 @@ def r313 : Rule where
   fineAlone := false
 
 /-- Section 293 -/
-def r314 : Rule where
+def r312 : Rule where
   section_ := "293"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both"
@@ -5676,7 +5640,7 @@ def r314 : Rule where
   fineAlone := true
 
 /-- Section 294(2)(e) -/
-def r315 : Rule where
+def r313 : Rule where
   section_ := "294"
   path := ["2", "e"]
   text := "shall be punished on first conviction with imprisonment of either description for a term which may extend to two years, and with fine which may extend to five thousand rupees, and, in the event of a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years, and also with fine which may extend to ten thousand rupees"
@@ -5694,7 +5658,7 @@ def r315 : Rule where
   fineAlone := false
 
 /-- Section 295 -/
-def r316 : Rule where
+def r314 : Rule where
   section_ := "295"
   path := []
   text := "shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and with fine which may extend to two thousand rupees, and, in the event of a second or subsequent conviction, with imprisonment of either description for a term which may extend to seven years, and also with fine which may extend to five thousand rupees"
@@ -5712,7 +5676,7 @@ def r316 : Rule where
   fineAlone := false
 
 /-- Section 296(b) -/
-def r317 : Rule where
+def r315 : Rule where
   section_ := "296"
   path := ["b"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to one thousand rupees, or with both"
@@ -5730,7 +5694,7 @@ def r317 : Rule where
   fineAlone := true
 
 /-- Section 297(1) -/
-def r318 : Rule where
+def r316 : Rule where
   section_ := "297"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -5748,7 +5712,7 @@ def r318 : Rule where
   fineAlone := true
 
 /-- Section 297(2) -/
-def r319 : Rule where
+def r317 : Rule where
   section_ := "297"
   path := ["2"]
   text := "shall be punished with fine which may extend to five thousand rupees"
@@ -5766,7 +5730,7 @@ def r319 : Rule where
   fineAlone := false
 
 /-- Section 298 -/
-def r320 : Rule where
+def r318 : Rule where
   section_ := "298"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -5784,7 +5748,7 @@ def r320 : Rule where
   fineAlone := true
 
 /-- Section 299 -/
-def r321 : Rule where
+def r319 : Rule where
   section_ := "299"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -5802,7 +5766,7 @@ def r321 : Rule where
   fineAlone := true
 
 /-- Section 300 -/
-def r322 : Rule where
+def r320 : Rule where
   section_ := "300"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -5820,7 +5784,7 @@ def r322 : Rule where
   fineAlone := true
 
 /-- Section 301 -/
-def r323 : Rule where
+def r321 : Rule where
   section_ := "301"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -5838,7 +5802,7 @@ def r323 : Rule where
   fineAlone := true
 
 /-- Section 302 -/
-def r324 : Rule where
+def r322 : Rule where
   section_ := "302"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -5856,7 +5820,7 @@ def r324 : Rule where
   fineAlone := true
 
 /-- Section 303(2) -/
-def r325 : Rule where
+def r323 : Rule where
   section_ := "303"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -5874,7 +5838,7 @@ def r325 : Rule where
   fineAlone := true
 
 /-- Section 303(2) -/
-def r326 : Rule where
+def r324 : Rule where
   section_ := "303"
   path := ["2"]
   text := "shall be punished with rigorous imprisonment for a term which shall not be less than one year but which may extend to five years and with fine:"
@@ -5892,7 +5856,7 @@ def r326 : Rule where
   fineAlone := false
 
 /-- Section 303(2)(proviso1) -/
-def r327 : Rule where
+def r325 : Rule where
   section_ := "303"
   path := ["2", "proviso1"]
   text := "shall be punished with community service"
@@ -5910,7 +5874,7 @@ def r327 : Rule where
   fineAlone := false
 
 /-- Section 304(2) -/
-def r328 : Rule where
+def r326 : Rule where
   section_ := "304"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -5928,7 +5892,7 @@ def r328 : Rule where
   fineAlone := false
 
 /-- Section 305(e) -/
-def r329 : Rule where
+def r327 : Rule where
   section_ := "305"
   path := ["e"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -5946,7 +5910,7 @@ def r329 : Rule where
   fineAlone := false
 
 /-- Section 306 -/
-def r330 : Rule where
+def r328 : Rule where
   section_ := "306"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -5964,7 +5928,7 @@ def r330 : Rule where
   fineAlone := false
 
 /-- Section 307 -/
-def r331 : Rule where
+def r329 : Rule where
   section_ := "307"
   path := []
   text := "shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine"
@@ -5982,7 +5946,7 @@ def r331 : Rule where
   fineAlone := false
 
 /-- Section 308(2) -/
-def r332 : Rule where
+def r330 : Rule where
   section_ := "308"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
@@ -6000,7 +5964,7 @@ def r332 : Rule where
   fineAlone := true
 
 /-- Section 308(3) -/
-def r333 : Rule where
+def r331 : Rule where
   section_ := "308"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -6018,7 +5982,7 @@ def r333 : Rule where
   fineAlone := true
 
 /-- Section 308(4) -/
-def r334 : Rule where
+def r332 : Rule where
   section_ := "308"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -6036,7 +6000,7 @@ def r334 : Rule where
   fineAlone := false
 
 /-- Section 308(5) -/
-def r335 : Rule where
+def r333 : Rule where
   section_ := "308"
   path := ["5"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -6054,7 +6018,7 @@ def r335 : Rule where
   fineAlone := false
 
 /-- Section 308(6) -/
-def r336 : Rule where
+def r334 : Rule where
   section_ := "308"
   path := ["6"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -6072,7 +6036,7 @@ def r336 : Rule where
   fineAlone := false
 
 /-- Section 308(7) -/
-def r337 : Rule where
+def r335 : Rule where
   section_ := "308"
   path := ["7"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -6090,7 +6054,7 @@ def r337 : Rule where
   fineAlone := false
 
 /-- Section 309(4) -/
-def r338 : Rule where
+def r336 : Rule where
   section_ := "309"
   path := ["4"]
   text := "shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine; and, if the robbery be committed on the highway between sunset and sunrise, the imprisonment may be extended to fourteen years"
@@ -6108,7 +6072,7 @@ def r338 : Rule where
   fineAlone := false
 
 /-- Section 309(5) -/
-def r339 : Rule where
+def r337 : Rule where
   section_ := "309"
   path := ["5"]
   text := "shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine"
@@ -6126,7 +6090,7 @@ def r339 : Rule where
   fineAlone := false
 
 /-- Section 309(6) -/
-def r340 : Rule where
+def r338 : Rule where
   section_ := "309"
   path := ["6"]
   text := "shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine"
@@ -6144,7 +6108,7 @@ def r340 : Rule where
   fineAlone := false
 
 /-- Section 310(2) -/
-def r341 : Rule where
+def r339 : Rule where
   section_ := "310"
   path := ["2"]
   text := "shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine"
@@ -6162,7 +6126,7 @@ def r341 : Rule where
   fineAlone := false
 
 /-- Section 310(3) -/
-def r342 : Rule where
+def r340 : Rule where
   section_ := "310"
   path := ["3"]
   text := "shall be punished with death, or imprisonment for life, or rigorous imprisonment for a term which shall not be less than ten years, and shall also be liable to fine"
@@ -6180,7 +6144,7 @@ def r342 : Rule where
   fineAlone := false
 
 /-- Section 310(4) -/
-def r343 : Rule where
+def r341 : Rule where
   section_ := "310"
   path := ["4"]
   text := "shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine"
@@ -6198,7 +6162,7 @@ def r343 : Rule where
   fineAlone := false
 
 /-- Section 310(5) -/
-def r344 : Rule where
+def r342 : Rule where
   section_ := "310"
   path := ["5"]
   text := "shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine"
@@ -6216,7 +6180,7 @@ def r344 : Rule where
   fineAlone := false
 
 /-- Section 310(6) -/
-def r345 : Rule where
+def r343 : Rule where
   section_ := "310"
   path := ["6"]
   text := "shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine"
@@ -6234,7 +6198,7 @@ def r345 : Rule where
   fineAlone := false
 
 /-- Section 311 -/
-def r346 : Rule where
+def r344 : Rule where
   section_ := "311"
   path := []
   text := "shall be punished shall not be less than seven years"
@@ -6252,7 +6216,7 @@ def r346 : Rule where
   fineAlone := false
 
 /-- Section 312 -/
-def r347 : Rule where
+def r345 : Rule where
   section_ := "312"
   path := []
   text := "shall be punished shall not be less than seven years"
@@ -6270,7 +6234,7 @@ def r347 : Rule where
   fineAlone := false
 
 /-- Section 313 -/
-def r348 : Rule where
+def r346 : Rule where
   section_ := "313"
   path := []
   text := "shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine"
@@ -6288,7 +6252,7 @@ def r348 : Rule where
   fineAlone := false
 
 /-- Section 314 -/
-def r349 : Rule where
+def r347 : Rule where
   section_ := "314"
   path := []
   text := "shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to two years and with fine"
@@ -6306,7 +6270,7 @@ def r349 : Rule where
   fineAlone := false
 
 /-- Section 315 -/
-def r350 : Rule where
+def r348 : Rule where
   section_ := "315"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine, and if the offender at the time of such person's decease was employed by him as a clerk or servant, the imprisonment may extend to seven years"
@@ -6324,7 +6288,7 @@ def r350 : Rule where
   fineAlone := false
 
 /-- Section 316(2) -/
-def r351 : Rule where
+def r349 : Rule where
   section_ := "316"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both"
@@ -6342,7 +6306,7 @@ def r351 : Rule where
   fineAlone := true
 
 /-- Section 316(3) -/
-def r352 : Rule where
+def r350 : Rule where
   section_ := "316"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -6360,7 +6324,7 @@ def r352 : Rule where
   fineAlone := false
 
 /-- Section 316(4) -/
-def r353 : Rule where
+def r351 : Rule where
   section_ := "316"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -6378,7 +6342,7 @@ def r353 : Rule where
   fineAlone := false
 
 /-- Section 316(5) -/
-def r354 : Rule where
+def r352 : Rule where
   section_ := "316"
   path := ["5"]
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -6396,7 +6360,7 @@ def r354 : Rule where
   fineAlone := false
 
 /-- Section 317(2) -/
-def r355 : Rule where
+def r353 : Rule where
   section_ := "317"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -6414,7 +6378,7 @@ def r355 : Rule where
   fineAlone := true
 
 /-- Section 317(3) -/
-def r356 : Rule where
+def r354 : Rule where
   section_ := "317"
   path := ["3"]
   text := "shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine"
@@ -6432,7 +6396,7 @@ def r356 : Rule where
   fineAlone := false
 
 /-- Section 317(4) -/
-def r357 : Rule where
+def r355 : Rule where
   section_ := "317"
   path := ["4"]
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -6450,7 +6414,7 @@ def r357 : Rule where
   fineAlone := false
 
 /-- Section 317(5) -/
-def r358 : Rule where
+def r356 : Rule where
   section_ := "317"
   path := ["5"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -6468,7 +6432,7 @@ def r358 : Rule where
   fineAlone := true
 
 /-- Section 318(2) -/
-def r359 : Rule where
+def r357 : Rule where
   section_ := "318"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -6486,7 +6450,7 @@ def r359 : Rule where
   fineAlone := true
 
 /-- Section 318(3) -/
-def r360 : Rule where
+def r358 : Rule where
   section_ := "318"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both"
@@ -6504,7 +6468,7 @@ def r360 : Rule where
   fineAlone := true
 
 /-- Section 318(4) -/
-def r361 : Rule where
+def r359 : Rule where
   section_ := "318"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -6522,7 +6486,7 @@ def r361 : Rule where
   fineAlone := false
 
 /-- Section 319(2) -/
-def r362 : Rule where
+def r360 : Rule where
   section_ := "319"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both"
@@ -6540,7 +6504,7 @@ def r362 : Rule where
   fineAlone := true
 
 /-- Section 320 -/
-def r363 : Rule where
+def r361 : Rule where
   section_ := "320"
   path := []
   text := "shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to two years, or with fine, or with both"
@@ -6558,7 +6522,7 @@ def r363 : Rule where
   fineAlone := true
 
 /-- Section 321 -/
-def r364 : Rule where
+def r362 : Rule where
   section_ := "321"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -6576,7 +6540,7 @@ def r364 : Rule where
   fineAlone := true
 
 /-- Section 322 -/
-def r365 : Rule where
+def r363 : Rule where
   section_ := "322"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -6594,7 +6558,7 @@ def r365 : Rule where
   fineAlone := true
 
 /-- Section 323 -/
-def r366 : Rule where
+def r364 : Rule where
   section_ := "323"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -6612,7 +6576,7 @@ def r366 : Rule where
   fineAlone := true
 
 /-- Section 324(2) -/
-def r367 : Rule where
+def r365 : Rule where
   section_ := "324"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both"
@@ -6630,7 +6594,7 @@ def r367 : Rule where
   fineAlone := true
 
 /-- Section 324(3) -/
-def r368 : Rule where
+def r366 : Rule where
   section_ := "324"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -6648,7 +6612,7 @@ def r368 : Rule where
   fineAlone := true
 
 /-- Section 324(4) -/
-def r369 : Rule where
+def r367 : Rule where
   section_ := "324"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -6666,7 +6630,7 @@ def r369 : Rule where
   fineAlone := true
 
 /-- Section 324(5) -/
-def r370 : Rule where
+def r368 : Rule where
   section_ := "324"
   path := ["5"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both"
@@ -6684,7 +6648,7 @@ def r370 : Rule where
   fineAlone := true
 
 /-- Section 324(6) -/
-def r371 : Rule where
+def r369 : Rule where
   section_ := "324"
   path := ["6"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine"
@@ -6702,7 +6666,7 @@ def r371 : Rule where
   fineAlone := false
 
 /-- Section 325 -/
-def r372 : Rule where
+def r370 : Rule where
   section_ := "325"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both"
@@ -6720,7 +6684,7 @@ def r372 : Rule where
   fineAlone := true
 
 /-- Section 326(a) -/
-def r373 : Rule where
+def r371 : Rule where
   section_ := "326"
   path := ["a"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both;"
@@ -6738,7 +6702,7 @@ def r373 : Rule where
   fineAlone := true
 
 /-- Section 326(b) -/
-def r374 : Rule where
+def r372 : Rule where
   section_ := "326"
   path := ["b"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both;"
@@ -6756,7 +6720,7 @@ def r374 : Rule where
   fineAlone := true
 
 /-- Section 326(c) -/
-def r375 : Rule where
+def r373 : Rule where
   section_ := "326"
   path := ["c"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both;"
@@ -6774,7 +6738,7 @@ def r375 : Rule where
   fineAlone := true
 
 /-- Section 326(d) -/
-def r376 : Rule where
+def r374 : Rule where
   section_ := "326"
   path := ["d"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both;"
@@ -6792,7 +6756,7 @@ def r376 : Rule where
   fineAlone := true
 
 /-- Section 326(e) -/
-def r377 : Rule where
+def r375 : Rule where
   section_ := "326"
   path := ["e"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both;"
@@ -6810,7 +6774,7 @@ def r377 : Rule where
   fineAlone := true
 
 /-- Section 326(f) -/
-def r378 : Rule where
+def r376 : Rule where
   section_ := "326"
   path := ["f"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;"
@@ -6828,7 +6792,7 @@ def r378 : Rule where
   fineAlone := false
 
 /-- Section 326(g) -/
-def r379 : Rule where
+def r377 : Rule where
   section_ := "326"
   path := ["g"]
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -6846,7 +6810,7 @@ def r379 : Rule where
   fineAlone := false
 
 /-- Section 327(1) -/
-def r380 : Rule where
+def r378 : Rule where
   section_ := "327"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -6864,7 +6828,7 @@ def r380 : Rule where
   fineAlone := false
 
 /-- Section 327(2) -/
-def r381 : Rule where
+def r379 : Rule where
   section_ := "327"
   path := ["2"]
   text := "shall be punished with imprisonment for life or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -6882,7 +6846,7 @@ def r381 : Rule where
   fineAlone := false
 
 /-- Section 328 -/
-def r382 : Rule where
+def r380 : Rule where
   section_ := "328"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -6900,7 +6864,7 @@ def r382 : Rule where
   fineAlone := false
 
 /-- Section 329(3) -/
-def r383 : Rule where
+def r381 : Rule where
   section_ := "329"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both"
@@ -6918,7 +6882,7 @@ def r383 : Rule where
   fineAlone := true
 
 /-- Section 329(4) -/
-def r384 : Rule where
+def r382 : Rule where
   section_ := "329"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both"
@@ -6936,7 +6900,7 @@ def r384 : Rule where
   fineAlone := true
 
 /-- Section 331(1) -/
-def r385 : Rule where
+def r383 : Rule where
   section_ := "331"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine"
@@ -6954,7 +6918,7 @@ def r385 : Rule where
   fineAlone := false
 
 /-- Section 331(2) -/
-def r386 : Rule where
+def r384 : Rule where
   section_ := "331"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -6972,7 +6936,7 @@ def r386 : Rule where
   fineAlone := false
 
 /-- Section 331(3) -/
-def r387 : Rule where
+def r385 : Rule where
   section_ := "331"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and if the offence intended to be committed is theft, the term of the imprisonment may be extended to ten years"
@@ -6990,7 +6954,7 @@ def r387 : Rule where
   fineAlone := false
 
 /-- Section 331(4) -/
-def r388 : Rule where
+def r386 : Rule where
   section_ := "331"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and, if the offence intended to be committed is theft, the term of the imprisonment may be extended to fourteen years"
@@ -7008,7 +6972,7 @@ def r388 : Rule where
   fineAlone := false
 
 /-- Section 331(5) -/
-def r389 : Rule where
+def r387 : Rule where
   section_ := "331"
   path := ["5"]
   text := "shall be punished with imprisonment of either description or a term which may extend to ten years, and shall also be liable to fine"
@@ -7026,7 +6990,7 @@ def r389 : Rule where
   fineAlone := false
 
 /-- Section 331(6) -/
-def r390 : Rule where
+def r388 : Rule where
   section_ := "331"
   path := ["6"]
   text := "shall be punished with imprisonment of either description for a term which may extend to fourteen years, and shall also be liable to fine"
@@ -7044,7 +7008,7 @@ def r390 : Rule where
   fineAlone := false
 
 /-- Section 331(7) -/
-def r391 : Rule where
+def r389 : Rule where
   section_ := "331"
   path := ["7"]
   text := "shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -7062,7 +7026,7 @@ def r391 : Rule where
   fineAlone := false
 
 /-- Section 331(8) -/
-def r392 : Rule where
+def r390 : Rule where
   section_ := "331"
   path := ["8"]
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -7080,7 +7044,7 @@ def r392 : Rule where
   fineAlone := false
 
 /-- Section 332(a) -/
-def r393 : Rule where
+def r391 : Rule where
   section_ := "332"
   path := ["a"]
   text := "shall be punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine;"
@@ -7098,7 +7062,7 @@ def r393 : Rule where
   fineAlone := false
 
 /-- Section 332(b) -/
-def r394 : Rule where
+def r392 : Rule where
   section_ := "332"
   path := ["b"]
   text := "shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine;"
@@ -7116,7 +7080,7 @@ def r394 : Rule where
   fineAlone := false
 
 /-- Section 332(c) -/
-def r395 : Rule where
+def r393 : Rule where
   section_ := "332"
   path := ["c"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine:"
@@ -7134,7 +7098,7 @@ def r395 : Rule where
   fineAlone := false
 
 /-- Section 333 -/
-def r396 : Rule where
+def r394 : Rule where
   section_ := "333"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -7152,7 +7116,7 @@ def r396 : Rule where
   fineAlone := false
 
 /-- Section 334(1) -/
-def r397 : Rule where
+def r395 : Rule where
   section_ := "334"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -7170,7 +7134,7 @@ def r397 : Rule where
   fineAlone := true
 
 /-- Section 334(2) -/
-def r398 : Rule where
+def r396 : Rule where
   section_ := "334"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -7188,7 +7152,7 @@ def r398 : Rule where
   fineAlone := true
 
 /-- Section 336(2) -/
-def r399 : Rule where
+def r397 : Rule where
   section_ := "336"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -7206,7 +7170,7 @@ def r399 : Rule where
   fineAlone := true
 
 /-- Section 336(3) -/
-def r400 : Rule where
+def r398 : Rule where
   section_ := "336"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -7224,7 +7188,7 @@ def r400 : Rule where
   fineAlone := false
 
 /-- Section 336(4) -/
-def r401 : Rule where
+def r399 : Rule where
   section_ := "336"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -7242,7 +7206,7 @@ def r401 : Rule where
   fineAlone := false
 
 /-- Section 337 -/
-def r402 : Rule where
+def r400 : Rule where
   section_ := "337"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -7260,7 +7224,7 @@ def r402 : Rule where
   fineAlone := false
 
 /-- Section 338 -/
-def r403 : Rule where
+def r401 : Rule where
   section_ := "338"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine"
@@ -7278,7 +7242,7 @@ def r403 : Rule where
   fineAlone := false
 
 /-- Section 339 -/
-def r404 : Rule where
+def r402 : Rule where
   section_ := "339"
   path := []
   text := "be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; and if the document is one of the description mentioned in section 338, shall be punished with imprisonment for life, or with imprisonment of either description, for a term which may extend to seven years, and shall also be liable to fine"
@@ -7296,7 +7260,7 @@ def r404 : Rule where
   fineAlone := false
 
 /-- Section 340(2) -/
-def r405 : Rule where
+def r403 : Rule where
   section_ := "340"
   path := ["2"]
   text := "shall be punished in the same manner as if he had forged such document or electronic record"
@@ -7314,7 +7278,7 @@ def r405 : Rule where
   fineAlone := false
 
 /-- Section 341(1) -/
-def r406 : Rule where
+def r404 : Rule where
   section_ := "341"
   path := ["1"]
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -7332,7 +7296,7 @@ def r406 : Rule where
   fineAlone := false
 
 /-- Section 341(2) -/
-def r407 : Rule where
+def r405 : Rule where
   section_ := "341"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -7350,7 +7314,7 @@ def r407 : Rule where
   fineAlone := false
 
 /-- Section 341(3) -/
-def r408 : Rule where
+def r406 : Rule where
   section_ := "341"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -7368,7 +7332,7 @@ def r408 : Rule where
   fineAlone := false
 
 /-- Section 341(4) -/
-def r409 : Rule where
+def r407 : Rule where
   section_ := "341"
   path := ["4"]
   text := "shall be punished in the same manner as if he had made or counterfeited such seal, plate or other instrument"
@@ -7386,7 +7350,7 @@ def r409 : Rule where
   fineAlone := false
 
 /-- Section 342(1) -/
-def r410 : Rule where
+def r408 : Rule where
   section_ := "342"
   path := ["1"]
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -7404,7 +7368,7 @@ def r410 : Rule where
   fineAlone := false
 
 /-- Section 342(2) -/
-def r411 : Rule where
+def r409 : Rule where
   section_ := "342"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -7422,7 +7386,7 @@ def r411 : Rule where
   fineAlone := false
 
 /-- Section 343 -/
-def r412 : Rule where
+def r410 : Rule where
   section_ := "343"
   path := []
   text := "shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
@@ -7440,7 +7404,7 @@ def r412 : Rule where
   fineAlone := false
 
 /-- Section 344 -/
-def r413 : Rule where
+def r411 : Rule where
   section_ := "344"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
@@ -7458,7 +7422,7 @@ def r413 : Rule where
   fineAlone := true
 
 /-- Section 345(3) -/
-def r414 : Rule where
+def r412 : Rule where
   section_ := "345"
   path := ["3"]
   text := "be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -7476,7 +7440,7 @@ def r414 : Rule where
   fineAlone := true
 
 /-- Section 346 -/
-def r415 : Rule where
+def r413 : Rule where
   section_ := "346"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -7494,7 +7458,7 @@ def r415 : Rule where
   fineAlone := true
 
 /-- Section 347(1) -/
-def r416 : Rule where
+def r414 : Rule where
   section_ := "347"
   path := ["1"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -7512,7 +7476,7 @@ def r416 : Rule where
   fineAlone := true
 
 /-- Section 347(2) -/
-def r417 : Rule where
+def r415 : Rule where
   section_ := "347"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
@@ -7530,7 +7494,7 @@ def r417 : Rule where
   fineAlone := false
 
 /-- Section 348 -/
-def r418 : Rule where
+def r416 : Rule where
   section_ := "348"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -7548,7 +7512,7 @@ def r418 : Rule where
   fineAlone := true
 
 /-- Section 349(c) -/
-def r419 : Rule where
+def r417 : Rule where
   section_ := "349"
   path := ["c"]
   text := "be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -7566,7 +7530,7 @@ def r419 : Rule where
   fineAlone := true
 
 /-- Section 350(1) -/
-def r420 : Rule where
+def r418 : Rule where
   section_ := "350"
   path := ["1"]
   text := "be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both"
@@ -7584,7 +7548,7 @@ def r420 : Rule where
   fineAlone := true
 
 /-- Section 350(2) -/
-def r421 : Rule where
+def r419 : Rule where
   section_ := "350"
   path := ["2"]
   text := "be punished as if he had committed the offence under sub-section (1)"
@@ -7602,7 +7566,7 @@ def r421 : Rule where
   fineAlone := false
 
 /-- Section 351(2) -/
-def r422 : Rule where
+def r420 : Rule where
   section_ := "351"
   path := ["2"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -7620,7 +7584,7 @@ def r422 : Rule where
   fineAlone := true
 
 /-- Section 351(3) -/
-def r423 : Rule where
+def r421 : Rule where
   section_ := "351"
   path := ["3"]
   text := "shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
@@ -7638,7 +7602,7 @@ def r423 : Rule where
   fineAlone := true
 
 /-- Section 351(4) -/
-def r424 : Rule where
+def r422 : Rule where
   section_ := "351"
   path := ["4"]
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, in addition to the punishment provided for the offence under sub-section (1)"
@@ -7656,7 +7620,7 @@ def r424 : Rule where
   fineAlone := false
 
 /-- Section 352 -/
-def r425 : Rule where
+def r423 : Rule where
   section_ := "352"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both"
@@ -7674,7 +7638,7 @@ def r425 : Rule where
   fineAlone := true
 
 /-- Section 353(1)(c) -/
-def r426 : Rule where
+def r424 : Rule where
   section_ := "353"
   path := ["1", "c"]
   text := "shall be punished with imprisonment which may extend to three years, or with fine, or with both"
@@ -7692,7 +7656,7 @@ def r426 : Rule where
   fineAlone := true
 
 /-- Section 353(2) -/
-def r427 : Rule where
+def r425 : Rule where
   section_ := "353"
   path := ["2"]
   text := "shall be punished with imprisonment which may extend to three years, or with fine, or with both"
@@ -7710,7 +7674,7 @@ def r427 : Rule where
   fineAlone := true
 
 /-- Section 353(3) -/
-def r428 : Rule where
+def r426 : Rule where
   section_ := "353"
   path := ["3"]
   text := "shall be punished with imprisonment which may extend to five years and shall also be liable to fine"
@@ -7728,7 +7692,7 @@ def r428 : Rule where
   fineAlone := false
 
 /-- Section 354 -/
-def r429 : Rule where
+def r427 : Rule where
   section_ := "354"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both"
@@ -7746,7 +7710,7 @@ def r429 : Rule where
   fineAlone := true
 
 /-- Section 355 -/
-def r430 : Rule where
+def r428 : Rule where
   section_ := "355"
   path := []
   text := "shall be punished with simple imprisonment for a term which may extend to twenty-four hours, or with fine which may extend to one thousand rupees, or with both or with community service"
@@ -7764,7 +7728,7 @@ def r430 : Rule where
   fineAlone := true
 
 /-- Section 356(2) -/
-def r431 : Rule where
+def r429 : Rule where
   section_ := "356"
   path := ["2"]
   text := "shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both, or with community service"
@@ -7782,7 +7746,7 @@ def r431 : Rule where
   fineAlone := true
 
 /-- Section 356(3) -/
-def r432 : Rule where
+def r430 : Rule where
   section_ := "356"
   path := ["3"]
   text := "shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both"
@@ -7800,7 +7764,7 @@ def r432 : Rule where
   fineAlone := true
 
 /-- Section 356(4) -/
-def r433 : Rule where
+def r431 : Rule where
   section_ := "356"
   path := ["4"]
   text := "shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both"
@@ -7818,7 +7782,7 @@ def r433 : Rule where
   fineAlone := true
 
 /-- Section 357 -/
-def r434 : Rule where
+def r432 : Rule where
   section_ := "357"
   path := []
   text := "shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both"
@@ -7836,6 +7800,6 @@ def r434 : Rule where
   fineAlone := true
 
 set_option maxRecDepth 100000 in
-def rules : List Rule := [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r30, r31, r32, r33, r34, r35, r36, r37, r38, r39, r40, r41, r42, r43, r44, r45, r46, r47, r48, r49, r50, r51, r52, r53, r54, r55, r56, r57, r58, r59, r60, r61, r62, r63, r64, r65, r66, r67, r68, r69, r70, r71, r72, r73, r74, r75, r76, r77, r78, r79, r80, r81, r82, r83, r84, r85, r86, r87, r88, r89, r90, r91, r92, r93, r94, r95, r96, r97, r98, r99, r100, r101, r102, r103, r104, r105, r106, r107, r108, r109, r110, r111, r112, r113, r114, r115, r116, r117, r118, r119, r120, r121, r122, r123, r124, r125, r126, r127, r128, r129, r130, r131, r132, r133, r134, r135, r136, r137, r138, r139, r140, r141, r142, r143, r144, r145, r146, r147, r148, r149, r150, r151, r152, r153, r154, r155, r156, r157, r158, r159, r160, r161, r162, r163, r164, r165, r166, r167, r168, r169, r170, r171, r172, r173, r174, r175, r176, r177, r178, r179, r180, r181, r182, r183, r184, r185, r186, r187, r188, r189, r190, r191, r192, r193, r194, r195, r196, r197, r198, r199, r200, r201, r202, r203, r204, r205, r206, r207, r208, r209, r210, r211, r212, r213, r214, r215, r216, r217, r218, r219, r220, r221, r222, r223, r224, r225, r226, r227, r228, r229, r230, r231, r232, r233, r234, r235, r236, r237, r238, r239, r240, r241, r242, r243, r244, r245, r246, r247, r248, r249, r250, r251, r252, r253, r254, r255, r256, r257, r258, r259, r260, r261, r262, r263, r264, r265, r266, r267, r268, r269, r270, r271, r272, r273, r274, r275, r276, r277, r278, r279, r280, r281, r282, r283, r284, r285, r286, r287, r288, r289, r290, r291, r292, r293, r294, r295, r296, r297, r298, r299, r300, r301, r302, r303, r304, r305, r306, r307, r308, r309, r310, r311, r312, r313, r314, r315, r316, r317, r318, r319, r320, r321, r322, r323, r324, r325, r326, r327, r328, r329, r330, r331, r332, r333, r334, r335, r336, r337, r338, r339, r340, r341, r342, r343, r344, r345, r346, r347, r348, r349, r350, r351, r352, r353, r354, r355, r356, r357, r358, r359, r360, r361, r362, r363, r364, r365, r366, r367, r368, r369, r370, r371, r372, r373, r374, r375, r376, r377, r378, r379, r380, r381, r382, r383, r384, r385, r386, r387, r388, r389, r390, r391, r392, r393, r394, r395, r396, r397, r398, r399, r400, r401, r402, r403, r404, r405, r406, r407, r408, r409, r410, r411, r412, r413, r414, r415, r416, r417, r418, r419, r420, r421, r422, r423, r424, r425, r426, r427, r428, r429, r430, r431, r432, r433, r434]
+def rules : List Rule := [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r30, r31, r32, r33, r34, r35, r36, r37, r38, r39, r40, r41, r42, r43, r44, r45, r46, r47, r48, r49, r50, r51, r52, r53, r54, r55, r56, r57, r58, r59, r60, r61, r62, r63, r64, r65, r66, r67, r68, r69, r70, r71, r72, r73, r74, r75, r76, r77, r78, r79, r80, r81, r82, r83, r84, r85, r86, r87, r88, r89, r90, r91, r92, r93, r94, r95, r96, r97, r98, r99, r100, r101, r102, r103, r104, r105, r106, r107, r108, r109, r110, r111, r112, r113, r114, r115, r116, r117, r118, r119, r120, r121, r122, r123, r124, r125, r126, r127, r128, r129, r130, r131, r132, r133, r134, r135, r136, r137, r138, r139, r140, r141, r142, r143, r144, r145, r146, r147, r148, r149, r150, r151, r152, r153, r154, r155, r156, r157, r158, r159, r160, r161, r162, r163, r164, r165, r166, r167, r168, r169, r170, r171, r172, r173, r174, r175, r176, r177, r178, r179, r180, r181, r182, r183, r184, r185, r186, r187, r188, r189, r190, r191, r192, r193, r194, r195, r196, r197, r198, r199, r200, r201, r202, r203, r204, r205, r206, r207, r208, r209, r210, r211, r212, r213, r214, r215, r216, r217, r218, r219, r220, r221, r222, r223, r224, r225, r226, r227, r228, r229, r230, r231, r232, r233, r234, r235, r236, r237, r238, r239, r240, r241, r242, r243, r244, r245, r246, r247, r248, r249, r250, r251, r252, r253, r254, r255, r256, r257, r258, r259, r260, r261, r262, r263, r264, r265, r266, r267, r268, r269, r270, r271, r272, r273, r274, r275, r276, r277, r278, r279, r280, r281, r282, r283, r284, r285, r286, r287, r288, r289, r290, r291, r292, r293, r294, r295, r296, r297, r298, r299, r300, r301, r302, r303, r304, r305, r306, r307, r308, r309, r310, r311, r312, r313, r314, r315, r316, r317, r318, r319, r320, r321, r322, r323, r324, r325, r326, r327, r328, r329, r330, r331, r332, r333, r334, r335, r336, r337, r338, r339, r340, r341, r342, r343, r344, r345, r346, r347, r348, r349, r350, r351, r352, r353, r354, r355, r356, r357, r358, r359, r360, r361, r362, r363, r364, r365, r366, r367, r368, r369, r370, r371, r372, r373, r374, r375, r376, r377, r378, r379, r380, r381, r382, r383, r384, r385, r386, r387, r388, r389, r390, r391, r392, r393, r394, r395, r396, r397, r398, r399, r400, r401, r402, r403, r404, r405, r406, r407, r408, r409, r410, r411, r412, r413, r414, r415, r416, r417, r418, r419, r420, r421, r422, r423, r424, r425, r426, r427, r428, r429, r430, r431, r432]
 
 end IndiaCode.Bns
