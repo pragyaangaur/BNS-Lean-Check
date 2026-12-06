@@ -8,3 +8,6 @@ sources/
 # Lean build output
 lean/.lake/
 .DS_Store
+
+# Python
+__pycache__/
