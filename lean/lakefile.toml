@@ -1,0 +1,5 @@
+name = "IndiaCode"
+defaultTargets = ["IndiaCode"]
+
+[[lean_lib]]
+name = "IndiaCode"
