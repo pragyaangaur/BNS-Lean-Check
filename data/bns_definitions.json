@@ -1,0 +1,1516 @@
+{
+ "terms": {
+  "act": [
+   "2(1)"
+  ],
+  "animal": [
+   "2(2)"
+  ],
+  "child": [
+   "2(3)"
+  ],
+  "counterfeit": [
+   "2(4)"
+  ],
+  "court": [
+   "2(5)"
+  ],
+  "death": [
+   "2(6)"
+  ],
+  "dishonestly": [
+   "2(7)"
+  ],
+  "document": [
+   "2(8)"
+  ],
+  "fraudulently": [
+   "2(9)"
+  ],
+  "gender": [
+   "2(10)"
+  ],
+  "he": [
+   "2(10)"
+  ],
+  "good faith": [
+   "2(11)"
+  ],
+  "government": [
+   "2(12)"
+  ],
+  "harbour": [
+   "2(13)"
+  ],
+  "injury": [
+   "2(14)"
+  ],
+  "illegal": [
+   "2(15)"
+  ],
+  "legally bound to do": [
+   "2(15)"
+  ],
+  "judge": [
+   "2(16)"
+  ],
+  "life": [
+   "2(17)"
+  ],
+  "local law": [
+   "2(18)"
+  ],
+  "man": [
+   "2(19)"
+  ],
+  "month": [
+   "2(20)"
+  ],
+  "year": [
+   "2(20)"
+  ],
+  "movable property": [
+   "2(21)"
+  ],
+  "number": [
+   "2(22)"
+  ],
+  "oath": [
+   "2(23)"
+  ],
+  "offence": [
+   "2(24)"
+  ],
+  "omission": [
+   "2(25)"
+  ],
+  "person": [
+   "2(26)"
+  ],
+  "public": [
+   "2(27)"
+  ],
+  "public servant": [
+   "2(28)"
+  ],
+  "reason to believe": [
+   "2(29)"
+  ],
+  "special law": [
+   "2(30)"
+  ],
+  "valuable security": [
+   "2(31)"
+  ],
+  "vessel": [
+   "2(32)"
+  ],
+  "voluntarily": [
+   "2(33)"
+  ],
+  "will": [
+   "2(34)"
+  ],
+  "woman": [
+   "2(35)"
+  ],
+  "wrongful gain": [
+   "2(36)"
+  ],
+  "wrongful loss": [
+   "2(37)"
+  ],
+  "gaining wrongfully": [
+   "2(38)"
+  ],
+  "losing wrongfully": [
+   "2(38)"
+  ],
+  "abetment": [
+   "45"
+  ],
+  "criminal conspiracy": [
+   "61(1)"
+  ],
+  "rape": [
+   "63"
+  ],
+  "sexual harassment": [
+   "75(1)"
+  ],
+  "stalking": [
+   "78(1)"
+  ],
+  "dowry death": [
+   "80(1)"
+  ],
+  "cruelty": [
+   "86"
+  ],
+  "culpable homicide": [
+   "100"
+  ],
+  "murder": [
+   "101"
+  ],
+  "organised crime": [
+   "111(1)"
+  ],
+  "organised crime syndicate": [
+   "111(1)(explanation1)(i)"
+  ],
+  "continuing unlawful activity": [
+   "111(1)(explanation1)(ii)"
+  ],
+  "economic offence": [
+   "111(1)(explanation1)(iii)"
+  ],
+  "petty organised crime": [
+   "112(1)"
+  ],
+  "terrorist act": [
+   "113(1)"
+  ],
+  "hurt": [
+   "114"
+  ],
+  "grievous hurt": [
+   "116"
+  ],
+  "wrongful restraint": [
+   "126(1)"
+  ],
+  "wrongful confinement": [
+   "127(1)"
+  ],
+  "force": [
+   "128"
+  ],
+  "criminal force": [
+   "129"
+  ],
+  "assault": [
+   "130"
+  ],
+  "kidnapping": [
+   "137(1)"
+  ],
+  "abduction": [
+   "138"
+  ],
+  "trafficking": [
+   "143(1)"
+  ],
+  "unlawful assembly": [
+   "189(1)"
+  ],
+  "rioting": [
+   "191(1)"
+  ],
+  "affray": [
+   "194(1)"
+  ],
+  "false evidence": [
+   "227"
+  ],
+  "fabricating false evidence": [
+   "228"
+  ],
+  "public nuisance": [
+   "270"
+  ],
+  "theft": [
+   "303(1)"
+  ],
+  "snatching": [
+   "304(1)"
+  ],
+  "extortion": [
+   "308(1)"
+  ],
+  "robbery": [
+   "309(1)",
+   "309(2)",
+   "309(3)"
+  ],
+  "dacoity": [
+   "310(1)"
+  ],
+  "dishonest misappropriation": [
+   "314"
+  ],
+  "criminal breach of trust": [
+   "316(1)"
+  ],
+  "stolen property": [
+   "317(1)"
+  ],
+  "cheating": [
+   "318(1)"
+  ],
+  "cheating by personation": [
+   "319(1)"
+  ],
+  "mischief": [
+   "324(1)"
+  ],
+  "criminal trespass": [
+   "329(1)"
+  ],
+  "house-trespass": [
+   "329(2)"
+  ],
+  "lurking house-trespass": [
+   "330(1)"
+  ],
+  "house-breaking": [
+   "330(2)"
+  ],
+  "false document": [
+   "335"
+  ],
+  "forgery": [
+   "336(1)"
+  ],
+  "forged document": [
+   "340(1)"
+  ],
+  "property mark": [
+   "345(1)"
+  ],
+  "criminal intimidation": [
+   "351(1)"
+  ],
+  "defamation": [
+   "356(1)"
+  ]
+ },
+ "edges": [
+  [
+   "child",
+   "person"
+  ],
+  [
+   "counterfeit",
+   "person"
+  ],
+  [
+   "counterfeit",
+   "will"
+  ],
+  [
+   "court",
+   "act"
+  ],
+  [
+   "court",
+   "judge"
+  ],
+  [
+   "dishonestly",
+   "person"
+  ],
+  [
+   "dishonestly",
+   "wrongful gain"
+  ],
+  [
+   "dishonestly",
+   "wrongful loss"
+  ],
+  [
+   "document",
+   "court"
+  ],
+  [
+   "gender",
+   "act"
+  ],
+  [
+   "gender",
+   "person"
+  ],
+  [
+   "he",
+   "act"
+  ],
+  [
+   "he",
+   "person"
+  ],
+  [
+   "harbour",
+   "person"
+  ],
+  [
+   "injury",
+   "person"
+  ],
+  [
+   "illegal",
+   "offence"
+  ],
+  [
+   "illegal",
+   "person"
+  ],
+  [
+   "legally bound to do",
+   "offence"
+  ],
+  [
+   "legally bound to do",
+   "person"
+  ],
+  [
+   "judge",
+   "person"
+  ],
+  [
+   "oath",
+   "court"
+  ],
+  [
+   "oath",
+   "public"
+  ],
+  [
+   "oath",
+   "public servant"
+  ],
+  [
+   "offence",
+   "act"
+  ],
+  [
+   "offence",
+   "local law"
+  ],
+  [
+   "offence",
+   "special law"
+  ],
+  [
+   "public servant",
+   "act"
+  ],
+  [
+   "public servant",
+   "court"
+  ],
+  [
+   "public servant",
+   "document"
+  ],
+  [
+   "public servant",
+   "he"
+  ],
+  [
+   "public servant",
+   "government"
+  ],
+  [
+   "public servant",
+   "judge"
+  ],
+  [
+   "public servant",
+   "oath"
+  ],
+  [
+   "public servant",
+   "person"
+  ],
+  [
+   "public servant",
+   "public"
+  ],
+  [
+   "reason to believe",
+   "he"
+  ],
+  [
+   "reason to believe",
+   "person"
+  ],
+  [
+   "valuable security",
+   "document"
+  ],
+  [
+   "valuable security",
+   "he"
+  ],
+  [
+   "valuable security",
+   "person"
+  ],
+  [
+   "voluntarily",
+   "he"
+  ],
+  [
+   "voluntarily",
+   "person"
+  ],
+  [
+   "voluntarily",
+   "reason to believe"
+  ],
+  [
+   "will",
+   "document"
+  ],
+  [
+   "wrongful gain",
+   "person"
+  ],
+  [
+   "wrongful loss",
+   "person"
+  ],
+  [
+   "gaining wrongfully",
+   "person"
+  ],
+  [
+   "losing wrongfully",
+   "person"
+  ],
+  [
+   "abetment",
+   "act"
+  ],
+  [
+   "abetment",
+   "he"
+  ],
+  [
+   "abetment",
+   "illegal"
+  ],
+  [
+   "abetment",
+   "omission"
+  ],
+  [
+   "abetment",
+   "person"
+  ],
+  [
+   "abetment",
+   "voluntarily"
+  ],
+  [
+   "criminal conspiracy",
+   "act"
+  ],
+  [
+   "criminal conspiracy",
+   "illegal"
+  ],
+  [
+   "criminal conspiracy",
+   "offence"
+  ],
+  [
+   "rape",
+   "act"
+  ],
+  [
+   "rape",
+   "death"
+  ],
+  [
+   "rape",
+   "he"
+  ],
+  [
+   "rape",
+   "man"
+  ],
+  [
+   "rape",
+   "person"
+  ],
+  [
+   "rape",
+   "will"
+  ],
+  [
+   "rape",
+   "woman"
+  ],
+  [
+   "rape",
+   "hurt"
+  ],
+  [
+   "sexual harassment",
+   "man"
+  ],
+  [
+   "sexual harassment",
+   "offence"
+  ],
+  [
+   "sexual harassment",
+   "will"
+  ],
+  [
+   "sexual harassment",
+   "woman"
+  ],
+  [
+   "stalking",
+   "man"
+  ],
+  [
+   "stalking",
+   "offence"
+  ],
+  [
+   "stalking",
+   "person"
+  ],
+  [
+   "stalking",
+   "woman"
+  ],
+  [
+   "dowry death",
+   "act"
+  ],
+  [
+   "dowry death",
+   "death"
+  ],
+  [
+   "dowry death",
+   "injury"
+  ],
+  [
+   "dowry death",
+   "woman"
+  ],
+  [
+   "dowry death",
+   "cruelty"
+  ],
+  [
+   "cruelty",
+   "injury"
+  ],
+  [
+   "cruelty",
+   "life"
+  ],
+  [
+   "cruelty",
+   "person"
+  ],
+  [
+   "cruelty",
+   "valuable security"
+  ],
+  [
+   "cruelty",
+   "woman"
+  ],
+  [
+   "culpable homicide",
+   "act"
+  ],
+  [
+   "culpable homicide",
+   "child"
+  ],
+  [
+   "culpable homicide",
+   "death"
+  ],
+  [
+   "culpable homicide",
+   "he"
+  ],
+  [
+   "culpable homicide",
+   "injury"
+  ],
+  [
+   "culpable homicide",
+   "offence"
+  ],
+  [
+   "culpable homicide",
+   "person"
+  ],
+  [
+   "murder",
+   "act"
+  ],
+  [
+   "murder",
+   "death"
+  ],
+  [
+   "murder",
+   "he"
+  ],
+  [
+   "murder",
+   "good faith"
+  ],
+  [
+   "murder",
+   "injury"
+  ],
+  [
+   "murder",
+   "offence"
+  ],
+  [
+   "murder",
+   "person"
+  ],
+  [
+   "murder",
+   "public"
+  ],
+  [
+   "murder",
+   "public servant"
+  ],
+  [
+   "murder",
+   "voluntarily"
+  ],
+  [
+   "murder",
+   "culpable homicide"
+  ],
+  [
+   "murder",
+   "assault"
+  ],
+  [
+   "organised crime",
+   "act"
+  ],
+  [
+   "organised crime",
+   "court"
+  ],
+  [
+   "organised crime",
+   "government"
+  ],
+  [
+   "organised crime",
+   "offence"
+  ],
+  [
+   "organised crime",
+   "person"
+  ],
+  [
+   "organised crime",
+   "organised crime syndicate"
+  ],
+  [
+   "organised crime",
+   "continuing unlawful activity"
+  ],
+  [
+   "organised crime",
+   "economic offence"
+  ],
+  [
+   "organised crime",
+   "kidnapping"
+  ],
+  [
+   "organised crime",
+   "trafficking"
+  ],
+  [
+   "organised crime",
+   "theft"
+  ],
+  [
+   "organised crime",
+   "extortion"
+  ],
+  [
+   "organised crime",
+   "robbery"
+  ],
+  [
+   "organised crime",
+   "criminal breach of trust"
+  ],
+  [
+   "organised crime",
+   "forgery"
+  ],
+  [
+   "organised crime syndicate",
+   "continuing unlawful activity"
+  ],
+  [
+   "continuing unlawful activity",
+   "court"
+  ],
+  [
+   "continuing unlawful activity",
+   "offence"
+  ],
+  [
+   "continuing unlawful activity",
+   "person"
+  ],
+  [
+   "continuing unlawful activity",
+   "organised crime syndicate"
+  ],
+  [
+   "continuing unlawful activity",
+   "economic offence"
+  ],
+  [
+   "economic offence",
+   "act"
+  ],
+  [
+   "economic offence",
+   "government"
+  ],
+  [
+   "economic offence",
+   "criminal breach of trust"
+  ],
+  [
+   "economic offence",
+   "forgery"
+  ],
+  [
+   "petty organised crime",
+   "act"
+  ],
+  [
+   "petty organised crime",
+   "public"
+  ],
+  [
+   "petty organised crime",
+   "theft"
+  ],
+  [
+   "petty organised crime",
+   "snatching"
+  ],
+  [
+   "petty organised crime",
+   "cheating"
+  ],
+  [
+   "terrorist act",
+   "act"
+  ],
+  [
+   "terrorist act",
+   "counterfeit"
+  ],
+  [
+   "terrorist act",
+   "death"
+  ],
+  [
+   "terrorist act",
+   "government"
+  ],
+  [
+   "terrorist act",
+   "injury"
+  ],
+  [
+   "terrorist act",
+   "life"
+  ],
+  [
+   "terrorist act",
+   "person"
+  ],
+  [
+   "terrorist act",
+   "public"
+  ],
+  [
+   "terrorist act",
+   "criminal force"
+  ],
+  [
+   "terrorist act",
+   "kidnapping"
+  ],
+  [
+   "terrorist act",
+   "abduction"
+  ],
+  [
+   "hurt",
+   "person"
+  ],
+  [
+   "grievous hurt",
+   "life"
+  ],
+  [
+   "grievous hurt",
+   "hurt"
+  ],
+  [
+   "wrongful restraint",
+   "good faith"
+  ],
+  [
+   "wrongful restraint",
+   "offence"
+  ],
+  [
+   "wrongful restraint",
+   "person"
+  ],
+  [
+   "wrongful restraint",
+   "voluntarily"
+  ],
+  [
+   "wrongful confinement",
+   "person"
+  ],
+  [
+   "wrongful confinement",
+   "wrongful restraint"
+  ],
+  [
+   "force",
+   "act"
+  ],
+  [
+   "force",
+   "animal"
+  ],
+  [
+   "force",
+   "he"
+  ],
+  [
+   "force",
+   "person"
+  ],
+  [
+   "criminal force",
+   "he"
+  ],
+  [
+   "criminal force",
+   "injury"
+  ],
+  [
+   "criminal force",
+   "offence"
+  ],
+  [
+   "criminal force",
+   "person"
+  ],
+  [
+   "criminal force",
+   "will"
+  ],
+  [
+   "criminal force",
+   "force"
+  ],
+  [
+   "assault",
+   "he"
+  ],
+  [
+   "assault",
+   "person"
+  ],
+  [
+   "assault",
+   "will"
+  ],
+  [
+   "assault",
+   "criminal force"
+  ],
+  [
+   "kidnapping",
+   "act"
+  ],
+  [
+   "kidnapping",
+   "child"
+  ],
+  [
+   "kidnapping",
+   "good faith"
+  ],
+  [
+   "kidnapping",
+   "person"
+  ],
+  [
+   "abduction",
+   "person"
+  ],
+  [
+   "trafficking",
+   "act"
+  ],
+  [
+   "trafficking",
+   "offence"
+  ],
+  [
+   "trafficking",
+   "person"
+  ],
+  [
+   "trafficking",
+   "force"
+  ],
+  [
+   "trafficking",
+   "abduction"
+  ],
+  [
+   "unlawful assembly",
+   "he"
+  ],
+  [
+   "unlawful assembly",
+   "government"
+  ],
+  [
+   "unlawful assembly",
+   "legally bound to do"
+  ],
+  [
+   "unlawful assembly",
+   "offence"
+  ],
+  [
+   "unlawful assembly",
+   "person"
+  ],
+  [
+   "unlawful assembly",
+   "public"
+  ],
+  [
+   "unlawful assembly",
+   "public servant"
+  ],
+  [
+   "unlawful assembly",
+   "criminal force"
+  ],
+  [
+   "unlawful assembly",
+   "mischief"
+  ],
+  [
+   "unlawful assembly",
+   "criminal trespass"
+  ],
+  [
+   "rioting",
+   "offence"
+  ],
+  [
+   "rioting",
+   "unlawful assembly"
+  ],
+  [
+   "affray",
+   "public"
+  ],
+  [
+   "false evidence",
+   "he"
+  ],
+  [
+   "false evidence",
+   "oath"
+  ],
+  [
+   "false evidence",
+   "person"
+  ],
+  [
+   "fabricating false evidence",
+   "document"
+  ],
+  [
+   "fabricating false evidence",
+   "person"
+  ],
+  [
+   "fabricating false evidence",
+   "public"
+  ],
+  [
+   "fabricating false evidence",
+   "public servant"
+  ],
+  [
+   "public nuisance",
+   "act"
+  ],
+  [
+   "public nuisance",
+   "injury"
+  ],
+  [
+   "public nuisance",
+   "illegal"
+  ],
+  [
+   "public nuisance",
+   "omission"
+  ],
+  [
+   "public nuisance",
+   "person"
+  ],
+  [
+   "public nuisance",
+   "public"
+  ],
+  [
+   "theft",
+   "act"
+  ],
+  [
+   "theft",
+   "animal"
+  ],
+  [
+   "theft",
+   "dishonestly"
+  ],
+  [
+   "theft",
+   "movable property"
+  ],
+  [
+   "theft",
+   "person"
+  ],
+  [
+   "snatching",
+   "movable property"
+  ],
+  [
+   "snatching",
+   "person"
+  ],
+  [
+   "snatching",
+   "theft"
+  ],
+  [
+   "extortion",
+   "dishonestly"
+  ],
+  [
+   "extortion",
+   "injury"
+  ],
+  [
+   "extortion",
+   "person"
+  ],
+  [
+   "extortion",
+   "valuable security"
+  ],
+  [
+   "robbery",
+   "death"
+  ],
+  [
+   "robbery",
+   "he"
+  ],
+  [
+   "robbery",
+   "person"
+  ],
+  [
+   "robbery",
+   "voluntarily"
+  ],
+  [
+   "robbery",
+   "hurt"
+  ],
+  [
+   "robbery",
+   "wrongful restraint"
+  ],
+  [
+   "robbery",
+   "theft"
+  ],
+  [
+   "robbery",
+   "extortion"
+  ],
+  [
+   "dacoity",
+   "number"
+  ],
+  [
+   "dacoity",
+   "person"
+  ],
+  [
+   "dacoity",
+   "robbery"
+  ],
+  [
+   "dishonest misappropriation",
+   "dishonestly"
+  ],
+  [
+   "dishonest misappropriation",
+   "he"
+  ],
+  [
+   "dishonest misappropriation",
+   "good faith"
+  ],
+  [
+   "dishonest misappropriation",
+   "movable property"
+  ],
+  [
+   "dishonest misappropriation",
+   "offence"
+  ],
+  [
+   "dishonest misappropriation",
+   "person"
+  ],
+  [
+   "criminal breach of trust",
+   "act"
+  ],
+  [
+   "criminal breach of trust",
+   "dishonestly"
+  ],
+  [
+   "criminal breach of trust",
+   "he"
+  ],
+  [
+   "criminal breach of trust",
+   "person"
+  ],
+  [
+   "criminal breach of trust",
+   "dishonest misappropriation"
+  ],
+  [
+   "stolen property",
+   "person"
+  ],
+  [
+   "stolen property",
+   "theft"
+  ],
+  [
+   "stolen property",
+   "extortion"
+  ],
+  [
+   "stolen property",
+   "robbery"
+  ],
+  [
+   "stolen property",
+   "dishonest misappropriation"
+  ],
+  [
+   "stolen property",
+   "criminal breach of trust"
+  ],
+  [
+   "stolen property",
+   "cheating"
+  ],
+  [
+   "cheating",
+   "act"
+  ],
+  [
+   "cheating",
+   "dishonestly"
+  ],
+  [
+   "cheating",
+   "fraudulently"
+  ],
+  [
+   "cheating",
+   "he"
+  ],
+  [
+   "cheating",
+   "omission"
+  ],
+  [
+   "cheating",
+   "person"
+  ],
+  [
+   "cheating by personation",
+   "he"
+  ],
+  [
+   "cheating by personation",
+   "offence"
+  ],
+  [
+   "cheating by personation",
+   "person"
+  ],
+  [
+   "cheating by personation",
+   "cheating"
+  ],
+  [
+   "mischief",
+   "act"
+  ],
+  [
+   "mischief",
+   "he"
+  ],
+  [
+   "mischief",
+   "offence"
+  ],
+  [
+   "mischief",
+   "person"
+  ],
+  [
+   "mischief",
+   "public"
+  ],
+  [
+   "mischief",
+   "wrongful loss"
+  ],
+  [
+   "criminal trespass",
+   "offence"
+  ],
+  [
+   "criminal trespass",
+   "person"
+  ],
+  [
+   "house-trespass",
+   "vessel"
+  ],
+  [
+   "house-trespass",
+   "criminal trespass"
+  ],
+  [
+   "lurking house-trespass",
+   "person"
+  ],
+  [
+   "lurking house-trespass",
+   "vessel"
+  ],
+  [
+   "lurking house-trespass",
+   "house-trespass"
+  ],
+  [
+   "house-breaking",
+   "he"
+  ],
+  [
+   "house-breaking",
+   "offence"
+  ],
+  [
+   "house-breaking",
+   "person"
+  ],
+  [
+   "house-breaking",
+   "abetment"
+  ],
+  [
+   "house-breaking",
+   "criminal force"
+  ],
+  [
+   "house-breaking",
+   "assault"
+  ],
+  [
+   "house-breaking",
+   "house-trespass"
+  ],
+  [
+   "false document",
+   "act"
+  ],
+  [
+   "false document",
+   "dishonestly"
+  ],
+  [
+   "false document",
+   "document"
+  ],
+  [
+   "false document",
+   "fraudulently"
+  ],
+  [
+   "false document",
+   "he"
+  ],
+  [
+   "false document",
+   "man"
+  ],
+  [
+   "false document",
+   "person"
+  ],
+  [
+   "false document",
+   "forgery"
+  ],
+  [
+   "forgery",
+   "document"
+  ],
+  [
+   "forgery",
+   "injury"
+  ],
+  [
+   "forgery",
+   "person"
+  ],
+  [
+   "forgery",
+   "public"
+  ],
+  [
+   "forgery",
+   "false document"
+  ],
+  [
+   "forged document",
+   "document"
+  ],
+  [
+   "forged document",
+   "false document"
+  ],
+  [
+   "forged document",
+   "forgery"
+  ],
+  [
+   "property mark",
+   "movable property"
+  ],
+  [
+   "property mark",
+   "person"
+  ],
+  [
+   "criminal intimidation",
+   "act"
+  ],
+  [
+   "criminal intimidation",
+   "he"
+  ],
+  [
+   "criminal intimidation",
+   "injury"
+  ],
+  [
+   "criminal intimidation",
+   "legally bound to do"
+  ],
+  [
+   "criminal intimidation",
+   "person"
+  ],
+  [
+   "defamation",
+   "court"
+  ],
+  [
+   "defamation",
+   "good faith"
+  ],
+  [
+   "defamation",
+   "person"
+  ],
+  [
+   "defamation",
+   "public"
+  ],
+  [
+   "defamation",
+   "public servant"
+  ],
+  [
+   "defamation",
+   "reason to believe"
+  ],
+  [
+   "defamation",
+   "will"
+  ]
+ ],
+ "cycles": [
+  [
+   "public servant",
+   "oath"
+  ],
+  [
+   "false document",
+   "forgery"
+  ],
+  [
+   "continuing unlawful activity",
+   "organised crime syndicate"
+  ]
+ ]
+}
