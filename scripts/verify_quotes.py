@@ -1,4 +1,4 @@
-"""Check every quotation in the findings report against the source it is quoted from.
+"""Check every quotation in a report against the source it is quoted from.
 
 The report marks each quotation with a macro that names its source: \\gq and \\gi for the
 Gazette of India copy of the Sanhita, \\iq and \\ii for the India Code copy of the Indian
@@ -7,7 +7,7 @@ Act, 1999, section 2 (the India Code item record, whose metadata holds the text)
 when its words occur in the source in order with at most a few words of page furniture
 (running heads, marginal notes, page numbers) between neighbouring words.
 
-Run: python3 -I scripts/verify_quotes.py docs/bns-findings.tex
+Run: python3 -I scripts/verify_quotes.py docs/BNS-2023-Drafting-Defects-Report.tex
 """
 
 import re

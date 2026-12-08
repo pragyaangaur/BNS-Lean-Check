@@ -4,19 +4,24 @@ This repository contains a formal model of the Bharatiya Nyaya Sanhita, 2023 (Ac
 
 The model holds every section of the Sanhita with the exact text of each of its 1,421 provisions, every internal cross-reference, 94 defined terms and 433 punishment clauses recorded as structured rules. The Lean kernel decides 2,278 statements about the Act. These cover cross-reference targets, punishments taken from other provisions, minimum and maximum terms, fines, aggravated offences, circular definitions and numbering. No proof uses `sorry`, `native_decide` or any axiom beyond Lean's three standard ones, and `scripts/check_axioms.py` confirms this for every theorem. The working text agrees with the Gazette of India copy and with the India Code copy word for word, apart from differences of page layout that were reviewed by hand.
 
-The findings are in the report [`docs/bns-findings.pdf`](docs/bns-findings.pdf), built from [`docs/bns-findings.tex`](docs/bns-findings.tex). It records nine defects:
+The findings are set out in two documents in `docs/`, each built from its LaTeX source:
+
+- [*Drafting Defects in the Bharatiya Nyaya Sanhita, 2023: A Machine-Checked Review of the Enacted Text in the Lean 4 Proof Assistant*](docs/BNS-2023-Drafting-Defects-Report.pdf), the full report. For each finding it gives the text, the provision of the Indian Penal Code it replaced, an analysis, the likely reading by a court, the practical significance, a suggested amendment and the evidence in Lean.
+- [*Summary of Findings*](docs/BNS-2023-Drafting-Defects-Summary.pdf), a two-page overview.
+
+They record nine defects:
 
 1. The Explanations to sections 212, 240 and 249 cite sub-sections (2), (3) and (4) of section 309, where sub-sections (4), (5) and (6) correspond to the provisions of the Indian Penal Code that they replaced.
 2. Section 351(4) adds to "the punishment provided for the offence under sub-section (1)", but sub-section (1) provides no punishment.
 3. Section 111 defines "organised crime syndicate" and "continuing unlawful activity" by means of each other.
-4. The grades of punishment in sections 249 and 259 do not cover offences punishable with more than ten years that carry neither death nor imprisonment for life.
+4. The grades of punishment in sections 249 and 259 do not literally cover offences punishable with more than ten years that carry neither death nor imprisonment for life.
 5. Section 310(3) sets a minimum term of rigorous imprisonment with no maximum.
 6. Section 320 sets a minimum term that a fine alone can avoid.
 7. Section 167 contains a stray "or".
 8. The proviso to section 303(2) has no grammatical subject.
 9. Section 106(2) reads "of a term" and "rash and negligent", where the rest of the Act reads "for a term" and section 106(1) reads "rash or negligent".
 
-Every quotation in the report is checked against its official source by `scripts/verify_quotes.py`.
+Every quotation in both documents is checked against its official source by `scripts/verify_quotes.py`.
 
 ## Layout
 
@@ -30,11 +35,11 @@ Every quotation in the report is checked against its official source by `scripts
 | `scripts/gen_defs.py` | Builds the graph of defined terms and states its cycles in `Definitions.lean`. |
 | `scripts/check_axioms.py` | Lists the axioms behind every theorem and fails on any non-standard one. |
 | `scripts/compare_gazette.py` | Compares the working text with an official copy and writes `data/bns_gazette_diff.json` and `data/bns_indiacode_diff.json`. |
-| `scripts/verify_quotes.py` | Checks every quotation in the report against its source. |
+| `scripts/verify_quotes.py` | Checks every quotation in a report against its source. |
 | `lean/IndiaCode/Basic.lean` | Definitions of sections, provisions, rules and the checks. |
 | `lean/IndiaCode/Bns/` | The generated model and theorems. |
 | `data/bns_text/` | The working text of the Act, one file per chapter, for reading. |
-| `docs/bns-findings.pdf` | The report of findings, with its LaTeX source. |
+| `docs/` | The full report and the summary, their LaTeX sources and the shared style file `bnsreport.sty`. |
 
 ## Rebuilding
 
@@ -46,4 +51,4 @@ The source documents are not kept in the repository. Save them as follows:
 - the India Code copy of the Indian Penal Code (`A1860-45.pdf`) as `sources/IPC_A1860-45_indiacode.pdf`, SHA-256 `fa8878e0208e0942e51bcf7e437efa7b6d25baecb04f4cd83da30df44c977f85`;
 - the India Code record of section 2 of the Maharashtra Control of Organised Crime Act, 1999, from `https://indiacode.gov.in/server/api/core/items/a72ec125-e30b-4534-82e1-37c48a98870d`, as `sources/MCOCA_1999_s2_indiacode.json`, SHA-256 `14f2be44d453097d5c02325f0c62298dec794f3633ea933af58825c89448202b`.
 
-Then run `./run_pilot.sh`. It needs Python 3, `pdftotext` from poppler, and Lean 4 v4.35.0 through elan. It does not need Mathlib. The quotation check needs the last three files, and the report is rebuilt when `latexmk` is installed.
+Then run `./run_pilot.sh`. It needs Python 3, `pdftotext` from poppler, and Lean 4 v4.35.0 through elan. It does not need Mathlib. The quotation check needs the last three files, and the two documents are rebuilt when `latexmk` is installed.
