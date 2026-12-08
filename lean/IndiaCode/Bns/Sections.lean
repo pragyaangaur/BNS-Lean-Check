@@ -1448,9 +1448,10 @@ def s198 : Sec := ⟨"198", "Public servant disobeying law, with intent to cause
     ⟨["illustration"], "illustration", "Illustration."⟩,
     ⟨["illustration"], "illustration", "A, being an officer directed by law to take property in execution, in order to satisfy a decree pronounced in Z's favour by a Court, knowingly disobeys that direction of law, with the knowledge that he is likely thereby to cause injury to Z. A has committed the offence defined in this section."⟩]⟩
 
-/-- Section 199. Public servant disobeying direction under law. Whoever, being a public servant, -/
-def s199 : Sec := ⟨"199", "Public servant disobeying direction under law. Whoever, being a public servant,", "XII",
-  [⟨["a"], "clause", "(a) knowingly disobeys any direction of the law which prohibits him from requiring the attendance at any place of any person for the purpose of investigation into an offence or any other matter; or"⟩,
+/-- Section 199. Public servant disobeying direction under law -/
+def s199 : Sec := ⟨"199", "Public servant disobeying direction under law", "XII",
+  [⟨[], "text", "Whoever, being a public servant,-"⟩,
+    ⟨["a"], "clause", "(a) knowingly disobeys any direction of the law which prohibits him from requiring the attendance at any place of any person for the purpose of investigation into an offence or any other matter; or"⟩,
     ⟨["b"], "clause", "(b) knowingly disobeys, to the prejudice of any person, any other direction of the law regulating the manner in which he shall conduct such investigation; or"⟩,
     ⟨["c"], "clause", "(c) fails to record any information given to him under sub-section (1) of section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 in relation to cognizable offence punishable under section 64, section 65, section 66, section 67, section 68, section 70, section 71, section 74, section 76, section 77, section 79, section 124, section 143 or section 144, shall be punished with rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine."⟩]⟩
 
@@ -1520,7 +1521,8 @@ def s211 : Sec := ⟨"211", "Omission to give notice or information to public se
 
 /-- Section 212. Furnishing false information -/
 def s212 : Sec := ⟨"212", "Furnishing false information", "XIII",
-  [⟨["a"], "clause", "(a) shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both;"⟩,
+  [⟨[], "text", "Whoever, being legally bound to furnish information on any subject to any public servant, as such, furnishes, as true, information on the subject which he knows or has reason to believe to be false,-"⟩,
+    ⟨["a"], "clause", "(a) shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both;"⟩,
     ⟨["b"], "clause", "(b) where the information which he is legally bound to give respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with imprisonment of either description for a term which may extend to two years, or with fine, or with both."⟩,
     ⟨["illustration"], "illustration", "Illustrations."⟩,
     ⟨["illustration", "a"], "illustration", "(a) A, a landholder, knowing of the commission of a murder within the limits of his estate, wilfully misinforms the Magistrate of the district that the death has occurred by accident in consequence of the bite of a snake. A is guilty of the offence defined in this section."⟩,
@@ -2023,9 +2025,10 @@ def s304 : Sec := ⟨"304", "Snatching", "XVII",
   [⟨["1"], "sub", "(1) Theft is snatching if, in order to commit theft, the offender suddenly or quickly or forcibly seizes or secures or grabs or takes away from any person or from his possession any movable property."⟩,
     ⟨["2"], "sub", "(2) Whoever commits snatching, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine."⟩]⟩
 
-/-- Section 305. Theft in a dwelling house, or means of transportation or place of worship, etc. Whoever commits theft -/
-def s305 : Sec := ⟨"305", "Theft in a dwelling house, or means of transportation or place of worship, etc. Whoever commits theft", "XVII",
-  [⟨["a"], "clause", "(a) in any building, tent or vessel used as a human dwelling or used for the custody of property; or"⟩,
+/-- Section 305. Theft in a dwelling house, or means of transportation or place of worship, etc -/
+def s305 : Sec := ⟨"305", "Theft in a dwelling house, or means of transportation or place of worship, etc", "XVII",
+  [⟨[], "text", "Whoever commits theft-"⟩,
+    ⟨["a"], "clause", "(a) in any building, tent or vessel used as a human dwelling or used for the custody of property; or"⟩,
     ⟨["b"], "clause", "(b) of any means of transport used for the transport of goods or passengers; or"⟩,
     ⟨["c"], "clause", "(c) of any article or goods from any means of transport used for the transport of goods or passengers; or"⟩,
     ⟨["d"], "clause", "(d) of idol or icon in any place of worship; or"⟩,

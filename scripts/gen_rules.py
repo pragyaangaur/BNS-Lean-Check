@@ -94,7 +94,7 @@ def main():
         for ref in s["refs"]:
             if ref["kind"] != "internal":
                 continue
-            prov = next(p for p in s["provisions"] if [s["num"]] + p["path"] == ref["from"])
+            prov = s["provisions"][ref["prov"]]
             j = prov["text"].find(ref["raw"])
             if not AGGR.search(prov["text"][max(0, j - 90):j]):
                 continue
@@ -128,7 +128,7 @@ def main():
         for ref in s["refs"]:
             if ref["kind"] != "internal":
                 continue
-            prov = next(p for p in s["provisions"] if [s["num"]] + p["path"] == ref["from"])
+            prov = s["provisions"][ref["prov"]]
             j = prov["text"].find(ref["raw"])
             if not POINT.search(prov["text"][max(0, j - 120):j]):
                 continue

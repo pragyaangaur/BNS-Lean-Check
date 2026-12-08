@@ -798,6 +798,7 @@
       "10",
       "explanation1"
      ],
+     "prov": 21,
      "kind": "external",
      "act": "the Transgender Persons (Protection of Rights) Act, 2019",
      "raw": "clause (k) of section 2 of the Transgender Persons (Protection of Rights) Act, 2019",
@@ -808,6 +809,7 @@
       "2",
       "24"
      ],
+     "prov": 39,
      "kind": "internal",
      "raw": "clauses (a) and (b)",
      "targets": [
@@ -837,6 +839,7 @@
       "24",
       "a"
      ],
+     "prov": 40,
      "kind": "internal",
      "raw": "sub-sections (2), (3), (4) and (5)",
      "targets": [
@@ -880,6 +883,7 @@
       "24",
       "a"
      ],
+     "prov": 40,
      "kind": "internal",
      "raw": "section 8",
      "targets": [
@@ -898,6 +902,7 @@
       "24",
       "a"
      ],
+     "prov": 40,
      "kind": "internal",
      "raw": "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123",
      "targets": [
@@ -1014,6 +1019,7 @@
       "24",
       "a"
      ],
+     "prov": 40,
      "kind": "internal",
      "raw": "sub-sections (7) and (8)",
      "targets": [
@@ -1041,6 +1047,7 @@
       "24",
       "a"
      ],
+     "prov": 40,
      "kind": "internal",
      "raw": "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263",
      "targets": [
@@ -1143,6 +1150,7 @@
       "24",
       "a"
      ],
+     "prov": 40,
      "kind": "internal",
      "raw": "sub-sections (6) and (7)",
      "targets": [
@@ -1170,6 +1178,7 @@
       "24",
       "a"
      ],
+     "prov": 40,
      "kind": "internal",
      "raw": "section 308",
      "targets": [
@@ -1188,6 +1197,7 @@
       "24",
       "a"
      ],
+     "prov": 40,
      "kind": "internal",
      "raw": "sub-section (2) of section 330",
      "targets": [
@@ -1207,6 +1217,7 @@
       "24",
       "b"
      ],
+     "prov": 41,
      "kind": "internal",
      "raw": "sub-section (1) of section 189",
      "targets": [
@@ -1226,6 +1237,7 @@
       "24",
       "b"
      ],
+     "prov": 41,
      "kind": "internal",
      "raw": "sections 211, 212, 238, 239, 249, 253",
      "targets": [
@@ -1279,6 +1291,7 @@
       "24",
       "b"
      ],
+     "prov": 41,
      "kind": "internal",
      "raw": "sub-section (1) of section 329",
      "targets": [
@@ -1299,6 +1312,7 @@
       "k",
       "ii"
      ],
+     "prov": 58,
      "kind": "external",
      "act": "the General Clauses Act, 1897",
      "raw": "clause (31) of section 3 of the General Clauses Act, 1897",
@@ -1311,6 +1325,7 @@
       "k",
       "ii"
      ],
+     "prov": 58,
      "kind": "external",
      "act": "the Companies Act, 2013",
      "raw": "clause (45) of section 2 of the Companies Act, 2013",
@@ -1592,6 +1607,7 @@
      "from": [
       "5"
      ],
+     "prov": 0,
      "kind": "external",
      "act": "the Bharatiya Nagarik Suraksha Sanhita, 2023",
      "raw": "section 474 of the Bharatiya Nagarik Suraksha Sanhita, 2023",
@@ -2326,6 +2342,7 @@
      "from": [
       "29"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "sections 25, 26 and 27",
      "targets": [
@@ -2475,6 +2492,7 @@
       "4",
       "explanation1"
      ],
+     "prov": 14,
      "kind": "internal",
      "raw": "sections 26, 27",
      "targets": [
@@ -2618,6 +2636,7 @@
      "from": [
       "35"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 37",
      "targets": [
@@ -2805,6 +2824,7 @@
      "from": [
       "38"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 37",
      "targets": [
@@ -2836,6 +2856,7 @@
      "from": [
       "39"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 38",
      "targets": [
@@ -2852,6 +2873,7 @@
      "from": [
       "39"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 37",
      "targets": [
@@ -2925,6 +2947,7 @@
      "from": [
       "41"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 37",
      "targets": [
@@ -2956,6 +2979,7 @@
      "from": [
       "42"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 41",
      "targets": [
@@ -2972,6 +2996,7 @@
      "from": [
       "42"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 37",
      "targets": [
@@ -3497,6 +3522,7 @@
      "from": [
       "52"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 51",
      "targets": [
@@ -4229,6 +4255,7 @@
       "64",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "sub-section (2)",
      "targets": [
@@ -4316,6 +4343,7 @@
      "from": [
       "66"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -4333,6 +4361,7 @@
      "from": [
       "66"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "sub-section (2) of section 64",
      "targets": [
@@ -4373,6 +4402,7 @@
       "67",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "clauses (a) to (d)",
      "targets": [
@@ -4399,6 +4429,7 @@
       "67",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 63",
      "targets": [
@@ -4487,6 +4518,7 @@
       "68",
       "explanation1"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "clauses (a) to (d)",
      "targets": [
@@ -4513,6 +4545,7 @@
       "68",
       "explanation1"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "section 63",
      "targets": [
@@ -4530,6 +4563,7 @@
       "68",
       "explanation2"
      ],
+     "prov": 6,
      "kind": "internal",
      "raw": "section 63",
      "targets": [
@@ -4547,6 +4581,7 @@
       "68",
       "explanation4"
      ],
+     "prov": 8,
      "kind": "internal",
      "raw": "clauses (b) and (d)",
      "targets": [
@@ -4573,6 +4608,7 @@
       "68",
       "explanation4"
      ],
+     "prov": 8,
      "kind": "internal",
      "raw": "sub-section (2) of section 64",
      "targets": [
@@ -4681,6 +4717,7 @@
      "from": [
       "71"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 64",
      "targets": [
@@ -4697,6 +4734,7 @@
      "from": [
       "71"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 65",
      "targets": [
@@ -4713,6 +4751,7 @@
      "from": [
       "71"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 66",
      "targets": [
@@ -4729,6 +4768,7 @@
      "from": [
       "71"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 70",
      "targets": [
@@ -4810,6 +4850,7 @@
       "72",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 64",
      "targets": [
@@ -4827,6 +4868,7 @@
       "72",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 65",
      "targets": [
@@ -4844,6 +4886,7 @@
       "72",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 66",
      "targets": [
@@ -4861,6 +4904,7 @@
       "72",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 67",
      "targets": [
@@ -4878,6 +4922,7 @@
       "72",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 68",
      "targets": [
@@ -4895,6 +4940,7 @@
       "72",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 69",
      "targets": [
@@ -4912,6 +4958,7 @@
       "72",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 70",
      "targets": [
@@ -4929,6 +4976,7 @@
       "72",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 71",
      "targets": [
@@ -4946,6 +4994,7 @@
       "72",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -4985,6 +5034,7 @@
      "from": [
       "73"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 72",
      "targets": [
@@ -5079,6 +5129,7 @@
       "75",
       "2"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "clause (i)",
      "targets": [
@@ -5098,6 +5149,7 @@
       "75",
       "2"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "clause (ii)",
      "targets": [
@@ -5117,6 +5169,7 @@
       "75",
       "2"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "clause (iii) of sub-section (1)",
      "targets": [
@@ -5136,6 +5189,7 @@
       "75",
       "3"
      ],
+     "prov": 6,
      "kind": "internal",
      "raw": "clause (iv) of sub-section (1)",
      "targets": [
@@ -5315,6 +5369,7 @@
       "1",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "external",
      "act": "the Dowry Prohibition Act, 1961",
      "raw": "section 2 of the Dowry Prohibition Act, 1961",
@@ -5370,6 +5425,7 @@
       "82",
       "2"
      ],
+     "prov": 2,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -5458,6 +5514,7 @@
      "from": [
       "86"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 85",
      "targets": [
@@ -5524,6 +5581,7 @@
      "from": [
       "89"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 88",
      "targets": [
@@ -5573,6 +5631,7 @@
       "90",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -5774,6 +5833,7 @@
       "99",
       "explanation2"
      ],
+     "prov": 2,
      "kind": "internal",
      "raw": "section 98",
      "targets": [
@@ -6295,6 +6355,7 @@
       "109",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -6315,6 +6376,7 @@
       "illustration",
       "c"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -6727,6 +6789,7 @@
       "115",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1) of section 122",
      "targets": [
@@ -6877,6 +6940,7 @@
       "117",
       "2"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "sub-section (2) of section 122",
      "targets": [
@@ -6895,6 +6959,7 @@
       "117",
       "3"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -6937,6 +7002,7 @@
       "118",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "sub-section (1) of section 122",
      "targets": [
@@ -6955,6 +7021,7 @@
       "118",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (2) of section 122",
      "targets": [
@@ -6973,6 +7040,7 @@
       "118",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -7015,6 +7083,7 @@
       "119",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -7092,6 +7161,7 @@
       "120",
       "2"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -7166,6 +7236,7 @@
       "2",
       "explanation1"
      ],
+     "prov": 2,
      "kind": "internal",
      "raw": "section 101",
      "targets": [
@@ -7730,6 +7801,7 @@
       "136",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 131",
      "targets": [
@@ -8190,6 +8262,7 @@
      "from": [
       "148"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 147",
      "targets": [
@@ -8312,6 +8385,7 @@
      "from": [
       "155"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "sections 153 and 154",
      "targets": [
@@ -8659,6 +8733,7 @@
       "171",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -8678,6 +8753,7 @@
       "2",
       "b"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -8865,6 +8941,7 @@
       "178",
       "2"
      ],
+     "prov": 3,
      "kind": "external",
      "act": "the Coinage Act, 2011",
      "raw": "section 2 of the Coinage Act, 2011",
@@ -8955,6 +9032,7 @@
       "182",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -8973,6 +9051,7 @@
       "182",
       "3"
      ],
+     "prov": 2,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -9095,6 +9174,7 @@
       "186",
       "4"
      ],
+     "prov": 6,
      "kind": "internal",
      "raw": "sections 178 to 181",
      "targets": [
@@ -9133,6 +9213,7 @@
       "186",
       "4"
      ],
+     "prov": 6,
      "kind": "internal",
      "raw": "sections 183 to 185",
      "targets": [
@@ -9164,6 +9245,7 @@
       "186",
       "4"
      ],
+     "prov": 6,
      "kind": "internal",
      "raw": "clause (12) of section 2",
      "targets": [
@@ -9340,6 +9422,7 @@
       "5",
       "explanation1"
      ],
+     "prov": 11,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -9359,6 +9442,7 @@
       "5",
       "explanation1"
      ],
+     "prov": 11,
      "kind": "internal",
      "raw": "sub-section (3)",
      "targets": [
@@ -9377,6 +9461,7 @@
       "189",
       "8"
      ],
+     "prov": 14,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -9395,6 +9480,7 @@
       "189",
       "9"
      ],
+     "prov": 15,
      "kind": "internal",
      "raw": "sub-section (8)",
      "targets": [
@@ -9595,6 +9681,7 @@
       "196",
       "2"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -9669,6 +9756,7 @@
       "197",
       "2"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -9714,9 +9802,14 @@
   },
   {
    "num": "199",
-   "heading": "Public servant disobeying direction under law. Whoever, being a public servant,",
+   "heading": "Public servant disobeying direction under law",
    "chapter": "XII",
    "provisions": [
+    {
+     "path": [],
+     "kind": "text",
+     "text": "Whoever, being a public servant,-"
+    },
     {
      "path": [
       "a"
@@ -9739,13 +9832,14 @@
      "text": "(c) fails to record any information given to him under sub-section (1) of section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 in relation to cognizable offence punishable under section 64, section 65, section 66, section 67, section 68, section 70, section 71, section 74, section 76, section 77, section 79, section 124, section 143 or section 144, shall be punished with rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine."
     }
    ],
-   "text": "(a) knowingly disobeys any direction of the law which prohibits him from requiring the attendance at any place of any person for the purpose of investigation into an offence or any other matter; or (b) knowingly disobeys, to the prejudice of any person, any other direction of the law regulating the manner in which he shall conduct such investigation; or (c) fails to record any information given to him under sub-section (1) of section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 in relation to cognizable offence punishable under section 64, section 65, section 66, section 67, section 68, section 70, section 71, section 74, section 76, section 77, section 79, section 124, section 143 or section 144, shall be punished with rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine.",
+   "text": "Whoever, being a public servant,- (a) knowingly disobeys any direction of the law which prohibits him from requiring the attendance at any place of any person for the purpose of investigation into an offence or any other matter; or (b) knowingly disobeys, to the prejudice of any person, any other direction of the law regulating the manner in which he shall conduct such investigation; or (c) fails to record any information given to him under sub-section (1) of section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 in relation to cognizable offence punishable under section 64, section 65, section 66, section 67, section 68, section 70, section 71, section 74, section 76, section 77, section 79, section 124, section 143 or section 144, shall be punished with rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine.",
    "refs": [
     {
      "from": [
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "external",
      "act": "the Bharatiya Nagarik Suraksha Sanhita, 2023",
      "raw": "sub-section (1) of section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023",
@@ -9756,6 +9850,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 64",
      "targets": [
@@ -9773,6 +9868,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 65",
      "targets": [
@@ -9790,6 +9886,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 66",
      "targets": [
@@ -9807,6 +9904,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 67",
      "targets": [
@@ -9824,6 +9922,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 68",
      "targets": [
@@ -9841,6 +9940,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 70",
      "targets": [
@@ -9858,6 +9958,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 71",
      "targets": [
@@ -9875,6 +9976,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 74",
      "targets": [
@@ -9892,6 +9994,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 76",
      "targets": [
@@ -9909,6 +10012,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 77",
      "targets": [
@@ -9926,6 +10030,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 79",
      "targets": [
@@ -9943,6 +10048,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 124",
      "targets": [
@@ -9960,6 +10066,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 143",
      "targets": [
@@ -9977,6 +10084,7 @@
       "199",
       "c"
      ],
+     "prov": 3,
      "kind": "internal",
      "raw": "section 144",
      "targets": [
@@ -10008,6 +10116,7 @@
      "from": [
       "200"
      ],
+     "prov": 0,
      "kind": "external",
      "act": "the Bharatiya Nagarik Suraksha Sanhita, 2023",
      "raw": "section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023",
@@ -10209,6 +10318,7 @@
      "from": [
       "209"
      ],
+     "prov": 0,
      "kind": "external",
      "act": "the Bharatiya Nagarik Suraksha Sanhita, 2023",
      "raw": "sub-section (1) of section 84 of the Bharatiya Nagarik Suraksha Sanhita, 2023",
@@ -10218,6 +10328,7 @@
      "from": [
       "209"
      ],
+     "prov": 0,
      "kind": "anaphoric",
      "raw": "sub-section (4) of that section pro",
      "targets": []
@@ -10305,6 +10416,7 @@
       "211",
       "c"
      ],
+     "prov": 3,
      "kind": "external",
      "act": "the Bharatiya Nagarik Suraksha Sanhita, 2023",
      "raw": "section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023",
@@ -10316,7 +10428,13 @@
    "num": "212",
    "heading": "Furnishing false information",
    "chapter": "XIII",
+   "patched": "Indian Kanoon doc 149679501 omits the opening words of section 212 and starts at clause (a).",
    "provisions": [
+    {
+     "path": [],
+     "kind": "text",
+     "text": "Whoever, being legally bound to furnish information on any subject to any public servant, as such, furnishes, as true, information on the subject which he knows or has reason to believe to be false,-"
+    },
     {
      "path": [
       "a"
@@ -10367,12 +10485,13 @@
      "text": "In section 211 and in this section the word \"offence\" include any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and the word \"offender\" includes any person who is alleged to have been guilty of any such act."
     }
    ],
-   "text": "(a) shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both; (b) where the information which he is legally bound to give respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with imprisonment of either description for a term which may extend to two years, or with fine, or with both. Illustrations. (a) A, a landholder, knowing of the commission of a murder within the limits of his estate, wilfully misinforms the Magistrate of the district that the death has occurred by accident in consequence of the bite of a snake. A is guilty of the offence defined in this section. (b) A, a village watchman, knowing that a considerable body of strangers has passed through his village in order to commit a dacoity in the house of Z, a wealthy merchant residing in a neighbouring place, and being legally bound to give early and punctual information of the above fact to the officer of the nearest police station, wilfully misinforms the police officer that a body of suspicious characters passed through the village with a view to commit dacoity in a certain distant place in a different direction. Here A is guilty of the offence defined in this section. Explanation. In section 211 and in this section the word \"offence\" include any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and the word \"offender\" includes any person who is alleged to have been guilty of any such act.",
+   "text": "Whoever, being legally bound to furnish information on any subject to any public servant, as such, furnishes, as true, information on the subject which he knows or has reason to believe to be false,- (a) shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both; (b) where the information which he is legally bound to give respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with imprisonment of either description for a term which may extend to two years, or with fine, or with both. Illustrations. (a) A, a landholder, knowing of the commission of a murder within the limits of his estate, wilfully misinforms the Magistrate of the district that the death has occurred by accident in consequence of the bite of a snake. A is guilty of the offence defined in this section. (b) A, a village watchman, knowing that a considerable body of strangers has passed through his village in order to commit a dacoity in the house of Z, a wealthy merchant residing in a neighbouring place, and being legally bound to give early and punctual information of the above fact to the officer of the nearest police station, wilfully misinforms the police officer that a body of suspicious characters passed through the village with a view to commit dacoity in a certain distant place in a different direction. Here A is guilty of the offence defined in this section. Explanation. In section 211 and in this section the word \"offence\" include any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and the word \"offender\" includes any person who is alleged to have been guilty of any such act.",
    "refs": [
     {
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "section 211",
      "targets": [
@@ -10389,6 +10508,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "sub-sections (2), (3) and (4)",
      "targets": [
@@ -10422,6 +10542,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "section 309",
      "targets": [
@@ -10438,6 +10559,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "sub-sections (2), (3), (4) and (5)",
      "targets": [
@@ -10479,6 +10601,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "section 310, 311, 312",
      "targets": [
@@ -10509,6 +10632,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "clauses (f) and (g)",
      "targets": [
@@ -10534,6 +10658,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "section 326",
      "targets": [
@@ -10550,6 +10675,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "sub-sections (4), (6), (7) and (8)",
      "targets": [
@@ -10591,6 +10717,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "section 331",
      "targets": [
@@ -10607,6 +10734,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "clauses (a) and (b)",
      "targets": [
@@ -10632,6 +10760,7 @@
      "from": [
       "212"
      ],
+     "prov": 7,
      "kind": "internal",
      "raw": "section 332",
      "targets": [
@@ -11139,6 +11268,7 @@
       "229",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -11181,6 +11311,7 @@
       "230",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -11199,6 +11330,7 @@
       "230",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -11269,6 +11401,7 @@
       "232",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -11365,6 +11498,7 @@
       "237",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 236",
      "targets": [
@@ -11467,6 +11601,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sections 238 and 239",
      "targets": [
@@ -11491,6 +11626,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-sections (2), (3) and (4)",
      "targets": [
@@ -11525,6 +11661,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 309",
      "targets": [
@@ -11542,6 +11679,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-sections (2), (3), (4) and (5)",
      "targets": [
@@ -11584,6 +11722,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 310, 311, 312",
      "targets": [
@@ -11615,6 +11754,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "clauses (f) and (g)",
      "targets": [
@@ -11641,6 +11781,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 326",
      "targets": [
@@ -11658,6 +11799,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-sections (4), (6), (7) and (8)",
      "targets": [
@@ -11700,6 +11842,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 331",
      "targets": [
@@ -11717,6 +11860,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "clauses (a) and (b)",
      "targets": [
@@ -11743,6 +11887,7 @@
       "240",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 332",
      "targets": [
@@ -11962,6 +12107,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "sub-sections (2), (3) and (4)",
      "targets": [
@@ -11996,6 +12142,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "section 309",
      "targets": [
@@ -12013,6 +12160,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "sub-sections (2), (3), (4) and (5)",
      "targets": [
@@ -12055,6 +12203,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "section 310, 311, 312",
      "targets": [
@@ -12086,6 +12235,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "clauses (f) and (g)",
      "targets": [
@@ -12112,6 +12262,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "section 326",
      "targets": [
@@ -12129,6 +12280,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "sub-sections (4), (6), (7) and (8)",
      "targets": [
@@ -12171,6 +12323,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "section 331",
      "targets": [
@@ -12188,6 +12341,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "clauses (a) and (b)",
      "targets": [
@@ -12214,6 +12368,7 @@
       "249",
       "explanation1"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "section 332",
      "targets": [
@@ -12309,6 +12464,7 @@
       "251",
       "c"
      ],
+     "prov": 4,
      "kind": "internal",
      "raw": "section 250",
      "targets": [
@@ -12651,6 +12807,7 @@
      "from": [
       "264"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 259",
      "targets": [
@@ -12667,6 +12824,7 @@
      "from": [
       "264"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 260",
      "targets": [
@@ -12683,6 +12841,7 @@
      "from": [
       "264"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 261",
      "targets": [
@@ -12714,6 +12873,7 @@
      "from": [
       "265"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 262",
      "targets": [
@@ -12730,6 +12890,7 @@
      "from": [
       "265"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 263",
      "targets": [
@@ -13284,6 +13445,7 @@
       "294",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "sub-section (2)",
      "targets": [
@@ -13316,6 +13478,7 @@
      "from": [
       "295"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 294",
      "targets": [
@@ -13699,9 +13862,14 @@
   },
   {
    "num": "305",
-   "heading": "Theft in a dwelling house, or means of transportation or place of worship, etc. Whoever commits theft",
+   "heading": "Theft in a dwelling house, or means of transportation or place of worship, etc",
    "chapter": "XVII",
    "provisions": [
+    {
+     "path": [],
+     "kind": "text",
+     "text": "Whoever commits theft-"
+    },
     {
      "path": [
       "a"
@@ -13738,7 +13906,7 @@
      "text": "(e) of any property of the Government or of a local authority, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
     }
    ],
-   "text": "(a) in any building, tent or vessel used as a human dwelling or used for the custody of property; or (b) of any means of transport used for the transport of goods or passengers; or (c) of any article or goods from any means of transport used for the transport of goods or passengers; or (d) of idol or icon in any place of worship; or (e) of any property of the Government or of a local authority, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+   "text": "Whoever commits theft- (a) in any building, tent or vessel used as a human dwelling or used for the custody of property; or (b) of any means of transport used for the transport of goods or passengers; or (c) of any article or goods from any means of transport used for the transport of goods or passengers; or (d) of idol or icon in any place of worship; or (e) of any property of the Government or of a local authority, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
    "refs": []
   },
   {
@@ -14392,6 +14560,7 @@
       "1",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "external",
      "act": "the Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
      "raw": "section 17 of the Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
@@ -14941,6 +15110,7 @@
       "327",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -15560,6 +15730,7 @@
       "335",
       "explanation3"
      ],
+     "prov": 30,
      "kind": "external",
      "act": "the Information Technology Act, 2000",
      "raw": "clause (d) of sub-section (1) of section 2 of the Information Technology Act, 2000",
@@ -15629,6 +15800,7 @@
       "337",
       "explanation1"
      ],
+     "prov": 1,
      "kind": "external",
      "act": "the Information Technology Act, 2000",
      "raw": "clause (r) of sub-section (1) of section 2 of the Information Technology Act, 2000",
@@ -15667,6 +15839,7 @@
      "from": [
       "339"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 337",
      "targets": [
@@ -15683,6 +15856,7 @@
      "from": [
       "339"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 338",
      "targets": [
@@ -15761,6 +15935,7 @@
       "341",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 338",
      "targets": [
@@ -15778,6 +15953,7 @@
       "341",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 338",
      "targets": [
@@ -15819,6 +15995,7 @@
       "342",
       "1"
      ],
+     "prov": 0,
      "kind": "internal",
      "raw": "section 338",
      "targets": [
@@ -15836,6 +16013,7 @@
       "342",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "section 338",
      "targets": [
@@ -16028,6 +16206,7 @@
       "350",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -16046,6 +16225,7 @@
       "350",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -16126,6 +16306,7 @@
       "351",
       "4"
      ],
+     "prov": 6,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -16220,6 +16401,7 @@
       "353",
       "3"
      ],
+     "prov": 5,
      "kind": "internal",
      "raw": "sub-section (2)",
      "targets": [
@@ -16733,6 +16915,7 @@
       "358",
       "2"
      ],
+     "prov": 1,
      "kind": "internal",
      "raw": "sub-section (1)",
      "targets": [
@@ -16751,6 +16934,7 @@
       "358",
       "4"
      ],
+     "prov": 8,
      "kind": "internal",
      "raw": "sub-section (2)",
      "targets": [
@@ -16769,6 +16953,7 @@
       "358",
       "4"
      ],
+     "prov": 8,
      "kind": "external",
      "act": "the General Clauses Act, 1897",
      "raw": "section 6 of the General Clauses Act, 1897",

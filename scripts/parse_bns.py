@@ -9,6 +9,7 @@ Run: python3 -I scripts/parse_bns.py sources/bns_indiankanoon_149679501.html dat
 
 import html
 import json
+import os
 import re
 import sys
 from html.parser import HTMLParser
@@ -136,14 +137,26 @@ def parse(path):
             m = SEC_HEAD.match(text)
             if not m:
                 raise ValueError("bad section head: " + text)
-            sec = {"num": m.group(1), "heading": m.group(2).rstrip(".- ").strip(),
+            heading, stem = m.group(2), None
+            cut = re.search(r"\.\s+(?=[A-Z][a-z]+\b)", heading)
+            if cut:  # the opening words of the section were run into the heading
+                heading, stem = heading[:cut.start() + 1], heading[cut.end():]
+            sec = {"num": m.group(1), "heading": heading.rstrip(".- ").strip(),
                    "chapter": chapter["num"] if chapter else None, "blocks": []}
+            if stem:
+                sec["blocks"].append(stem.strip().rstrip("-").strip() + "-")
             sections.append(sec)
             continue
         if sec is None:
             continue  # long title and enacting formula
         for piece in split_runins(text):
             sec["blocks"].append(piece)
+    patches = os.path.join(os.path.dirname(os.path.abspath(path)), "..", "data", "bns_patches.json")
+    if os.path.exists(patches):
+        for pt in json.load(open(patches)):
+            sec = next(x for x in sections if x["num"] == pt["section"])
+            sec["blocks"].insert(0, pt["insert_before_first_provision"])
+            sec["patched"] = pt["why"]
     for s in sections:
         s["provisions"] = build_tree(s)
         s["text"] = " ".join(s["blocks"])
@@ -245,7 +258,7 @@ def expand_body(kw, body):
 
 def find_refs(sec):
     refs = []
-    for prov in sec["provisions"]:
+    for pi, prov in enumerate(sec["provisions"]):
         t = prov["text"]
         for m in REF.finditer(t):
             kw = m.group("kw").lower()
@@ -254,14 +267,14 @@ def find_refs(sec):
             chain = re.match(r"(?:\s*(?:,|or|and)\s*(?:sub-sections?|clauses?|sub-clauses?)\s+\([^)]+\)(?:\s*,\s*\([^)]+\))*)*", t[m.end():])
             after = t[m.end() + chain.end():m.end() + chain.end() + 160]
             if re.match(r"^\s*of\s+that\s+(?:section|sub-section)", after):
-                refs.append({"from": [sec["num"]] + prov["path"], "kind": "anaphoric",
+                refs.append({"from": [sec["num"]] + prov["path"], "prov": pi, "kind": "anaphoric",
                              "raw": t[m.start():m.end() + chain.end() + 20].strip(), "targets": []})
                 continue
             ext = EXTERNAL_AFTER.match(after)
             if ext and not SAME_ACT_AFTER.match(after):
                 target_act = ext.group("act").strip()
                 if not re.search(r"this Sanhita", target_act):
-                    refs.append({"from": [sec["num"]] + prov["path"], "kind": "external", "act": target_act,
+                    refs.append({"from": [sec["num"]] + prov["path"], "prov": pi, "kind": "external", "act": target_act,
                                  "raw": t[m.start():m.end() + ext.end()].strip(), "targets": []})
                     continue
             pre = m.group("pre") or ""
@@ -298,7 +311,7 @@ def find_refs(sec):
                         path = [sec["num"]] + here[:1] + labels
                         scope = "local"
                 targets.append({"path": path, "range": item["range"], "scope": scope})
-            refs.append({"from": [sec["num"]] + prov["path"], "kind": "internal",
+            refs.append({"from": [sec["num"]] + prov["path"], "prov": pi, "kind": "internal",
                          "raw": t[m.start():m.end()].strip(), "targets": targets})
     return refs
 
