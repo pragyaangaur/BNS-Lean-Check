@@ -22,11 +22,14 @@ if [ -f sources/BNS_indiacode_2025-10-06.pdf ]; then
   pdftotext sources/BNS_indiacode_2025-10-06.pdf sources/BNS_indiacode_2025-10-06.txt
   python3 -I scripts/compare_gazette.py data/bns.json sources/BNS_indiacode_2025-10-06.txt data/bns_indiacode_diff.json
 fi
-# Check every quotation in the reports against its source, then build the reports.
-python3 -I scripts/verify_quotes.py docs/BNS-2023-Drafting-Defects-Report.tex
-python3 -I scripts/verify_quotes.py docs/BNS-2023-Drafting-Defects-Summary.tex
-if command -v latexmk > /dev/null; then
-  for doc in BNS-2023-Drafting-Defects-Report BNS-2023-Drafting-Defects-Summary; do
-    (cd docs && latexmk -pdf -interaction=nonstopmode -halt-on-error $doc.tex > /dev/null && latexmk -c $doc.tex > /dev/null)
-  done
+# The reports are kept outside the repository. When they are present, check every quotation
+# in them against its source and rebuild them.
+if [ -d docs ]; then
+  python3 -I scripts/verify_quotes.py docs/BNS-2023-Drafting-Defects-Report.tex
+  python3 -I scripts/verify_quotes.py docs/BNS-2023-Drafting-Defects-Summary.tex
+  if command -v latexmk > /dev/null; then
+    for doc in BNS-2023-Drafting-Defects-Report BNS-2023-Drafting-Defects-Summary; do
+      (cd docs && latexmk -pdf -interaction=nonstopmode -halt-on-error $doc.tex > /dev/null && latexmk -c $doc.tex > /dev/null)
+    done
+  fi
 fi
