@@ -49,10 +49,12 @@ def months(n, unit):
         return n * 12
     if unit.startswith("month"):
         return n
+    if unit.startswith("hour"):
+        return 0  # section 355: twenty-four hours, which is less than one month
     return 0 if n < 30 else n // 30  # days, rounded down to whole months
 
 
-TERM = re.compile(r"(" + NUMWORD + r")\s*(years?|months?|days?)", re.I)
+TERM = re.compile(r"(" + NUMWORD + r")\s*(years?|months?|days?|hours?)", re.I)
 CLAUSE = re.compile(r"(shall\s+(?:also\s+)?be\s+(?:punished|punishable)|be punished|be liable to a penalty)(.*?)(?=(?:;\s*and\s+(?:shall\s+)?be punished)|(?:\s+and\s+in\s+case\s+of\s+(?:a\s+)?second)|(?:\.\s|\.$)|$)", re.I | re.S)
 
 
@@ -61,8 +63,10 @@ FLOOR = re.compile(r"the imprisonment with which such offender shall be punished
 
 def parse_clause(c):
     low = c.lower()
-    r = {"death": "death" in low,
-         "life": "imprisonment for life" in low or bool(re.search(r"extend\s+to\s+life", low)),
+    # Only the words that impose a punishment count. A clause can go on to describe the act
+    # ("if the act by which the death is caused ...") or the offence ("punishable with death").
+    r = {"death": bool(re.search(r"(?<!punishable )(?<!punished )\b(?:with|or)\s+death\b|^\W*(?:shall\s+)?(?:also\s+)?be\s+punish\w+\s+(?:either\s+)?with\s+death", low)),
+         "life": bool(re.search(r"(?<!punishable with )(?<!punishable )imprisonment for life|extend\s+to\s+life", low)),
          "term_to_life": bool(re.search(r"extend\s+to\s+(?:imprisonment\s+for\s+)?life", low)),
          "life_natural": "natural life" in low,
          "kind": "rigorous" if "rigorous imprisonment" in low else "simple" if "simple imprisonment" in low
@@ -73,12 +77,12 @@ def parse_clause(c):
          "relative": bool(re.search(r"same manner|same punishment|punishment provided for|one-half|one-fourth|"
                                     r"punishment of the offence|punished with the punishment|for the offence abetted|"
                                     r"punishment for that offence|provided for that offence|liable to the punishment", low))}
-    m = re.search(r"not\s+be\s+less\s+than\s+(" + NUMWORD + r")\s*(years?|months?|days?)", c, re.I)
+    m = re.search(r"not\s+be\s+less\s+than\s+(" + NUMWORD + r")\s*(years?|months?|days?|hours?)", c, re.I)
     if m and "fine which shall not be less" not in low[max(0, m.start() - 20):m.start() + 30]:
         n = words_to_int(m.group(1))
         if n is not None:
             r["min_months"] = months(n, m.group(2))
-    for m in re.finditer(r"(?:may\s+extend\s+to|not\s+exceeding|for\s+a\s+term\s+of)\s+(?:imprisonment\s+for\s+)?(" + NUMWORD + r")\s*(years?|months?|days?)", c, re.I):
+    for m in re.finditer(r"(?:may\s+(?:be\s+)?extend(?:ed)?\s+to|not\s+exceeding|for\s+a\s+term\s+of)\s+(?:imprisonment\s+for\s+)?(" + NUMWORD + r")\s*(years?|months?|days?|hours?)", c, re.I):
         n = words_to_int(m.group(1))
         if n is not None:
             v = months(n, m.group(2))
@@ -93,9 +97,11 @@ def parse_clause(c):
             r["fine"] = "mandatory"
         else:
             r["fine"] = "optional"
-        fm = re.search(r"fine\s+which\s+may\s+extend\s+to\s+(" + NUMWORD + r")\s*rupees", c, re.I)
-        if fm:
-            r["fine_max"] = words_to_int(fm.group(1))
+        # The highest stated fine, as a second conviction can carry a higher fine than the first.
+        for fm in re.finditer(r"fine\s+(?:which\s+may\s+extend\s+to|not\s+exceeding)\s+(" + NUMWORD + r")\s*rupees", c, re.I):
+            v = words_to_int(fm.group(1))
+            if v is not None:
+                r["fine_max"] = max(r["fine_max"] or 0, v)
         fn = re.search(r"fine\s+which\s+shall\s+not\s+be\s+less\s+than\s+(" + NUMWORD + r")\s*rupees", c, re.I)
         if fn:
             r["fine_min"] = words_to_int(fn.group(1))

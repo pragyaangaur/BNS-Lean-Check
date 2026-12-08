@@ -13,718 +13,778 @@ theorem ref1 : s2.has ["24", "a"] = true := by decide
 /-- s.2.24: "clauses (a) and (b)" -/
 theorem ref2 : s2.has ["24", "b"] = true := by decide
 
-/-- s.2.24.a: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref3 : s8.has ["2"] = true := by decide
+/-- s.2.24.a: "Chapter III" -/
+theorem ref3 : (act.any (fun s => s.chapter == "III")) = true := by decide
 
 /-- s.2.24.a: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref4 : s8.has ["3"] = true := by decide
+theorem ref4 : s8.has ["2"] = true := by decide
 
 /-- s.2.24.a: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref5 : s8.has ["4"] = true := by decide
+theorem ref5 : s8.has ["3"] = true := by decide
 
 /-- s.2.24.a: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref6 : s8.has ["5"] = true := by decide
+theorem ref6 : s8.has ["4"] = true := by decide
+
+/-- s.2.24.a: "sub-sections (2), (3), (4) and (5)" -/
+theorem ref7 : s8.has ["5"] = true := by decide
 
 /-- s.2.24.a: "section 8" -/
-theorem ref7 : s8.has [] = true := by decide
+theorem ref8 : s8.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref8 : s9.has [] = true := by decide
+theorem ref9 : s9.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref9 : s49.has [] = true := by decide
+theorem ref10 : s49.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref10 : s50.has [] = true := by decide
+theorem ref11 : s50.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref11 : s52.has [] = true := by decide
+theorem ref12 : s52.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref12 : s54.has [] = true := by decide
+theorem ref13 : s54.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref13 : s55.has [] = true := by decide
+theorem ref14 : s55.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref14 : s56.has [] = true := by decide
+theorem ref15 : s56.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref15 : s57.has [] = true := by decide
+theorem ref16 : s57.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref16 : s58.has [] = true := by decide
+theorem ref17 : s58.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref17 : s59.has [] = true := by decide
+theorem ref18 : s59.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref18 : s60.has [] = true := by decide
+theorem ref19 : s60.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref19 : s61.has [] = true := by decide
+theorem ref20 : s61.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref20 : s119.has [] = true := by decide
+theorem ref21 : s119.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref21 : s120.has [] = true := by decide
+theorem ref22 : s120.has [] = true := by decide
 
 /-- s.2.24.a: "sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 119, 120, 123" -/
-theorem ref22 : s123.has [] = true := by decide
+theorem ref23 : s123.has [] = true := by decide
 
 /-- s.2.24.a: "sub-sections (7) and (8)" -/
-theorem ref23 : s127.has ["7"] = true := by decide
+theorem ref24 : s127.has ["7"] = true := by decide
 
 /-- s.2.24.a: "sub-sections (7) and (8)" -/
-theorem ref24 : s127.has ["8"] = true := by decide
+theorem ref25 : s127.has ["8"] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref25 : s127.has [] = true := by decide
+theorem ref26 : s127.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref26 : s222.has [] = true := by decide
+theorem ref27 : s222.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref27 : s230.has [] = true := by decide
+theorem ref28 : s230.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref28 : s231.has [] = true := by decide
+theorem ref29 : s231.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref29 : s240.has [] = true := by decide
+theorem ref30 : s240.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref30 : s248.has [] = true := by decide
+theorem ref31 : s248.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref31 : s250.has [] = true := by decide
+theorem ref32 : s250.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref32 : s251.has [] = true := by decide
+theorem ref33 : s251.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref33 : s259.has [] = true := by decide
+theorem ref34 : s259.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref34 : s260.has [] = true := by decide
+theorem ref35 : s260.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref35 : s261.has [] = true := by decide
+theorem ref36 : s261.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref36 : s262.has [] = true := by decide
+theorem ref37 : s262.has [] = true := by decide
 
 /-- s.2.24.a: "section 127, 222, 230, 231, 240, 248, 250, 251, 259, 260, 261, 262, 263" -/
-theorem ref37 : s263.has [] = true := by decide
+theorem ref38 : s263.has [] = true := by decide
 
 /-- s.2.24.a: "sub-sections (6) and (7)" -/
-theorem ref38 : s308.has ["6"] = true := by decide
+theorem ref39 : s308.has ["6"] = true := by decide
 
 /-- s.2.24.a: "sub-sections (6) and (7)" -/
-theorem ref39 : s308.has ["7"] = true := by decide
+theorem ref40 : s308.has ["7"] = true := by decide
 
 /-- s.2.24.a: "section 308" -/
-theorem ref40 : s308.has [] = true := by decide
+theorem ref41 : s308.has [] = true := by decide
 
 /-- s.2.24.a: "sub-section (2) of section 330" -/
-theorem ref41 : s330.has ["2"] = true := by decide
+theorem ref42 : s330.has ["2"] = true := by decide
 
 /-- s.2.24.b: "sub-section (1) of section 189" -/
-theorem ref42 : s189.has ["1"] = true := by decide
+theorem ref43 : s189.has ["1"] = true := by decide
 
 /-- s.2.24.b: "sections 211, 212, 238, 239, 249, 253" -/
-theorem ref43 : s211.has [] = true := by decide
+theorem ref44 : s211.has [] = true := by decide
 
 /-- s.2.24.b: "sections 211, 212, 238, 239, 249, 253" -/
-theorem ref44 : s212.has [] = true := by decide
+theorem ref45 : s212.has [] = true := by decide
 
 /-- s.2.24.b: "sections 211, 212, 238, 239, 249, 253" -/
-theorem ref45 : s238.has [] = true := by decide
+theorem ref46 : s238.has [] = true := by decide
 
 /-- s.2.24.b: "sections 211, 212, 238, 239, 249, 253" -/
-theorem ref46 : s239.has [] = true := by decide
+theorem ref47 : s239.has [] = true := by decide
 
 /-- s.2.24.b: "sections 211, 212, 238, 239, 249, 253" -/
-theorem ref47 : s249.has [] = true := by decide
+theorem ref48 : s249.has [] = true := by decide
 
 /-- s.2.24.b: "sections 211, 212, 238, 239, 249, 253" -/
-theorem ref48 : s253.has [] = true := by decide
+theorem ref49 : s253.has [] = true := by decide
 
 /-- s.2.24.b: "sub-section (1) of section 329" -/
-theorem ref49 : s329.has ["1"] = true := by decide
+theorem ref50 : s329.has ["1"] = true := by decide
+
+/-- s.13: "Chapter X" -/
+theorem ref51 : (act.any (fun s => s.chapter == "X")) = true := by decide
+
+/-- s.13: "Chapter XVII" -/
+theorem ref52 : (act.any (fun s => s.chapter == "XVII")) = true := by decide
 
 /-- s.29: "sections 25, 26 and 27" -/
-theorem ref50 : s25.has [] = true := by decide
+theorem ref53 : s25.has [] = true := by decide
 
 /-- s.29: "sections 25, 26 and 27" -/
-theorem ref51 : s26.has [] = true := by decide
+theorem ref54 : s26.has [] = true := by decide
 
 /-- s.29: "sections 25, 26 and 27" -/
-theorem ref52 : s27.has [] = true := by decide
+theorem ref55 : s27.has [] = true := by decide
 
 /-- s.30.4.explanation1: "sections 26, 27" -/
-theorem ref53 : s26.has [] = true := by decide
+theorem ref56 : s26.has [] = true := by decide
 
 /-- s.30.4.explanation1: "sections 26, 27" -/
-theorem ref54 : s27.has [] = true := by decide
+theorem ref57 : s27.has [] = true := by decide
 
 /-- s.35: "section 37" -/
-theorem ref55 : s37.has [] = true := by decide
-
-/-- s.38: "section 37" -/
-theorem ref56 : s37.has [] = true := by decide
-
-/-- s.39: "section 38" -/
-theorem ref57 : s38.has [] = true := by decide
-
-/-- s.39: "section 37" -/
 theorem ref58 : s37.has [] = true := by decide
 
-/-- s.41: "section 37" -/
+/-- s.38: "section 37" -/
 theorem ref59 : s37.has [] = true := by decide
 
-/-- s.42: "section 41" -/
-theorem ref60 : s41.has [] = true := by decide
+/-- s.39: "section 38" -/
+theorem ref60 : s38.has [] = true := by decide
 
-/-- s.42: "section 37" -/
+/-- s.39: "section 37" -/
 theorem ref61 : s37.has [] = true := by decide
 
+/-- s.41: "section 37" -/
+theorem ref62 : s37.has [] = true := by decide
+
+/-- s.42: "section 41" -/
+theorem ref63 : s41.has [] = true := by decide
+
+/-- s.42: "section 37" -/
+theorem ref64 : s37.has [] = true := by decide
+
 /-- s.52: "section 51" -/
-theorem ref62 : s51.has [] = true := by decide
+theorem ref65 : s51.has [] = true := by decide
 
 /-- s.64.1: "sub-section (2)" -/
-theorem ref63 : s64.has ["2"] = true := by decide
+theorem ref66 : s64.has ["2"] = true := by decide
 
 /-- s.66: "sub-section (1)" -/
-theorem ref64 : s64.has ["1"] = true := by decide
+theorem ref67 : s64.has ["1"] = true := by decide
 
 /-- s.66: "sub-section (2) of section 64" -/
-theorem ref65 : s64.has ["2"] = true := by decide
+theorem ref68 : s64.has ["2"] = true := by decide
 
 /-- s.67.explanation1: "clauses (a) to (d)" -/
-theorem ref66 : s63.has ["a"] = true := by decide
-
-/-- s.67.explanation1: "clauses (a) to (d)" -/
-theorem ref67 : s63.has ["d"] = true := by decide
-
-/-- s.67.explanation1: "section 63" -/
-theorem ref68 : s63.has [] = true := by decide
-
-/-- s.68.explanation1: "clauses (a) to (d)" -/
 theorem ref69 : s63.has ["a"] = true := by decide
 
+/-- s.67.explanation1: "clauses (a) to (d)" -/
+theorem ref70 : s63.has ["b"] = true := by decide
+
+/-- s.67.explanation1: "clauses (a) to (d)" -/
+theorem ref71 : s63.has ["c"] = true := by decide
+
+/-- s.67.explanation1: "clauses (a) to (d)" -/
+theorem ref72 : s63.has ["d"] = true := by decide
+
+/-- s.67.explanation1: "section 63" -/
+theorem ref73 : s63.has [] = true := by decide
+
 /-- s.68.explanation1: "clauses (a) to (d)" -/
-theorem ref70 : s63.has ["d"] = true := by decide
+theorem ref74 : s63.has ["a"] = true := by decide
+
+/-- s.68.explanation1: "clauses (a) to (d)" -/
+theorem ref75 : s63.has ["b"] = true := by decide
+
+/-- s.68.explanation1: "clauses (a) to (d)" -/
+theorem ref76 : s63.has ["c"] = true := by decide
+
+/-- s.68.explanation1: "clauses (a) to (d)" -/
+theorem ref77 : s63.has ["d"] = true := by decide
 
 /-- s.68.explanation1: "section 63" -/
-theorem ref71 : s63.has [] = true := by decide
+theorem ref78 : s63.has [] = true := by decide
 
-/-- s.68.explanation2: "section 63" -/
-theorem ref72 : s63.has [] = true := by decide
+/-- s.68.explanation2: "Explanation 1 to section 63" -/
+theorem ref79 : s63.has ["explanation1"] = true := by decide
 
-/-- s.68.explanation4: "clauses (b) and (d)" -/
-theorem ref73 : s68.has ["b"] = true := by decide
+/-- s.68.explanation4: "clauses (b) and (d) of the Explanation to sub-section (2) of section 64" -/
+theorem ref80 : s64.has ["2", "explanation1", "b"] = true := by decide
 
-/-- s.68.explanation4: "clauses (b) and (d)" -/
-theorem ref74 : s68.has ["d"] = true := by decide
-
-/-- s.68.explanation4: "sub-section (2) of section 64" -/
-theorem ref75 : s64.has ["2"] = true := by decide
+/-- s.68.explanation4: "clauses (b) and (d) of the Explanation to sub-section (2) of section 64" -/
+theorem ref81 : s64.has ["2", "explanation1", "d"] = true := by decide
 
 /-- s.71: "section 64" -/
-theorem ref76 : s64.has [] = true := by decide
+theorem ref82 : s64.has [] = true := by decide
 
 /-- s.71: "section 65" -/
-theorem ref77 : s65.has [] = true := by decide
+theorem ref83 : s65.has [] = true := by decide
 
 /-- s.71: "section 66" -/
-theorem ref78 : s66.has [] = true := by decide
+theorem ref84 : s66.has [] = true := by decide
 
 /-- s.71: "section 70" -/
-theorem ref79 : s70.has [] = true := by decide
+theorem ref85 : s70.has [] = true := by decide
 
 /-- s.72.1: "section 64" -/
-theorem ref80 : s64.has [] = true := by decide
+theorem ref86 : s64.has [] = true := by decide
 
 /-- s.72.1: "section 65" -/
-theorem ref81 : s65.has [] = true := by decide
+theorem ref87 : s65.has [] = true := by decide
 
 /-- s.72.1: "section 66" -/
-theorem ref82 : s66.has [] = true := by decide
+theorem ref88 : s66.has [] = true := by decide
 
 /-- s.72.1: "section 67" -/
-theorem ref83 : s67.has [] = true := by decide
+theorem ref89 : s67.has [] = true := by decide
 
 /-- s.72.1: "section 68" -/
-theorem ref84 : s68.has [] = true := by decide
+theorem ref90 : s68.has [] = true := by decide
 
 /-- s.72.1: "section 69" -/
-theorem ref85 : s69.has [] = true := by decide
+theorem ref91 : s69.has [] = true := by decide
 
 /-- s.72.1: "section 70" -/
-theorem ref86 : s70.has [] = true := by decide
+theorem ref92 : s70.has [] = true := by decide
 
 /-- s.72.1: "section 71" -/
-theorem ref87 : s71.has [] = true := by decide
+theorem ref93 : s71.has [] = true := by decide
 
 /-- s.72.2: "sub-section (1)" -/
-theorem ref88 : s72.has ["1"] = true := by decide
+theorem ref94 : s72.has ["1"] = true := by decide
 
 /-- s.73: "section 72" -/
-theorem ref89 : s72.has [] = true := by decide
+theorem ref95 : s72.has [] = true := by decide
 
 /-- s.75.2: "clause (i)" -/
-theorem ref90 : s75.has ["1", "i"] = true := by decide
+theorem ref96 : s75.has ["1", "i"] = true := by decide
 
 /-- s.75.2: "clause (ii)" -/
-theorem ref91 : s75.has ["1", "ii"] = true := by decide
+theorem ref97 : s75.has ["1", "ii"] = true := by decide
 
 /-- s.75.2: "clause (iii) of sub-section (1)" -/
-theorem ref92 : s75.has ["1", "iii"] = true := by decide
+theorem ref98 : s75.has ["1", "iii"] = true := by decide
 
 /-- s.75.3: "clause (iv) of sub-section (1)" -/
-theorem ref93 : s75.has ["1", "iv"] = true := by decide
+theorem ref99 : s75.has ["1", "iv"] = true := by decide
 
 /-- s.82.2: "sub-section (1)" -/
-theorem ref94 : s82.has ["1"] = true := by decide
+theorem ref100 : s82.has ["1"] = true := by decide
 
 /-- s.86: "section 85" -/
-theorem ref95 : s85.has [] = true := by decide
+theorem ref101 : s85.has [] = true := by decide
 
 /-- s.89: "section 88" -/
-theorem ref96 : s88.has [] = true := by decide
+theorem ref102 : s88.has [] = true := by decide
 
 /-- s.90.2: "sub-section (1)" -/
-theorem ref97 : s90.has ["1"] = true := by decide
+theorem ref103 : s90.has ["1"] = true := by decide
 
 /-- s.99.explanation2: "section 98" -/
-theorem ref98 : s98.has [] = true := by decide
+theorem ref104 : s98.has [] = true := by decide
 
 /-- s.109.2: "sub-section (1)" -/
-theorem ref99 : s109.has ["1"] = true := by decide
+theorem ref105 : s109.has ["1"] = true := by decide
 
 /-- s.109.2.illustration.c: "sub-section (1)" -/
-theorem ref100 : s109.has ["1"] = true := by decide
+theorem ref106 : s109.has ["1"] = true := by decide
 
 /-- s.115.2: "sub-section (1) of section 122" -/
-theorem ref101 : s122.has ["1"] = true := by decide
+theorem ref107 : s122.has ["1"] = true := by decide
 
 /-- s.117.2: "sub-section (2) of section 122" -/
-theorem ref102 : s122.has ["2"] = true := by decide
+theorem ref108 : s122.has ["2"] = true := by decide
 
 /-- s.117.3: "sub-section (1)" -/
-theorem ref103 : s117.has ["1"] = true := by decide
+theorem ref109 : s117.has ["1"] = true := by decide
 
 /-- s.118.1: "sub-section (1) of section 122" -/
-theorem ref104 : s122.has ["1"] = true := by decide
+theorem ref110 : s122.has ["1"] = true := by decide
 
 /-- s.118.2: "sub-section (2) of section 122" -/
-theorem ref105 : s122.has ["2"] = true := by decide
+theorem ref111 : s122.has ["2"] = true := by decide
 
 /-- s.118.2: "sub-section (1)" -/
-theorem ref106 : s118.has ["1"] = true := by decide
+theorem ref112 : s118.has ["1"] = true := by decide
 
 /-- s.119.2: "sub-section (1)" -/
-theorem ref107 : s119.has ["1"] = true := by decide
+theorem ref113 : s119.has ["1"] = true := by decide
 
 /-- s.120.2: "sub-section (1)" -/
-theorem ref108 : s120.has ["1"] = true := by decide
+theorem ref114 : s120.has ["1"] = true := by decide
 
-/-- s.122.2.explanation1: "section 101" -/
-theorem ref109 : s101.has [] = true := by decide
+/-- s.122.2.explanation1: "proviso as Exception 1 of section 101" -/
+theorem ref115 : s101.has ["exception1", "proviso1"] = true := by decide
+
+/-- s.127.5: "this Chapter" is Chapter VI -/
+theorem ref116 : s127.chapter = "VI" := rfl
 
 /-- s.136.explanation1: "section 131" -/
-theorem ref110 : s131.has [] = true := by decide
+theorem ref117 : s131.has [] = true := by decide
 
 /-- s.148: "section 147" -/
-theorem ref111 : s147.has [] = true := by decide
+theorem ref118 : s147.has [] = true := by decide
 
 /-- s.155: "sections 153 and 154" -/
-theorem ref112 : s153.has [] = true := by decide
+theorem ref119 : s153.has [] = true := by decide
 
 /-- s.155: "sections 153 and 154" -/
-theorem ref113 : s154.has [] = true := by decide
+theorem ref120 : s154.has [] = true := by decide
+
+/-- s.167: "this Chapter" is Chapter VIII -/
+theorem ref121 : s167.chapter = "VIII" := rfl
+
+/-- s.169: "this Chapter" is Chapter IX -/
+theorem ref122 : s169.chapter = "IX" := rfl
 
 /-- s.171.2: "sub-section (1)" -/
-theorem ref114 : s171.has ["1"] = true := by decide
+theorem ref123 : s171.has ["1"] = true := by decide
 
 /-- s.171.2.b: "sub-section (1)" -/
-theorem ref115 : s171.has ["1"] = true := by decide
+theorem ref124 : s171.has ["1"] = true := by decide
+
+/-- s.178.explanation1: "this Chapter" is Chapter X -/
+theorem ref125 : s178.chapter = "X" := rfl
 
 /-- s.182.2: "sub-section (1)" -/
-theorem ref116 : s182.has ["1"] = true := by decide
+theorem ref126 : s182.has ["1"] = true := by decide
 
 /-- s.182.3: "sub-section (1)" -/
-theorem ref117 : s182.has ["1"] = true := by decide
+theorem ref127 : s182.has ["1"] = true := by decide
 
 /-- s.186.4: "sections 178 to 181" -/
-theorem ref118 : s178.has [] = true := by decide
+theorem ref128 : s178.has [] = true := by decide
 
 /-- s.186.4: "sections 178 to 181" -/
-theorem ref119 : s179.has [] = true := by decide
+theorem ref129 : s179.has [] = true := by decide
 
 /-- s.186.4: "sections 178 to 181" -/
-theorem ref120 : s180.has [] = true := by decide
+theorem ref130 : s180.has [] = true := by decide
 
 /-- s.186.4: "sections 178 to 181" -/
-theorem ref121 : s181.has [] = true := by decide
+theorem ref131 : s181.has [] = true := by decide
 
 /-- s.186.4: "sections 183 to 185" -/
-theorem ref122 : s183.has [] = true := by decide
+theorem ref132 : s183.has [] = true := by decide
 
 /-- s.186.4: "sections 183 to 185" -/
-theorem ref123 : s184.has [] = true := by decide
+theorem ref133 : s184.has [] = true := by decide
 
 /-- s.186.4: "sections 183 to 185" -/
-theorem ref124 : s185.has [] = true := by decide
+theorem ref134 : s185.has [] = true := by decide
 
 /-- s.186.4: "clause (12) of section 2" -/
-theorem ref125 : s2.has ["12"] = true := by decide
+theorem ref135 : s2.has ["12"] = true := by decide
 
 /-- s.189.5.explanation1: "sub-section (1)" -/
-theorem ref126 : s189.has ["1"] = true := by decide
+theorem ref136 : s189.has ["1"] = true := by decide
 
 /-- s.189.5.explanation1: "sub-section (3)" -/
-theorem ref127 : s189.has ["3"] = true := by decide
+theorem ref137 : s189.has ["3"] = true := by decide
 
 /-- s.189.8: "sub-section (1)" -/
-theorem ref128 : s189.has ["1"] = true := by decide
+theorem ref138 : s189.has ["1"] = true := by decide
 
 /-- s.189.9: "sub-section (8)" -/
-theorem ref129 : s189.has ["8"] = true := by decide
+theorem ref139 : s189.has ["8"] = true := by decide
 
 /-- s.196.2: "sub-section (1)" -/
-theorem ref130 : s196.has ["1"] = true := by decide
+theorem ref140 : s196.has ["1"] = true := by decide
 
 /-- s.197.2: "sub-section (1)" -/
-theorem ref131 : s197.has ["1"] = true := by decide
+theorem ref141 : s197.has ["1"] = true := by decide
 
 /-- s.199.c: "section 64" -/
-theorem ref132 : s64.has [] = true := by decide
+theorem ref142 : s64.has [] = true := by decide
 
 /-- s.199.c: "section 65" -/
-theorem ref133 : s65.has [] = true := by decide
+theorem ref143 : s65.has [] = true := by decide
 
 /-- s.199.c: "section 66" -/
-theorem ref134 : s66.has [] = true := by decide
+theorem ref144 : s66.has [] = true := by decide
 
 /-- s.199.c: "section 67" -/
-theorem ref135 : s67.has [] = true := by decide
+theorem ref145 : s67.has [] = true := by decide
 
 /-- s.199.c: "section 68" -/
-theorem ref136 : s68.has [] = true := by decide
+theorem ref146 : s68.has [] = true := by decide
 
 /-- s.199.c: "section 70" -/
-theorem ref137 : s70.has [] = true := by decide
+theorem ref147 : s70.has [] = true := by decide
 
 /-- s.199.c: "section 71" -/
-theorem ref138 : s71.has [] = true := by decide
+theorem ref148 : s71.has [] = true := by decide
 
 /-- s.199.c: "section 74" -/
-theorem ref139 : s74.has [] = true := by decide
+theorem ref149 : s74.has [] = true := by decide
 
 /-- s.199.c: "section 76" -/
-theorem ref140 : s76.has [] = true := by decide
+theorem ref150 : s76.has [] = true := by decide
 
 /-- s.199.c: "section 77" -/
-theorem ref141 : s77.has [] = true := by decide
+theorem ref151 : s77.has [] = true := by decide
 
 /-- s.199.c: "section 79" -/
-theorem ref142 : s79.has [] = true := by decide
+theorem ref152 : s79.has [] = true := by decide
 
 /-- s.199.c: "section 124" -/
-theorem ref143 : s124.has [] = true := by decide
+theorem ref153 : s124.has [] = true := by decide
 
 /-- s.199.c: "section 143" -/
-theorem ref144 : s143.has [] = true := by decide
+theorem ref154 : s143.has [] = true := by decide
 
 /-- s.199.c: "section 144" -/
-theorem ref145 : s144.has [] = true := by decide
+theorem ref155 : s144.has [] = true := by decide
 
-/-- s.212: "section 211" -/
-theorem ref146 : s211.has [] = true := by decide
+/-- s.212.explanation1: "following sections, namely, 103, 105, 307" -/
+theorem ref156 : s103.has [] = true := by decide
 
-/-- s.212: "sub-sections (2), (3) and (4)" -/
-theorem ref147 : s309.has ["2"] = true := by decide
+/-- s.212.explanation1: "following sections, namely, 103, 105, 307" -/
+theorem ref157 : s105.has [] = true := by decide
 
-/-- s.212: "sub-sections (2), (3) and (4)" -/
-theorem ref148 : s309.has ["3"] = true := by decide
+/-- s.212.explanation1: "following sections, namely, 103, 105, 307" -/
+theorem ref158 : s307.has [] = true := by decide
 
-/-- s.212: "sub-sections (2), (3) and (4)" -/
-theorem ref149 : s309.has ["4"] = true := by decide
+/-- s.212.explanation1: "section 211" -/
+theorem ref159 : s211.has [] = true := by decide
 
-/-- s.212: "section 309" -/
-theorem ref150 : s309.has [] = true := by decide
+/-- s.212.explanation1: "sub-sections (2), (3) and (4)" -/
+theorem ref160 : s309.has ["2"] = true := by decide
 
-/-- s.212: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref151 : s310.has ["2"] = true := by decide
+/-- s.212.explanation1: "sub-sections (2), (3) and (4)" -/
+theorem ref161 : s309.has ["3"] = true := by decide
 
-/-- s.212: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref152 : s310.has ["3"] = true := by decide
+/-- s.212.explanation1: "sub-sections (2), (3) and (4)" -/
+theorem ref162 : s309.has ["4"] = true := by decide
 
-/-- s.212: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref153 : s310.has ["4"] = true := by decide
+/-- s.212.explanation1: "section 309" -/
+theorem ref163 : s309.has [] = true := by decide
 
-/-- s.212: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref154 : s310.has ["5"] = true := by decide
+/-- s.212.explanation1: "sub-sections (2), (3), (4) and (5)" -/
+theorem ref164 : s310.has ["2"] = true := by decide
 
-/-- s.212: "section 310, 311, 312" -/
-theorem ref155 : s310.has [] = true := by decide
+/-- s.212.explanation1: "sub-sections (2), (3), (4) and (5)" -/
+theorem ref165 : s310.has ["3"] = true := by decide
 
-/-- s.212: "section 310, 311, 312" -/
-theorem ref156 : s311.has [] = true := by decide
+/-- s.212.explanation1: "sub-sections (2), (3), (4) and (5)" -/
+theorem ref166 : s310.has ["4"] = true := by decide
 
-/-- s.212: "section 310, 311, 312" -/
-theorem ref157 : s312.has [] = true := by decide
+/-- s.212.explanation1: "sub-sections (2), (3), (4) and (5)" -/
+theorem ref167 : s310.has ["5"] = true := by decide
 
-/-- s.212: "clauses (f) and (g)" -/
-theorem ref158 : s326.has ["f"] = true := by decide
+/-- s.212.explanation1: "section 310, 311, 312" -/
+theorem ref168 : s310.has [] = true := by decide
 
-/-- s.212: "clauses (f) and (g)" -/
-theorem ref159 : s326.has ["g"] = true := by decide
+/-- s.212.explanation1: "section 310, 311, 312" -/
+theorem ref169 : s311.has [] = true := by decide
 
-/-- s.212: "section 326" -/
-theorem ref160 : s326.has [] = true := by decide
+/-- s.212.explanation1: "section 310, 311, 312" -/
+theorem ref170 : s312.has [] = true := by decide
 
-/-- s.212: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref161 : s331.has ["4"] = true := by decide
+/-- s.212.explanation1: "clauses (f) and (g)" -/
+theorem ref171 : s326.has ["f"] = true := by decide
 
-/-- s.212: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref162 : s331.has ["6"] = true := by decide
+/-- s.212.explanation1: "clauses (f) and (g)" -/
+theorem ref172 : s326.has ["g"] = true := by decide
 
-/-- s.212: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref163 : s331.has ["7"] = true := by decide
+/-- s.212.explanation1: "section 326" -/
+theorem ref173 : s326.has [] = true := by decide
 
-/-- s.212: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref164 : s331.has ["8"] = true := by decide
+/-- s.212.explanation1: "sub-sections (4), (6), (7) and (8)" -/
+theorem ref174 : s331.has ["4"] = true := by decide
 
-/-- s.212: "section 331" -/
-theorem ref165 : s331.has [] = true := by decide
+/-- s.212.explanation1: "sub-sections (4), (6), (7) and (8)" -/
+theorem ref175 : s331.has ["6"] = true := by decide
 
-/-- s.212: "clauses (a) and (b)" -/
-theorem ref166 : s332.has ["a"] = true := by decide
+/-- s.212.explanation1: "sub-sections (4), (6), (7) and (8)" -/
+theorem ref176 : s331.has ["7"] = true := by decide
 
-/-- s.212: "clauses (a) and (b)" -/
-theorem ref167 : s332.has ["b"] = true := by decide
+/-- s.212.explanation1: "sub-sections (4), (6), (7) and (8)" -/
+theorem ref177 : s331.has ["8"] = true := by decide
 
-/-- s.212: "section 332" -/
-theorem ref168 : s332.has [] = true := by decide
+/-- s.212.explanation1: "section 331" -/
+theorem ref178 : s331.has [] = true := by decide
+
+/-- s.212.explanation1: "clauses (a) and (b)" -/
+theorem ref179 : s332.has ["a"] = true := by decide
+
+/-- s.212.explanation1: "clauses (a) and (b)" -/
+theorem ref180 : s332.has ["b"] = true := by decide
+
+/-- s.212.explanation1: "section 332" -/
+theorem ref181 : s332.has [] = true := by decide
 
 /-- s.229.2: "sub-section (1)" -/
-theorem ref169 : s229.has ["1"] = true := by decide
+theorem ref182 : s229.has ["1"] = true := by decide
 
 /-- s.230.2: "sub-section (1)" -/
-theorem ref170 : s230.has ["1"] = true := by decide
+theorem ref183 : s230.has ["1"] = true := by decide
 
 /-- s.230.2: "sub-section (1)" -/
-theorem ref171 : s230.has ["1"] = true := by decide
+theorem ref184 : s230.has ["1"] = true := by decide
 
 /-- s.232.2: "sub-section (1)" -/
-theorem ref172 : s232.has ["1"] = true := by decide
+theorem ref185 : s232.has ["1"] = true := by decide
 
 /-- s.237.explanation1: "section 236" -/
-theorem ref173 : s236.has [] = true := by decide
+theorem ref186 : s236.has [] = true := by decide
+
+/-- s.240.explanation1: "following sections, namely, 103, 105, 307" -/
+theorem ref187 : s103.has [] = true := by decide
+
+/-- s.240.explanation1: "following sections, namely, 103, 105, 307" -/
+theorem ref188 : s105.has [] = true := by decide
+
+/-- s.240.explanation1: "following sections, namely, 103, 105, 307" -/
+theorem ref189 : s307.has [] = true := by decide
 
 /-- s.240.explanation1: "sections 238 and 239" -/
-theorem ref174 : s238.has [] = true := by decide
+theorem ref190 : s238.has [] = true := by decide
 
 /-- s.240.explanation1: "sections 238 and 239" -/
-theorem ref175 : s239.has [] = true := by decide
+theorem ref191 : s239.has [] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (2), (3) and (4)" -/
-theorem ref176 : s309.has ["2"] = true := by decide
+theorem ref192 : s309.has ["2"] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (2), (3) and (4)" -/
-theorem ref177 : s309.has ["3"] = true := by decide
+theorem ref193 : s309.has ["3"] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (2), (3) and (4)" -/
-theorem ref178 : s309.has ["4"] = true := by decide
+theorem ref194 : s309.has ["4"] = true := by decide
 
 /-- s.240.explanation1: "section 309" -/
-theorem ref179 : s309.has [] = true := by decide
+theorem ref195 : s309.has [] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref180 : s310.has ["2"] = true := by decide
+theorem ref196 : s310.has ["2"] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref181 : s310.has ["3"] = true := by decide
+theorem ref197 : s310.has ["3"] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref182 : s310.has ["4"] = true := by decide
+theorem ref198 : s310.has ["4"] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref183 : s310.has ["5"] = true := by decide
+theorem ref199 : s310.has ["5"] = true := by decide
 
 /-- s.240.explanation1: "section 310, 311, 312" -/
-theorem ref184 : s310.has [] = true := by decide
+theorem ref200 : s310.has [] = true := by decide
 
 /-- s.240.explanation1: "section 310, 311, 312" -/
-theorem ref185 : s311.has [] = true := by decide
+theorem ref201 : s311.has [] = true := by decide
 
 /-- s.240.explanation1: "section 310, 311, 312" -/
-theorem ref186 : s312.has [] = true := by decide
+theorem ref202 : s312.has [] = true := by decide
 
 /-- s.240.explanation1: "clauses (f) and (g)" -/
-theorem ref187 : s326.has ["f"] = true := by decide
+theorem ref203 : s326.has ["f"] = true := by decide
 
 /-- s.240.explanation1: "clauses (f) and (g)" -/
-theorem ref188 : s326.has ["g"] = true := by decide
+theorem ref204 : s326.has ["g"] = true := by decide
 
 /-- s.240.explanation1: "section 326" -/
-theorem ref189 : s326.has [] = true := by decide
+theorem ref205 : s326.has [] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref190 : s331.has ["4"] = true := by decide
+theorem ref206 : s331.has ["4"] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref191 : s331.has ["6"] = true := by decide
+theorem ref207 : s331.has ["6"] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref192 : s331.has ["7"] = true := by decide
+theorem ref208 : s331.has ["7"] = true := by decide
 
 /-- s.240.explanation1: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref193 : s331.has ["8"] = true := by decide
+theorem ref209 : s331.has ["8"] = true := by decide
 
 /-- s.240.explanation1: "section 331" -/
-theorem ref194 : s331.has [] = true := by decide
+theorem ref210 : s331.has [] = true := by decide
 
 /-- s.240.explanation1: "clauses (a) and (b)" -/
-theorem ref195 : s332.has ["a"] = true := by decide
+theorem ref211 : s332.has ["a"] = true := by decide
 
 /-- s.240.explanation1: "clauses (a) and (b)" -/
-theorem ref196 : s332.has ["b"] = true := by decide
+theorem ref212 : s332.has ["b"] = true := by decide
 
 /-- s.240.explanation1: "section 332" -/
-theorem ref197 : s332.has [] = true := by decide
+theorem ref213 : s332.has [] = true := by decide
+
+/-- s.249.explanation1: "following sections, namely, 103, 105, 307" -/
+theorem ref214 : s103.has [] = true := by decide
+
+/-- s.249.explanation1: "following sections, namely, 103, 105, 307" -/
+theorem ref215 : s105.has [] = true := by decide
+
+/-- s.249.explanation1: "following sections, namely, 103, 105, 307" -/
+theorem ref216 : s307.has [] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (2), (3) and (4)" -/
-theorem ref198 : s309.has ["2"] = true := by decide
+theorem ref217 : s309.has ["2"] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (2), (3) and (4)" -/
-theorem ref199 : s309.has ["3"] = true := by decide
+theorem ref218 : s309.has ["3"] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (2), (3) and (4)" -/
-theorem ref200 : s309.has ["4"] = true := by decide
+theorem ref219 : s309.has ["4"] = true := by decide
 
 /-- s.249.explanation1: "section 309" -/
-theorem ref201 : s309.has [] = true := by decide
+theorem ref220 : s309.has [] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref202 : s310.has ["2"] = true := by decide
+theorem ref221 : s310.has ["2"] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref203 : s310.has ["3"] = true := by decide
+theorem ref222 : s310.has ["3"] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref204 : s310.has ["4"] = true := by decide
+theorem ref223 : s310.has ["4"] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (2), (3), (4) and (5)" -/
-theorem ref205 : s310.has ["5"] = true := by decide
+theorem ref224 : s310.has ["5"] = true := by decide
 
 /-- s.249.explanation1: "section 310, 311, 312" -/
-theorem ref206 : s310.has [] = true := by decide
+theorem ref225 : s310.has [] = true := by decide
 
 /-- s.249.explanation1: "section 310, 311, 312" -/
-theorem ref207 : s311.has [] = true := by decide
+theorem ref226 : s311.has [] = true := by decide
 
 /-- s.249.explanation1: "section 310, 311, 312" -/
-theorem ref208 : s312.has [] = true := by decide
+theorem ref227 : s312.has [] = true := by decide
 
 /-- s.249.explanation1: "clauses (f) and (g)" -/
-theorem ref209 : s326.has ["f"] = true := by decide
+theorem ref228 : s326.has ["f"] = true := by decide
 
 /-- s.249.explanation1: "clauses (f) and (g)" -/
-theorem ref210 : s326.has ["g"] = true := by decide
+theorem ref229 : s326.has ["g"] = true := by decide
 
 /-- s.249.explanation1: "section 326" -/
-theorem ref211 : s326.has [] = true := by decide
+theorem ref230 : s326.has [] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref212 : s331.has ["4"] = true := by decide
+theorem ref231 : s331.has ["4"] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref213 : s331.has ["6"] = true := by decide
+theorem ref232 : s331.has ["6"] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref214 : s331.has ["7"] = true := by decide
+theorem ref233 : s331.has ["7"] = true := by decide
 
 /-- s.249.explanation1: "sub-sections (4), (6), (7) and (8)" -/
-theorem ref215 : s331.has ["8"] = true := by decide
+theorem ref234 : s331.has ["8"] = true := by decide
 
 /-- s.249.explanation1: "section 331" -/
-theorem ref216 : s331.has [] = true := by decide
+theorem ref235 : s331.has [] = true := by decide
 
 /-- s.249.explanation1: "clauses (a) and (b)" -/
-theorem ref217 : s332.has ["a"] = true := by decide
+theorem ref236 : s332.has ["a"] = true := by decide
 
 /-- s.249.explanation1: "clauses (a) and (b)" -/
-theorem ref218 : s332.has ["b"] = true := by decide
+theorem ref237 : s332.has ["b"] = true := by decide
 
 /-- s.249.explanation1: "section 332" -/
-theorem ref219 : s332.has [] = true := by decide
+theorem ref238 : s332.has [] = true := by decide
 
-/-- s.251.c: "section 250" -/
-theorem ref220 : s250.has [] = true := by decide
+/-- s.251.exception1: "section 250" -/
+theorem ref239 : s250.has [] = true := by decide
 
 /-- s.264: "section 259" -/
-theorem ref221 : s259.has [] = true := by decide
+theorem ref240 : s259.has [] = true := by decide
 
 /-- s.264: "section 260" -/
-theorem ref222 : s260.has [] = true := by decide
+theorem ref241 : s260.has [] = true := by decide
 
 /-- s.264: "section 261" -/
-theorem ref223 : s261.has [] = true := by decide
+theorem ref242 : s261.has [] = true := by decide
 
 /-- s.265: "section 262" -/
-theorem ref224 : s262.has [] = true := by decide
+theorem ref243 : s262.has [] = true := by decide
 
 /-- s.265: "section 263" -/
-theorem ref225 : s263.has [] = true := by decide
+theorem ref244 : s263.has [] = true := by decide
 
 /-- s.294.1: "sub-section (2)" -/
-theorem ref226 : s294.has ["2"] = true := by decide
+theorem ref245 : s294.has ["2"] = true := by decide
 
 /-- s.295: "section 294" -/
-theorem ref227 : s294.has [] = true := by decide
+theorem ref246 : s294.has [] = true := by decide
 
 /-- s.327.2: "sub-section (1)" -/
-theorem ref228 : s327.has ["1"] = true := by decide
+theorem ref247 : s327.has ["1"] = true := by decide
 
 /-- s.339: "section 337" -/
-theorem ref229 : s337.has [] = true := by decide
+theorem ref248 : s337.has [] = true := by decide
 
 /-- s.339: "section 338" -/
-theorem ref230 : s338.has [] = true := by decide
+theorem ref249 : s338.has [] = true := by decide
 
 /-- s.341.1: "section 338" -/
-theorem ref231 : s338.has [] = true := by decide
+theorem ref250 : s338.has [] = true := by decide
+
+/-- s.341.2: "this Chapter" is Chapter XVIII -/
+theorem ref251 : s341.chapter = "XVIII" := rfl
 
 /-- s.341.2: "section 338" -/
-theorem ref232 : s338.has [] = true := by decide
+theorem ref252 : s338.has [] = true := by decide
 
 /-- s.342.1: "section 338" -/
-theorem ref233 : s338.has [] = true := by decide
+theorem ref253 : s338.has [] = true := by decide
 
 /-- s.342.2: "section 338" -/
-theorem ref234 : s338.has [] = true := by decide
+theorem ref254 : s338.has [] = true := by decide
 
 /-- s.350.2: "sub-section (1)" -/
-theorem ref235 : s350.has ["1"] = true := by decide
+theorem ref255 : s350.has ["1"] = true := by decide
 
 /-- s.350.2: "sub-section (1)" -/
-theorem ref236 : s350.has ["1"] = true := by decide
+theorem ref256 : s350.has ["1"] = true := by decide
 
 /-- s.351.4: "sub-section (1)" -/
-theorem ref237 : s351.has ["1"] = true := by decide
+theorem ref257 : s351.has ["1"] = true := by decide
 
 /-- s.353.3: "sub-section (2)" -/
-theorem ref238 : s353.has ["2"] = true := by decide
+theorem ref258 : s353.has ["2"] = true := by decide
 
 /-- s.358.2: "sub-section (1)" -/
-theorem ref239 : s358.has ["1"] = true := by decide
+theorem ref259 : s358.has ["1"] = true := by decide
 
 /-- s.358.4: "sub-section (2)" -/
-theorem ref240 : s358.has ["2"] = true := by decide
+theorem ref260 : s358.has ["2"] = true := by decide
 
 end IndiaCode.Bns

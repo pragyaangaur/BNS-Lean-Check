@@ -1217,7 +1217,7 @@
   "severity": 100002
  },
  {
-  "death": true,
+  "death": false,
   "life": true,
   "term_to_life": false,
   "life_natural": false,
@@ -1233,7 +1233,7 @@
   "path": [],
   "text": "shall be punished with imprisonment for life, or imprisonment of either description for a term which shall not be less than five years but which may extend to ten years, and shall also be liable to fine, if the act by which the death is caused is done with the intention of causing death, or of causing such bodily injury as is likely to cause death; or with imprisonment of either description for a term which may extend to ten years and with fine, if the act is done with the knowledge that it is likely to cause death, but without any intention to cause death, or to cause such bodily injury as is likely to cause death",
   "provision": "Whoever commits culpable homicide not amounting to murder, shall be punished with imprisonment for life, or imprisonment of either description for a term which shall not be less than five years but which may extend to ten years, and shall also be liable to fine, if the act by which the death is caused is done with the intention of causing death, or of causing such bodily injury as is likely to cause death; or with imprisonment of either description for a term which may extend to ten years and with fine, if the act is done with the knowledge that it is likely to cause death, but without any intention to cause death, or to cause such bodily injury as is likely to cause death.",
-  "severity": 100002
+  "severity": 100000
  },
  {
   "death": false,
@@ -3795,7 +3795,7 @@
   "max_months": null,
   "fine": "optional",
   "fine_min": null,
-  "fine_max": null,
+  "fine_max": 1000,
   "community_service": false,
   "relative": false,
   "section": "193",
@@ -6274,7 +6274,7 @@
   "max_months": 60,
   "fine": "mandatory",
   "fine_min": null,
-  "fine_max": 5000,
+  "fine_max": 10000,
   "community_service": false,
   "relative": false,
   "section": "294",
@@ -6296,7 +6296,7 @@
   "max_months": 84,
   "fine": "mandatory",
   "fine_min": null,
-  "fine_max": 2000,
+  "fine_max": 5000,
   "community_service": false,
   "relative": false,
   "section": "295",
@@ -6740,7 +6740,7 @@
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
-  "max_months": 120,
+  "max_months": 168,
   "fine": "mandatory",
   "fine_min": null,
   "fine_max": null,
@@ -6752,7 +6752,7 @@
   ],
   "text": "shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine; and, if the robbery be committed on the highway between sunset and sunrise, the imprisonment may be extended to fourteen years",
   "provision": "(4) Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine; and, if the robbery be committed on the highway between sunset and sunrise, the imprisonment may be extended to fourteen years.",
-  "severity": 120
+  "severity": 168
  },
  {
   "death": false,
@@ -7747,7 +7747,7 @@
   "life_natural": false,
   "kind": "either",
   "min_months": null,
-  "max_months": 36,
+  "max_months": 120,
   "fine": "mandatory",
   "fine_min": null,
   "fine_max": null,
@@ -7759,7 +7759,7 @@
   ],
   "text": "shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and if the offence intended to be committed is theft, the term of the imprisonment may be extended to ten years",
   "provision": "(3) Whoever commits lurking house-trespass or house-breaking, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and if the offence intended to be committed is theft, the term of the imprisonment may be extended to ten years.",
-  "severity": 36
+  "severity": 120
  },
  {
   "death": false,
@@ -7768,7 +7768,7 @@
   "life_natural": false,
   "kind": "either",
   "min_months": null,
-  "max_months": 60,
+  "max_months": 168,
   "fine": "mandatory",
   "fine_min": null,
   "fine_max": null,
@@ -7780,7 +7780,7 @@
   ],
   "text": "shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and, if the offence intended to be committed is theft, the term of the imprisonment may be extended to fourteen years",
   "provision": "(4) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and, if the offence intended to be committed is theft, the term of the imprisonment may be extended to fourteen years.",
-  "severity": 60
+  "severity": 168
  },
  {
   "death": false,
@@ -8631,7 +8631,7 @@
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
-  "max_months": null,
+  "max_months": 0,
   "fine": "optional",
   "fine_min": null,
   "fine_max": 1000,

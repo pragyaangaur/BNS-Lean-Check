@@ -72,6 +72,18 @@ def main():
     k = 0
     for s in data["sections"]:
         for r in s["refs"]:
+            if r["kind"] == "chapter":
+                k += 1
+                src = ".".join(r["from"])
+                ch = r["chapter"]
+                n_ok += 1
+                if r["this"]:
+                    refs.append(f"/-- s.{src}: \"this Chapter\" is Chapter {ch} -/\n"
+                                f"theorem ref{k} : {ident(s['num'])}.chapter = {lstr(ch)} := rfl\n")
+                else:
+                    refs.append(f"/-- s.{src}: \"Chapter {ch}\" -/\n"
+                                f"theorem ref{k} : (act.any (fun s => s.chapter == {lstr(ch)})) = true := by decide\n")
+                continue
             if r["kind"] != "internal":
                 continue
             for t in r["targets"]:

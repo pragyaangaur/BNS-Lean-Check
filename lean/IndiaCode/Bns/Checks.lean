@@ -1756,59 +1756,234 @@ theorem agg8 : decide (maxSeverity [r194] ≤ maxSeverity [r195]) = true := by d
 theorem agg9 : decide (maxSeverity [r196] ≤ maxSeverity [r197]) = true := by decide
 /-- s.353.3 builds on s.353.2 -/
 theorem agg10 : decide (maxSeverity [r425] ≤ maxSeverity [r426]) = true := by decide
-/-- s.66 takes its punishment from s.64.1 -/
-theorem ptr1 : ([r16] : List Rule).isEmpty = false := by decide
-/-- s.66 takes its punishment from s.64.2 -/
-theorem ptr2 : ([r17] : List Rule).isEmpty = false := by decide
-/-- s.71 takes its punishment from s.64 -/
-theorem ptr3 : ([r16, r17] : List Rule).isEmpty = false := by decide
-/-- s.71 takes its punishment from s.65 -/
-theorem ptr4 : ([r18, r19] : List Rule).isEmpty = false := by decide
-/-- s.71 takes its punishment from s.66 -/
-theorem ptr5 : ([r20] : List Rule).isEmpty = false := by decide
-/-- s.71 takes its punishment from s.70 -/
-theorem ptr6 : ([r24, r25] : List Rule).isEmpty = false := by decide
-/-- s.109.2.illustration.c takes its punishment from s.109.1 -/
-theorem ptr7 : ([r66] : List Rule).isEmpty = false := by decide
-/-- s.148 takes its punishment from s.147 -/
-theorem ptr8 : ([r137] : List Rule).isEmpty = false := by decide
-/-- s.189.5.explanation1 takes its punishment from s.189.3 -/
-theorem ptr9 : ([r177] : List Rule).isEmpty = false := by decide
-/-- s.199.c takes its punishment from s.64 -/
-theorem ptr10 : ([r16, r17] : List Rule).isEmpty = false := by decide
-/-- s.199.c takes its punishment from s.65 -/
-theorem ptr11 : ([r18, r19] : List Rule).isEmpty = false := by decide
-/-- s.199.c takes its punishment from s.66 -/
-theorem ptr12 : ([r20] : List Rule).isEmpty = false := by decide
-/-- s.199.c takes its punishment from s.67 -/
-theorem ptr13 : ([r21] : List Rule).isEmpty = false := by decide
-/-- s.199.c takes its punishment from s.68 -/
-theorem ptr14 : ([r22] : List Rule).isEmpty = false := by decide
-/-- s.212 takes its punishment from s.309.2 -/
-theorem ptr15 : ([] : List Rule).isEmpty = true := by decide
-/-- s.212 takes its punishment from s.309.3 -/
-theorem ptr16 : ([] : List Rule).isEmpty = true := by decide
-/-- s.212 takes its punishment from s.309.4 -/
-theorem ptr17 : ([r336] : List Rule).isEmpty = false := by decide
-/-- s.240.explanation1 takes its punishment from s.309.2 -/
-theorem ptr18 : ([] : List Rule).isEmpty = true := by decide
-/-- s.240.explanation1 takes its punishment from s.309.3 -/
-theorem ptr19 : ([] : List Rule).isEmpty = true := by decide
-/-- s.240.explanation1 takes its punishment from s.309.4 -/
-theorem ptr20 : ([r336] : List Rule).isEmpty = false := by decide
-/-- s.249.explanation1 takes its punishment from s.309.2 -/
-theorem ptr21 : ([] : List Rule).isEmpty = true := by decide
-/-- s.249.explanation1 takes its punishment from s.309.3 -/
-theorem ptr22 : ([] : List Rule).isEmpty = true := by decide
-/-- s.249.explanation1 takes its punishment from s.309.4 -/
-theorem ptr23 : ([r336] : List Rule).isEmpty = false := by decide
-/-- s.341.1 takes its punishment from s.338 -/
-theorem ptr24 : ([r401] : List Rule).isEmpty = false := by decide
-/-- s.341.2 takes its punishment from s.338 -/
-theorem ptr25 : ([r401] : List Rule).isEmpty = false := by decide
-/-- s.351.4 takes its punishment from s.351.1 -/
-theorem ptr26 : ([] : List Rule).isEmpty = true := by decide
+/-- s.103(1) is at least as severe as s.105 (murder, culpable homicide not amounting to murder) -/
+theorem wording1 : decide (maxSeverity [r61] ≤ maxSeverity [r58]) = true := by decide
+/-- s.65(1) is at least as severe as s.64(1) (rape of a woman under sixteen, rape) -/
+theorem wording2 : decide (maxSeverity [r16] ≤ maxSeverity [r18]) = true := by decide
+/-- s.65(2) is at least as severe as s.64(1) (rape of a woman under twelve, rape) -/
+theorem wording3 : decide (maxSeverity [r16] ≤ maxSeverity [r19]) = true := by decide
+/-- s.70(1) is at least as severe as s.64(1) (gang rape, rape) -/
+theorem wording4 : decide (maxSeverity [r16] ≤ maxSeverity [r24]) = true := by decide
+/-- s.117(2) is at least as severe as s.115(2) (grievous hurt, hurt) -/
+theorem wording5 : decide (maxSeverity [r84] ≤ maxSeverity [r85]) = true := by decide
+/-- s.118(1) is at least as severe as s.115(2) (hurt by dangerous weapons, hurt) -/
+theorem wording6 : decide (maxSeverity [r84] ≤ maxSeverity [r88]) = true := by decide
+/-- s.118(2) is at least as severe as s.117(2) (grievous hurt by dangerous weapons, grievous hurt) -/
+theorem wording7 : decide (maxSeverity [r85] ≤ maxSeverity [r89]) = true := by decide
+/-- s.119(1) is at least as severe as s.115(2) (hurt to extort property, hurt) -/
+theorem wording8 : decide (maxSeverity [r84] ≤ maxSeverity [r90]) = true := by decide
+/-- s.119(2) is at least as severe as s.117(2) (grievous hurt to extort property, grievous hurt) -/
+theorem wording9 : decide (maxSeverity [r85] ≤ maxSeverity [r91]) = true := by decide
+/-- s.120(1) is at least as severe as s.115(2) (hurt to extort confession, hurt) -/
+theorem wording10 : decide (maxSeverity [r84] ≤ maxSeverity [r92]) = true := by decide
+/-- s.120(2) is at least as severe as s.117(2) (grievous hurt to extort confession, grievous hurt) -/
+theorem wording11 : decide (maxSeverity [r85] ≤ maxSeverity [r93]) = true := by decide
+/-- s.121(1) is at least as severe as s.115(2) (hurt to deter a public servant, hurt) -/
+theorem wording12 : decide (maxSeverity [r84] ≤ maxSeverity [r94]) = true := by decide
+/-- s.121(2) is at least as severe as s.117(2) (grievous hurt to deter a public servant, grievous hurt) -/
+theorem wording13 : decide (maxSeverity [r85] ≤ maxSeverity [r95]) = true := by decide
+/-- s.115(2) is at least as severe as s.122(1) (hurt, hurt on grave and sudden provocation) -/
+theorem wording14 : decide (maxSeverity [r96] ≤ maxSeverity [r84]) = true := by decide
+/-- s.117(2) is at least as severe as s.122(2) (grievous hurt, grievous hurt on grave and sudden provocation) -/
+theorem wording15 : decide (maxSeverity [r97] ≤ maxSeverity [r85]) = true := by decide
+/-- s.127(2) is at least as severe as s.126(2) (wrongful confinement, wrongful restraint) -/
+theorem wording16 : decide (maxSeverity [r104] ≤ maxSeverity [r105]) = true := by decide
+/-- s.127(3) is at least as severe as s.127(2) (confinement for three days, wrongful confinement) -/
+theorem wording17 : decide (maxSeverity [r105] ≤ maxSeverity [r106]) = true := by decide
+/-- s.127(4) is at least as severe as s.127(3) (confinement for ten days, for three days) -/
+theorem wording18 : decide (maxSeverity [r106] ≤ maxSeverity [r107]) = true := by decide
+/-- s.127(7) is at least as severe as s.127(2) (confinement to extort property, wrongful confinement) -/
+theorem wording19 : decide (maxSeverity [r105] ≤ maxSeverity [r110]) = true := by decide
+/-- s.127(8) is at least as severe as s.127(2) (confinement to extort confession, wrongful confinement) -/
+theorem wording20 : decide (maxSeverity [r105] ≤ maxSeverity [r111]) = true := by decide
+/-- s.74 is at least as severe as s.131 (assault on a woman to outrage modesty, assault) -/
+theorem wording21 : decide (maxSeverity [r112] ≤ maxSeverity [r29]) = true := by decide
+/-- s.76 is at least as severe as s.131 (assault on a woman to disrobe, assault) -/
+theorem wording22 : decide (maxSeverity [r112] ≤ maxSeverity [r32]) = true := by decide
+/-- s.140(1) is at least as severe as s.137(2) (kidnapping to murder, kidnapping) -/
+theorem wording23 : decide (maxSeverity [r118] ≤ maxSeverity [r121]) = true := by decide
+/-- s.140(2) is at least as severe as s.137(2) (kidnapping for ransom, kidnapping) -/
+theorem wording24 : decide (maxSeverity [r118] ≤ maxSeverity [r122]) = true := by decide
+/-- s.140(3) is at least as severe as s.137(2) (kidnapping to confine, kidnapping) -/
+theorem wording25 : decide (maxSeverity [r118] ≤ maxSeverity [r123]) = true := by decide
+/-- s.140(4) is at least as severe as s.137(2) (kidnapping to subject to grievous hurt or slavery, kidnapping) -/
+theorem wording26 : decide (maxSeverity [r118] ≤ maxSeverity [r124]) = true := by decide
+/-- s.305(e) is at least as severe as s.303(2) (theft in a dwelling house and other places, theft) -/
+theorem wording27 : decide (maxSeverity [r323, r324] ≤ maxSeverity [r327]) = true := by decide
+/-- s.306 is at least as severe as s.303(2) (theft by clerk or servant, theft) -/
+theorem wording28 : decide (maxSeverity [r323, r324] ≤ maxSeverity [r328]) = true := by decide
+/-- s.307 is at least as severe as s.303(2) (theft after preparation for causing death or hurt, theft) -/
+theorem wording29 : decide (maxSeverity [r323, r324] ≤ maxSeverity [r329]) = true := by decide
+/-- s.309(4) is at least as severe as s.303(2) (robbery, theft) -/
+theorem wording30 : decide (maxSeverity [r323, r324] ≤ maxSeverity [r336]) = true := by decide
+/-- s.309(4) is at least as severe as s.308(2) (robbery, extortion) -/
+theorem wording31 : decide (maxSeverity [r330] ≤ maxSeverity [r336]) = true := by decide
+/-- s.309(4) is at least as severe as s.309(5) (robbery, attempt to commit robbery) -/
+theorem wording32 : decide (maxSeverity [r337] ≤ maxSeverity [r336]) = true := by decide
+/-- s.309(6) is at least as severe as s.309(4) (hurt in committing robbery, robbery) -/
+theorem wording33 : decide (maxSeverity [r336] ≤ maxSeverity [r338]) = true := by decide
+/-- s.310(2) is at least as severe as s.309(4) (dacoity, robbery) -/
+theorem wording34 : decide (maxSeverity [r336] ≤ maxSeverity [r339]) = true := by decide
+/-- s.310(3) is at least as severe as s.310(2) (dacoity with murder, dacoity) -/
+theorem wording35 : decide (maxSeverity [r339] ≤ maxSeverity [r340]) = true := by decide
+/-- s.308(5) is at least as severe as s.308(2) (extortion by fear of death or grievous hurt, extortion) -/
+theorem wording36 : decide (maxSeverity [r330] ≤ maxSeverity [r333]) = true := by decide
+/-- s.308(7) is at least as severe as s.308(2) (extortion by threat of accusation, extortion) -/
+theorem wording37 : decide (maxSeverity [r330] ≤ maxSeverity [r335]) = true := by decide
+/-- s.316(3) is at least as severe as s.316(2) (breach of trust by carrier, criminal breach of trust) -/
+theorem wording38 : decide (maxSeverity [r349] ≤ maxSeverity [r350]) = true := by decide
+/-- s.316(4) is at least as severe as s.316(2) (breach of trust by clerk or servant, criminal breach of trust) -/
+theorem wording39 : decide (maxSeverity [r349] ≤ maxSeverity [r351]) = true := by decide
+/-- s.316(5) is at least as severe as s.316(2) (breach of trust by public servant or banker, criminal breach of trust) -/
+theorem wording40 : decide (maxSeverity [r349] ≤ maxSeverity [r352]) = true := by decide
+/-- s.318(3) is at least as severe as s.318(2) (cheating causing wrongful loss to a protected person, cheating) -/
+theorem wording41 : decide (maxSeverity [r357] ≤ maxSeverity [r358]) = true := by decide
+/-- s.318(4) is at least as severe as s.318(2) (cheating and inducing delivery of property, cheating) -/
+theorem wording42 : decide (maxSeverity [r357] ≤ maxSeverity [r359]) = true := by decide
+/-- s.319(2) is at least as severe as s.318(2) (cheating by personation, cheating) -/
+theorem wording43 : decide (maxSeverity [r357] ≤ maxSeverity [r360]) = true := by decide
+/-- s.324(3) is at least as severe as s.324(2) (mischief causing loss, mischief) -/
+theorem wording44 : decide (maxSeverity [r365] ≤ maxSeverity [r366]) = true := by decide
+/-- s.324(4) is at least as severe as s.324(2) (mischief causing loss of twenty thousand rupees or more, mischief) -/
+theorem wording45 : decide (maxSeverity [r365] ≤ maxSeverity [r367]) = true := by decide
+/-- s.324(5) is at least as severe as s.324(2) (mischief causing loss of one lakh rupees or more, mischief) -/
+theorem wording46 : decide (maxSeverity [r365] ≤ maxSeverity [r368]) = true := by decide
+/-- s.324(6) is at least as severe as s.324(2) (mischief after preparation for causing death or hurt, mischief) -/
+theorem wording47 : decide (maxSeverity [r365] ≤ maxSeverity [r369]) = true := by decide
+/-- s.329(4) is at least as severe as s.329(3) (house-trespass, criminal trespass) -/
+theorem wording48 : decide (maxSeverity [r381] ≤ maxSeverity [r382]) = true := by decide
+/-- s.331(1) is at least as severe as s.329(4) (lurking house-trespass or house-breaking, house-trespass) -/
+theorem wording49 : decide (maxSeverity [r382] ≤ maxSeverity [r383]) = true := by decide
+/-- s.331(2) is at least as severe as s.331(1) (the same after sunset, the same) -/
+theorem wording50 : decide (maxSeverity [r383] ≤ maxSeverity [r384]) = true := by decide
+/-- s.331(3) is at least as severe as s.331(1) (the same to commit an offence, the same) -/
+theorem wording51 : decide (maxSeverity [r383] ≤ maxSeverity [r385]) = true := by decide
+/-- s.331(4) is at least as severe as s.331(2) (the same after sunset to commit an offence, the same after sunset) -/
+theorem wording52 : decide (maxSeverity [r384] ≤ maxSeverity [r386]) = true := by decide
+/-- s.331(5) is at least as severe as s.331(1) (the same after preparation for hurt, the same) -/
+theorem wording53 : decide (maxSeverity [r383] ≤ maxSeverity [r387]) = true := by decide
+/-- s.331(6) is at least as severe as s.331(2) (the same after sunset after preparation for hurt, the same after sunset) -/
+theorem wording54 : decide (maxSeverity [r384] ≤ maxSeverity [r388]) = true := by decide
+/-- s.331(7) is at least as severe as s.331(1) (the same causing grievous hurt, the same) -/
+theorem wording55 : decide (maxSeverity [r383] ≤ maxSeverity [r389]) = true := by decide
+/-- s.331(8) is at least as severe as s.331(2) (the same after sunset causing death or grievous hurt, the same after sunset) -/
+theorem wording56 : decide (maxSeverity [r384] ≤ maxSeverity [r390]) = true := by decide
+/-- s.336(3) is at least as severe as s.336(2) (forgery for cheating, forgery) -/
+theorem wording57 : decide (maxSeverity [r397] ≤ maxSeverity [r398]) = true := by decide
+/-- s.336(4) is at least as severe as s.336(2) (forgery to harm reputation, forgery) -/
+theorem wording58 : decide (maxSeverity [r397] ≤ maxSeverity [r399]) = true := by decide
+/-- s.337 is at least as severe as s.336(2) (forgery of a court or public record, forgery) -/
+theorem wording59 : decide (maxSeverity [r397] ≤ maxSeverity [r400]) = true := by decide
+/-- s.338 is at least as severe as s.336(2) (forgery of a valuable security or will, forgery) -/
+theorem wording60 : decide (maxSeverity [r397] ≤ maxSeverity [r401]) = true := by decide
+/-- s.351(3) is at least as severe as s.351(2) (criminal intimidation by threat of death or grievous hurt, criminal intimidation) -/
+theorem wording61 : decide (maxSeverity [r420] ≤ maxSeverity [r421]) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.66 takes its punishment from s.64.1. A rule exists there. -/
+theorem ptr1 : (rules.any (fun r => r.section_ == "64" && r.path.take 1 == ["1"])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.66 takes its punishment from s.64.2. A rule exists there. -/
+theorem ptr2 : (rules.any (fun r => r.section_ == "64" && r.path.take 1 == ["2"])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.71 takes its punishment from s.64. A rule exists there. -/
+theorem ptr3 : (rules.any (fun r => r.section_ == "64" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.71 takes its punishment from s.65. A rule exists there. -/
+theorem ptr4 : (rules.any (fun r => r.section_ == "65" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.71 takes its punishment from s.66. A rule exists there. -/
+theorem ptr5 : (rules.any (fun r => r.section_ == "66" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.71 takes its punishment from s.70. A rule exists there. -/
+theorem ptr6 : (rules.any (fun r => r.section_ == "70" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.109.2.illustration.c takes its punishment from s.109.1. A rule exists there. -/
+theorem ptr7 : (rules.any (fun r => r.section_ == "109" && r.path.take 1 == ["1"])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.148 takes its punishment from s.147. A rule exists there. -/
+theorem ptr8 : (rules.any (fun r => r.section_ == "147" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.189.5.explanation1 takes its punishment from s.189.3. A rule exists there. -/
+theorem ptr9 : (rules.any (fun r => r.section_ == "189" && r.path.take 1 == ["3"])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.199.c takes its punishment from s.64. A rule exists there. -/
+theorem ptr10 : (rules.any (fun r => r.section_ == "64" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.199.c takes its punishment from s.65. A rule exists there. -/
+theorem ptr11 : (rules.any (fun r => r.section_ == "65" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.199.c takes its punishment from s.66. A rule exists there. -/
+theorem ptr12 : (rules.any (fun r => r.section_ == "66" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.199.c takes its punishment from s.67. A rule exists there. -/
+theorem ptr13 : (rules.any (fun r => r.section_ == "67" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.199.c takes its punishment from s.68. A rule exists there. -/
+theorem ptr14 : (rules.any (fun r => r.section_ == "68" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.212.explanation1 takes its punishment from s.103. A rule exists there. -/
+theorem ptr15 : (rules.any (fun r => r.section_ == "103" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.212.explanation1 takes its punishment from s.105. A rule exists there. -/
+theorem ptr16 : (rules.any (fun r => r.section_ == "105" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.212.explanation1 takes its punishment from s.307. A rule exists there. -/
+theorem ptr17 : (rules.any (fun r => r.section_ == "307" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.212.explanation1 takes its punishment from s.309.2. No rule exists there. -/
+theorem ptr18 : (rules.any (fun r => r.section_ == "309" && r.path.take 1 == ["2"])) = false := by decide
+set_option maxRecDepth 100000 in
+/-- s.212.explanation1 takes its punishment from s.309.3. No rule exists there. -/
+theorem ptr19 : (rules.any (fun r => r.section_ == "309" && r.path.take 1 == ["3"])) = false := by decide
+set_option maxRecDepth 100000 in
+/-- s.212.explanation1 takes its punishment from s.309.4. A rule exists there. -/
+theorem ptr20 : (rules.any (fun r => r.section_ == "309" && r.path.take 1 == ["4"])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.240.explanation1 takes its punishment from s.103. A rule exists there. -/
+theorem ptr21 : (rules.any (fun r => r.section_ == "103" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.240.explanation1 takes its punishment from s.105. A rule exists there. -/
+theorem ptr22 : (rules.any (fun r => r.section_ == "105" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.240.explanation1 takes its punishment from s.307. A rule exists there. -/
+theorem ptr23 : (rules.any (fun r => r.section_ == "307" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.240.explanation1 takes its punishment from s.309.2. No rule exists there. -/
+theorem ptr24 : (rules.any (fun r => r.section_ == "309" && r.path.take 1 == ["2"])) = false := by decide
+set_option maxRecDepth 100000 in
+/-- s.240.explanation1 takes its punishment from s.309.3. No rule exists there. -/
+theorem ptr25 : (rules.any (fun r => r.section_ == "309" && r.path.take 1 == ["3"])) = false := by decide
+set_option maxRecDepth 100000 in
+/-- s.240.explanation1 takes its punishment from s.309.4. A rule exists there. -/
+theorem ptr26 : (rules.any (fun r => r.section_ == "309" && r.path.take 1 == ["4"])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.249.explanation1 takes its punishment from s.103. A rule exists there. -/
+theorem ptr27 : (rules.any (fun r => r.section_ == "103" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.249.explanation1 takes its punishment from s.105. A rule exists there. -/
+theorem ptr28 : (rules.any (fun r => r.section_ == "105" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.249.explanation1 takes its punishment from s.307. A rule exists there. -/
+theorem ptr29 : (rules.any (fun r => r.section_ == "307" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.249.explanation1 takes its punishment from s.309.2. No rule exists there. -/
+theorem ptr30 : (rules.any (fun r => r.section_ == "309" && r.path.take 1 == ["2"])) = false := by decide
+set_option maxRecDepth 100000 in
+/-- s.249.explanation1 takes its punishment from s.309.3. No rule exists there. -/
+theorem ptr31 : (rules.any (fun r => r.section_ == "309" && r.path.take 1 == ["3"])) = false := by decide
+set_option maxRecDepth 100000 in
+/-- s.249.explanation1 takes its punishment from s.309.4. A rule exists there. -/
+theorem ptr32 : (rules.any (fun r => r.section_ == "309" && r.path.take 1 == ["4"])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.341.1 takes its punishment from s.338. A rule exists there. -/
+theorem ptr33 : (rules.any (fun r => r.section_ == "338" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.341.2 takes its punishment from s.338. A rule exists there. -/
+theorem ptr34 : (rules.any (fun r => r.section_ == "338" && r.path.take 0 == [])) = true := by decide
+set_option maxRecDepth 100000 in
+/-- s.351.4 takes its punishment from s.351.1. No rule exists there. -/
+theorem ptr35 : (rules.any (fun r => r.section_ == "351" && r.path.take 1 == ["1"])) = false := by decide
 set_option maxRecDepth 100000 in
 /-- Rules that fall outside every grade of sections 249 and 259, by section and path. -/
-theorem tierGap : (rules.filter Rule.inTierGap).map (fun r => (r.section_, r.path)) = [("55", []), ("99", []), ("331", ["6"])] := by decide
+theorem tierGap : (rules.filter Rule.inTierGap).map (fun r => (r.section_, r.path)) = [("55", []), ("99", []), ("309", ["4"]), ("331", ["4"]), ("331", ["6"])] := by decide
 end IndiaCode.Bns

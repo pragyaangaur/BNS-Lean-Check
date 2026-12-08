@@ -190,6 +190,20 @@
    "ok": true
   },
   {
+   "section": "2",
+   "parent": [
+    "28",
+    "explanation1"
+   ],
+   "kind": "clause",
+   "labels": [
+    "a",
+    "b",
+    "c"
+   ],
+   "ok": true
+  },
+  {
    "section": "3",
    "parent": [],
    "kind": "sub",
@@ -242,7 +256,9 @@
   },
   {
    "section": "5",
-   "parent": [],
+   "parent": [
+    "explanation1"
+   ],
    "kind": "clause",
    "labels": [
     "a",
@@ -346,7 +362,9 @@
   },
   {
    "section": "27",
-   "parent": [],
+   "parent": [
+    "proviso1"
+   ],
    "kind": "clause",
    "labels": [
     "a",
@@ -369,7 +387,9 @@
   },
   {
    "section": "30",
-   "parent": [],
+   "parent": [
+    "proviso1"
+   ],
    "kind": "clause",
    "labels": [
     "a",
@@ -714,6 +734,21 @@
    "ok": true
   },
   {
+   "section": "64",
+   "parent": [
+    "2",
+    "explanation1"
+   ],
+   "kind": "clause",
+   "labels": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "ok": true
+  },
+  {
    "section": "65",
    "parent": [],
    "kind": "sub",
@@ -871,6 +906,19 @@
    "kind": "subclause",
    "labels": [
     "i",
+    "ii"
+   ],
+   "ok": true
+  },
+  {
+   "section": "78",
+   "parent": [
+    "1",
+    "proviso1"
+   ],
+   "kind": "subclause",
+   "labels": [
+    "i",
     "ii",
     "iii"
    ],
@@ -1010,13 +1058,39 @@
   },
   {
    "section": "101",
-   "parent": [],
+   "parent": [
+    "exception1",
+    "proviso1"
+   ],
+   "kind": "clause",
+   "labels": [
+    "a",
+    "b",
+    "c"
+   ],
+   "ok": true
+  },
+  {
+   "section": "101",
+   "parent": [
+    "exception1"
+   ],
    "kind": "explanation",
    "labels": [
-    "1",
     "1"
    ],
-   "ok": false
+   "ok": true
+  },
+  {
+   "section": "101",
+   "parent": [
+    "exception4"
+   ],
+   "kind": "explanation",
+   "labels": [
+    "1"
+   ],
+   "ok": true
   },
   {
    "section": "103",
@@ -1088,7 +1162,8 @@
   {
    "section": "111",
    "parent": [
-    "1"
+    "1",
+    "explanation1"
    ],
    "kind": "subclause",
    "labels": [
@@ -1183,6 +1258,19 @@
    "kind": "explanation",
    "labels": [
     "1"
+   ],
+   "ok": true
+  },
+  {
+   "section": "113",
+   "parent": [
+    "1",
+    "explanation1"
+   ],
+   "kind": "clause",
+   "labels": [
+    "a",
+    "b"
    ],
    "ok": true
   },
@@ -1379,7 +1467,9 @@
   },
   {
    "section": "128",
-   "parent": [],
+   "parent": [
+    "proviso1"
+   ],
    "kind": "clause",
    "labels": [
     "a",
@@ -1409,7 +1499,9 @@
   },
   {
    "section": "131",
-   "parent": [],
+   "parent": [
+    "explanation1"
+   ],
    "kind": "clause",
    "labels": [
     "a",
@@ -2201,7 +2293,9 @@
   },
   {
    "section": "269",
-   "parent": [],
+   "parent": [
+    "explanation1"
+   ],
    "kind": "clause",
    "labels": [
     "a",
@@ -2238,6 +2332,20 @@
    "section": "294",
    "parent": [
     "2",
+    "exception1"
+   ],
+   "kind": "clause",
+   "labels": [
+    "a",
+    "b"
+   ],
+   "ok": true
+  },
+  {
+   "section": "294",
+   "parent": [
+    "2",
+    "exception1",
     "a"
    ],
    "kind": "subclause",
@@ -2251,6 +2359,7 @@
    "section": "294",
    "parent": [
     "2",
+    "exception1",
     "b"
    ],
    "kind": "subclause",
@@ -2624,7 +2733,9 @@
   },
   {
    "section": "335",
-   "parent": [],
+   "parent": [
+    "A"
+   ],
    "kind": "subclause",
    "labels": [
     "i",
@@ -2818,11 +2929,33 @@
     "1",
     "2",
     "3",
-    "4",
+    "4"
+   ],
+   "ok": true
+  },
+  {
+   "section": "356",
+   "parent": [
     "1",
+    "exception4"
+   ],
+   "kind": "explanation",
+   "labels": [
     "1"
    ],
-   "ok": false
+   "ok": true
+  },
+  {
+   "section": "356",
+   "parent": [
+    "1",
+    "exception6"
+   ],
+   "kind": "explanation",
+   "labels": [
+    "1"
+   ],
+   "ok": true
   },
   {
    "section": "358",

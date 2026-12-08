@@ -54,7 +54,9 @@
  {
   "check": "punishment points to a provision with no punishment",
   "section": "212",
-  "path": [],
+  "path": [
+   "explanation1"
+  ],
   "target": [
    "309",
    "2"
@@ -64,7 +66,9 @@
  {
   "check": "punishment points to a provision with no punishment",
   "section": "212",
-  "path": [],
+  "path": [
+   "explanation1"
+  ],
   "target": [
    "309",
    "3"
@@ -142,6 +146,22 @@
   "section": "99",
   "path": [],
   "text": "Whoever buys, hires or otherwise obtains possession of any child with intent that such child shall at any age be employed or used for the purpose of prostitution or illicit intercourse with any person or for any unlawful and immoral purpose, or knowing it to be likely that such child will at any age be employed or used for any such purpose, shall be punished with imprisonment of either description for a term which shall not be less than seven years but which may extend to fourteen years, and shall also be liable to fine."
+ },
+ {
+  "check": "outside the grades of sections 249 and 259",
+  "section": "309",
+  "path": [
+   "4"
+  ],
+  "text": "(4) Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine; and, if the robbery be committed on the highway between sunset and sunrise, the imprisonment may be extended to fourteen years."
+ },
+ {
+  "check": "outside the grades of sections 249 and 259",
+  "section": "331",
+  "path": [
+   "4"
+  ],
+  "text": "(4) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and, if the offence intended to be committed is theft, the term of the imprisonment may be extended to fourteen years."
  },
  {
   "check": "outside the grades of sections 249 and 259",

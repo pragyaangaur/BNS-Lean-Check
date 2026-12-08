@@ -643,6 +643,7 @@
     {
      "path": [
       "28",
+      "explanation1",
       "a"
      ],
      "kind": "clause",
@@ -651,6 +652,7 @@
     {
      "path": [
       "28",
+      "explanation1",
       "b"
      ],
      "kind": "clause",
@@ -659,6 +661,7 @@
     {
      "path": [
       "28",
+      "explanation1",
       "c"
      ],
      "kind": "clause",
@@ -832,6 +835,19 @@
        "scope": "local"
       }
      ]
+    },
+    {
+     "from": [
+      "2",
+      "24",
+      "a"
+     ],
+     "prov": 40,
+     "kind": "chapter",
+     "raw": "Chapter III",
+     "chapter": "III",
+     "this": false,
+     "targets": []
     },
     {
      "from": [
@@ -1584,6 +1600,7 @@
     },
     {
      "path": [
+      "explanation1",
       "a"
      ],
      "kind": "clause",
@@ -1591,6 +1608,7 @@
     },
     {
      "path": [
+      "explanation1",
       "b"
      ],
      "kind": "clause",
@@ -1909,7 +1927,30 @@
     }
    ],
    "text": "Whoever, having been convicted by a Court in India, of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years.",
-   "refs": []
+   "refs": [
+    {
+     "from": [
+      "13"
+     ],
+     "prov": 0,
+     "kind": "chapter",
+     "raw": "Chapter X",
+     "chapter": "X",
+     "this": false,
+     "targets": []
+    },
+    {
+     "from": [
+      "13"
+     ],
+     "prov": 0,
+     "kind": "chapter",
+     "raw": "Chapter XVII",
+     "chapter": "XVII",
+     "this": false,
+     "targets": []
+    }
+   ]
   },
   {
    "num": "14",
@@ -2235,6 +2276,7 @@
     },
     {
      "path": [
+      "proviso1",
       "a"
      ],
      "kind": "clause",
@@ -2242,6 +2284,7 @@
     },
     {
      "path": [
+      "proviso1",
       "b"
      ],
      "kind": "clause",
@@ -2249,6 +2292,7 @@
     },
     {
      "path": [
+      "proviso1",
       "c"
      ],
      "kind": "clause",
@@ -2256,6 +2300,7 @@
     },
     {
      "path": [
+      "proviso1",
       "d"
      ],
      "kind": "clause",
@@ -2386,6 +2431,7 @@
     },
     {
      "path": [
+      "proviso1",
       "a"
      ],
      "kind": "clause",
@@ -2393,6 +2439,7 @@
     },
     {
      "path": [
+      "proviso1",
       "b"
      ],
      "kind": "clause",
@@ -2400,6 +2447,7 @@
     },
     {
      "path": [
+      "proviso1",
       "c"
      ],
      "kind": "clause",
@@ -2407,6 +2455,7 @@
     },
     {
      "path": [
+      "proviso1",
       "d"
      ],
      "kind": "clause",
@@ -4043,13 +4092,17 @@
      "text": "Provided that a woman who does not physically resist to the act of penetration shall not by the reason only of that fact, be regarded as consenting to the sexual activity."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "exception1"
+     ],
+     "kind": "exception",
      "text": "Exception 1. - A medical procedure or intervention shall not constitute rape."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "exception2"
+     ],
+     "kind": "exception",
      "text": "Exception 2. - Sexual intercourse or sexual acts by a man with his own wife, the wife not being under eighteen years of age, is not rape."
     }
    ],
@@ -4217,6 +4270,7 @@
     {
      "path": [
       "2",
+      "explanation1",
       "a"
      ],
      "kind": "clause",
@@ -4225,6 +4279,7 @@
     {
      "path": [
       "2",
+      "explanation1",
       "b"
      ],
      "kind": "clause",
@@ -4233,6 +4288,7 @@
     {
      "path": [
       "2",
+      "explanation1",
       "c"
      ],
      "kind": "clause",
@@ -4241,6 +4297,7 @@
     {
      "path": [
       "2",
+      "explanation1",
       "d"
      ],
      "kind": "clause",
@@ -4416,6 +4473,22 @@
       {
        "path": [
         "63",
+        "b"
+       ],
+       "range": true,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "63",
+        "c"
+       ],
+       "range": true,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "63",
         "d"
        ],
        "range": true,
@@ -4532,6 +4605,22 @@
       {
        "path": [
         "63",
+        "b"
+       ],
+       "range": true,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "63",
+        "c"
+       ],
+       "range": true,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "63",
         "d"
        ],
        "range": true,
@@ -4564,11 +4653,12 @@
      ],
      "prov": 6,
      "kind": "internal",
-     "raw": "section 63",
+     "raw": "Explanation 1 to section 63",
      "targets": [
       {
        "path": [
-        "63"
+        "63",
+        "explanation1"
        ],
        "range": false,
        "scope": "act"
@@ -4582,39 +4672,24 @@
      ],
      "prov": 8,
      "kind": "internal",
-     "raw": "clauses (b) and (d)",
-     "targets": [
-      {
-       "path": [
-        "68",
-        "b"
-       ],
-       "range": false,
-       "scope": "local"
-      },
-      {
-       "path": [
-        "68",
-        "d"
-       ],
-       "range": false,
-       "scope": "local"
-      }
-     ]
-    },
-    {
-     "from": [
-      "68",
-      "explanation4"
-     ],
-     "prov": 8,
-     "kind": "internal",
-     "raw": "sub-section (2) of section 64",
+     "raw": "clauses (b) and (d) of the Explanation to sub-section (2) of section 64",
      "targets": [
       {
        "path": [
         "64",
-        "2"
+        "2",
+        "explanation1",
+        "b"
+       ],
+       "range": false,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "64",
+        "2",
+        "explanation1",
+        "d"
        ],
        "range": false,
        "scope": "act"
@@ -5286,6 +5361,7 @@
     {
      "path": [
       "1",
+      "proviso1",
       "i"
      ],
      "kind": "subclause",
@@ -5294,6 +5370,7 @@
     {
      "path": [
       "1",
+      "proviso1",
       "ii"
      ],
      "kind": "subclause",
@@ -5302,6 +5379,7 @@
     {
      "path": [
       "1",
+      "proviso1",
       "iii"
      ],
      "kind": "subclause",
@@ -5404,9 +5482,10 @@
     },
     {
      "path": [
-      "1"
+      "1",
+      "exception1"
      ],
-     "kind": "text",
+     "kind": "exception",
      "text": "Exception. - This sub-section does not extend to any person whose marriage with such husband or wife has been declared void by a Court of competent jurisdiction, nor to any person who contracts a marriage during the life of a former husband or wife, if such husband or wife, at the time of the subsequent marriage, shall have been continually absent from such person for the space of seven years, and shall not have been heard of by such person as being alive within that time provided the person contracting such subsequent marriage shall, before such marriage takes place, inform the person with whom such marriage is contracted of the real state of facts so far as the same are within his or her knowledge."
     },
     {
@@ -5999,13 +6078,14 @@
     },
     {
      "path": [
-      "illustration"
+      "exception1"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 1. - Culpable homicide is not murder if the offender, whilst deprived of the power of self-control by grave and sudden provocation, causes the death of the person who gave the provocation or causes the death of any other person by mistake or accident:"
     },
     {
      "path": [
+      "exception1",
       "proviso1"
      ],
      "kind": "proviso",
@@ -6013,6 +6093,8 @@
     },
     {
      "path": [
+      "exception1",
+      "proviso1",
       "a"
      ],
      "kind": "clause",
@@ -6020,6 +6102,8 @@
     },
     {
      "path": [
+      "exception1",
+      "proviso1",
       "b"
      ],
      "kind": "clause",
@@ -6027,6 +6111,8 @@
     },
     {
      "path": [
+      "exception1",
+      "proviso1",
       "c"
      ],
      "kind": "clause",
@@ -6034,6 +6120,7 @@
     },
     {
      "path": [
+      "exception1",
       "explanation1"
      ],
      "kind": "explanation",
@@ -6041,6 +6128,7 @@
     },
     {
      "path": [
+      "exception1",
       "illustration"
      ],
      "kind": "illustration",
@@ -6048,6 +6136,7 @@
     },
     {
      "path": [
+      "exception1",
       "illustration",
       "a"
      ],
@@ -6056,6 +6145,7 @@
     },
     {
      "path": [
+      "exception1",
       "illustration",
       "b"
      ],
@@ -6064,6 +6154,7 @@
     },
     {
      "path": [
+      "exception1",
       "illustration",
       "c"
      ],
@@ -6072,6 +6163,7 @@
     },
     {
      "path": [
+      "exception1",
       "illustration",
       "d"
      ],
@@ -6080,6 +6172,7 @@
     },
     {
      "path": [
+      "exception1",
       "illustration",
       "e"
      ],
@@ -6088,6 +6181,7 @@
     },
     {
      "path": [
+      "exception1",
       "illustration",
       "f"
      ],
@@ -6096,13 +6190,14 @@
     },
     {
      "path": [
-      "illustration"
+      "exception2"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 2. - Culpable homicide is not murder if the offender in the exercise in good faith of the right of private defence of person or property, exceeds the power given to him by law and causes the death of the person against whom he is exercising such right of defence without premeditation, and without any intention of doing more harm than is necessary for the purpose of such defence."
     },
     {
      "path": [
+      "exception2",
       "illustration"
      ],
      "kind": "illustration",
@@ -6110,6 +6205,7 @@
     },
     {
      "path": [
+      "exception2",
       "illustration"
      ],
      "kind": "illustration",
@@ -6117,32 +6213,36 @@
     },
     {
      "path": [
-      "illustration"
+      "exception3"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 3. - Culpable homicide is not murder if the offender, being a public servant or aiding a public servant acting for the advancement of public justice, exceeds the powers given to him by law, and causes death by doing an act which he, in good faith, believes to be lawful and necessary for the due discharge of his duty as such public servant and without ill-will towards the person whose death is caused."
     },
     {
      "path": [
-      "illustration"
+      "exception4"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 4. - Culpable homicide is not murder if it is committed without premeditation in a sudden fight in the heat of passion upon a sudden quarrel and without the offender's having taken undue advantage or acted in a cruel or unusual manner."
     },
     {
      "path": [
+      "exception4",
       "explanation1"
      ],
      "kind": "explanation",
      "text": "Explanation. - It is immaterial in such cases which party offers the provocation or commits the first assault."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "exception5"
+     ],
+     "kind": "exception",
      "text": "Exception 5. - Culpable homicide is not murder when the person whose death is caused, being above the age of eighteen years, suffers death or takes the risk of death with his own consent."
     },
     {
      "path": [
+      "exception5",
       "illustration"
      ],
      "kind": "illustration",
@@ -6150,6 +6250,7 @@
     },
     {
      "path": [
+      "exception5",
       "illustration"
      ],
      "kind": "illustration",
@@ -6442,6 +6543,7 @@
     {
      "path": [
       "1",
+      "explanation1",
       "i"
      ],
      "kind": "subclause",
@@ -6450,6 +6552,7 @@
     {
      "path": [
       "1",
+      "explanation1",
       "ii"
      ],
      "kind": "subclause",
@@ -6458,6 +6561,7 @@
     {
      "path": [
       "1",
+      "explanation1",
       "iii"
      ],
      "kind": "subclause",
@@ -6656,6 +6760,7 @@
     {
      "path": [
       "1",
+      "explanation1",
       "a"
      ],
      "kind": "clause",
@@ -6664,6 +6769,7 @@
     {
      "path": [
       "1",
+      "explanation1",
       "b"
      ],
      "kind": "clause",
@@ -7237,11 +7343,13 @@
      ],
      "prov": 2,
      "kind": "internal",
-     "raw": "section 101",
+     "raw": "proviso as Exception 1 of section 101",
      "targets": [
       {
        "path": [
-        "101"
+        "101",
+        "exception1",
+        "proviso1"
        ],
        "range": false,
        "scope": "act"
@@ -7368,14 +7476,16 @@
     },
     {
      "path": [
-      "1"
+      "1",
+      "exception1"
      ],
-     "kind": "text",
+     "kind": "exception",
      "text": "Exception. - The obstruction of a private way over land or water which a person in good faith believes himself to have a lawful right to obstruct, is not an offence within the meaning of this section."
     },
     {
      "path": [
       "1",
+      "exception1",
       "illustration"
      ],
      "kind": "illustration",
@@ -7384,6 +7494,7 @@
     {
      "path": [
       "1",
+      "exception1",
       "illustration"
      ],
      "kind": "illustration",
@@ -7489,7 +7600,20 @@
     }
    ],
    "text": "(1) Whoever wrongfully restrains any person in such a manner as to prevent that person from proceedings beyond certain circumscribing limits, is said \"wrongfully to confine\" that person. Illustrations. (a) A causes Z to go within a walled space, and locks Z in. Z is thus prevented from proceeding in any direction beyond the circumscribing line of wall. A wrongfully confines Z. (b) A places men with firearms at the outlets of a building, and tells Z that they will fire at Z if Z attempts to leave the building. A wrongfully confines Z. (2) Whoever wrongfully confines any person shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both. (3) Whoever wrongfully confines any person for three days, or more, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to ten thousand rupees, or with both. (4) Whoever wrongfully confines any person for ten days or more, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine which shall not be less than ten thousand rupees. (5) Whoever keeps any person in wrongful confinement, knowing that a writ for the liberation of that person has been duly issued, shall be punished with imprisonment of either description for a term which may extend to two years in addition to any term of imprisonment to which he may be liable under any other section of this Chapter and shall also be liable to fine. (6) Whoever wrongfully confines any person in such manner as to indicate an intention that the confinement of such person may not be known to any person interested in the person so confined, or to any public servant, or that the place of such confinement may not be known to or discovered by any such person or public servant as hereinbefore mentioned, shall be punished with imprisonment of either description for a term which may extend to three years in addition to any other punishment to which he may be liable for such wrongful confinement and shall also be liable to fine. (7) Whoever wrongfully confines any person for the purpose of extorting from the person confined, or from any person interested in the person confined, any property or valuable security or of constraining the person confined or any person interested in such person to do anything illegal or to give any information which may facilitate the commission of an offence, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine. (8) Whoever wrongfully confines any person for the purpose of extorting from the person confined or any person interested in the person confined any confession or any information which may lead to the detection of an offence or misconduct, or for the purpose of constraining the person confined or any person interested in the person confined to restore or to cause the restoration of any property or valuable security or to satisfy any claim or demand, or to give information which may lead to the restoration of any property or valuable security, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
-   "refs": []
+   "refs": [
+    {
+     "from": [
+      "127",
+      "5"
+     ],
+     "prov": 7,
+     "kind": "chapter",
+     "raw": "this Chapter",
+     "chapter": "VI",
+     "this": true,
+     "targets": []
+    }
+   ]
   },
   {
    "num": "128",
@@ -7510,6 +7634,7 @@
     },
     {
      "path": [
+      "proviso1",
       "a"
      ],
      "kind": "clause",
@@ -7517,6 +7642,7 @@
     },
     {
      "path": [
+      "proviso1",
       "b"
      ],
      "kind": "clause",
@@ -7524,6 +7650,7 @@
     },
     {
      "path": [
+      "proviso1",
       "c"
      ],
      "kind": "clause",
@@ -7689,6 +7816,7 @@
     },
     {
      "path": [
+      "explanation1",
       "a"
      ],
      "kind": "clause",
@@ -7696,6 +7824,7 @@
     },
     {
      "path": [
+      "explanation1",
       "b"
      ],
      "kind": "clause",
@@ -7703,6 +7832,7 @@
     },
     {
      "path": [
+      "explanation1",
       "c"
      ],
      "kind": "clause",
@@ -7853,9 +7983,10 @@
     },
     {
      "path": [
-      "1"
+      "1",
+      "exception1"
      ],
-     "kind": "text",
+     "kind": "exception",
      "text": "Exception. - This clause does not extend to the act of any person who in good faith believes himself to be the father of an illegitimate child, or who in good faith believes himself to be entitled to the lawful custody of such child, unless such act is committed for an immoral or unlawful purpose."
     },
     {
@@ -8536,8 +8667,10 @@
      "text": "Whoever, except as hereinafter excepted, knowing or having reason to believe that an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, has deserted, harbours such officer, soldier, sailor or airman, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine or with both."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "exception1"
+     ],
+     "kind": "exception",
      "text": "Exception. - This provision does not extend to the case in which the harbour is given by the spouse of the deserter."
     }
    ],
@@ -8584,7 +8717,19 @@
     }
    ],
    "text": "No person subject to the Air Force Act, 1950 (45 of 1950), the Army Act, 1950 (46 of 1950) and the Navy Act, 1957 (62 of 1957), or shall be subject to punishment under this Sanhita for any of the offences defined in this Chapter.",
-   "refs": []
+   "refs": [
+    {
+     "from": [
+      "167"
+     ],
+     "prov": 0,
+     "kind": "chapter",
+     "raw": "this Chapter",
+     "chapter": "VIII",
+     "this": true,
+     "targets": []
+    }
+   ]
   },
   {
    "num": "168",
@@ -8626,7 +8771,19 @@
     }
    ],
    "text": "For the purposes of this Chapter- (a) \"candidate\" means a person who has been nominated as a candidate at any election; (b) \"electoral right\" means the right of a person to stand, or not to stand as, or to withdraw from being, a candidate or to vote or refrain from voting at an election.",
-   "refs": []
+   "refs": [
+    {
+     "from": [
+      "169"
+     ],
+     "prov": 0,
+     "kind": "chapter",
+     "raw": "this Chapter",
+     "chapter": "IX",
+     "this": true,
+     "targets": []
+    }
+   ]
   },
   {
    "num": "170",
@@ -8935,6 +9092,18 @@
    ],
    "text": "Whoever counterfeits, or knowingly performs any part of the process of counterfeiting, any coin, stamp issued by Government for the purpose of revenue, currency-note or bank-note, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. Explanation. - For the purposes of this Chapter,- (1) the expression \"bank-note\" means a promissory note or engagement for the payment of money to bearer on demand issued by any person carrying on the business of banking in any part of the world, or issued by or under the authority of any State or Sovereign Power, and intended to be used as equivalent to, or as a substitute for money; (2) \"coin\" shall have the same meaning as assigned to it in section 2 of the Coinage Act, 2011 (11 of 2011) and includes metal used for the time being as money and is stamped and issued by or under the authority of any State or Sovereign Power intended to be so used; (3) a person commits the offence of \"counterfeiting Government stamp\" who counterfeits by causing a genuine stamp of one denomination to appear like a genuine stamp of a different denomination; (4) a person commits the offence of counterfeiting coin who intending to practise deception, or knowing it to be likely that deception will thereby be practised, causes a genuine coin to appear like a different coin; and (5) the offence of \"counterfeiting coin\" includes diminishing the weight or alteration of the composition, or alteration of the appearance of the coin.",
    "refs": [
+    {
+     "from": [
+      "178",
+      "explanation1"
+     ],
+     "prov": 1,
+     "kind": "chapter",
+     "raw": "this Chapter",
+     "chapter": "X",
+     "this": true,
+     "targets": []
+    },
     {
      "from": [
       "178",
@@ -10481,7 +10650,9 @@
      "text": "Explanation."
     },
     {
-     "path": [],
+     "path": [
+      "explanation1"
+     ],
      "kind": "text",
      "text": "In section 211 and in this section the word \"offence\" include any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and the word \"offender\" includes any person who is alleged to have been guilty of any such act."
     }
@@ -10490,7 +10661,40 @@
    "refs": [
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
+     ],
+     "prov": 7,
+     "kind": "internal",
+     "raw": "following sections, namely, 103, 105, 307",
+     "targets": [
+      {
+       "path": [
+        "103"
+       ],
+       "range": false,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "105"
+       ],
+       "range": false,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "307"
+       ],
+       "range": false,
+       "scope": "act"
+      }
+     ]
+    },
+    {
+     "from": [
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10507,7 +10711,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10541,7 +10746,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10558,7 +10764,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10600,7 +10807,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10631,7 +10839,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10657,7 +10866,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10674,7 +10884,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10716,7 +10927,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10733,7 +10945,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -10759,7 +10972,8 @@
     },
     {
      "from": [
-      "212"
+      "212",
+      "explanation1"
      ],
      "prov": 7,
      "kind": "internal",
@@ -11604,6 +11818,38 @@
      ],
      "prov": 1,
      "kind": "internal",
+     "raw": "following sections, namely, 103, 105, 307",
+     "targets": [
+      {
+       "path": [
+        "103"
+       ],
+       "range": false,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "105"
+       ],
+       "range": false,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "307"
+       ],
+       "range": false,
+       "scope": "act"
+      }
+     ]
+    },
+    {
+     "from": [
+      "240",
+      "explanation1"
+     ],
+     "prov": 1,
+     "kind": "internal",
      "raw": "sections 238 and 239",
      "targets": [
       {
@@ -12082,12 +12328,15 @@
      "text": "Explanation. - \"Offence\" in this section includes any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and every such act shall, for the purposes of this section, be deemed to be punishable as if the accused person had been guilty of it in India."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "exception1"
+     ],
+     "kind": "exception",
      "text": "Exception. - This section shall not extend to any case in which the harbour or concealment is by the spouse of the offender."
     },
     {
      "path": [
+      "exception1",
       "illustration"
      ],
      "kind": "illustration",
@@ -12095,6 +12344,7 @@
     },
     {
      "path": [
+      "exception1",
       "illustration"
      ],
      "kind": "illustration",
@@ -12103,6 +12353,38 @@
    ],
    "text": "Whenever an offence has been committed, whoever harbours or conceals a person whom he knows or has reason to believe to be the offender, with the intention of screening him from legal punishment shall,- (a) if the offence is punishable with death, be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; (b) if the offence is punishable with imprisonment for life, or with imprisonment which may extend to ten years, be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; (c) if the offence is punishable with imprisonment which may extend to one year, and not to ten years, be punished with imprisonment of the description provided for the offence for a term which may extend to one-fourth part of the longest term of imprisonment provided for the offence, or with fine, or with both. Explanation. - \"Offence\" in this section includes any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and every such act shall, for the purposes of this section, be deemed to be punishable as if the accused person had been guilty of it in India. Exception. - This section shall not extend to any case in which the harbour or concealment is by the spouse of the offender. Illustration. A, knowing that B has committed dacoity, knowingly conceals B in order to screen him from legal punishment. Here, as B is liable to imprisonment for life, A is liable to imprisonment of either description for a term not exceeding three years, and is also liable to fine.",
    "refs": [
+    {
+     "from": [
+      "249",
+      "explanation1"
+     ],
+     "prov": 4,
+     "kind": "internal",
+     "raw": "following sections, namely, 103, 105, 307",
+     "targets": [
+      {
+       "path": [
+        "103"
+       ],
+       "range": false,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "105"
+       ],
+       "range": false,
+       "scope": "act"
+      },
+      {
+       "path": [
+        "307"
+       ],
+       "range": false,
+       "scope": "act"
+      }
+     ]
+    },
     {
      "from": [
       "249",
@@ -12452,9 +12734,9 @@
     },
     {
      "path": [
-      "c"
+      "exception1"
      ],
-     "kind": "text",
+     "kind": "exception",
      "text": "Exception. - The provisions of this section and section 250 do not extend to any case in which the offence may lawfully be compounded."
     }
    ],
@@ -12463,7 +12745,7 @@
     {
      "from": [
       "251",
-      "c"
+      "exception1"
      ],
      "prov": 4,
      "kind": "internal",
@@ -12533,8 +12815,10 @@
      "text": "Explanation. - \"Offence\" in this section includes also any act or omission of which a person is alleged to have been guilty out of India, which, if he had been guilty of it in India, would have been punishable as an offence, and for which he is, under any law relating to extradition, or otherwise, liable to be apprehended or detained in custody in India, and every such act or omission shall, for the purposes of this section, be deemed to be punishable as if the accused person had been guilty of it in India."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "exception1"
+     ],
+     "kind": "exception",
      "text": "Exception. - The provisions of this section do not extend to the case in which the harbour or concealment is by the spouse of the person to be apprehended."
     }
    ],
@@ -12559,8 +12843,10 @@
      "text": "Explanation. - For the purposes of this section it is immaterial whether the robbery or dacoity is intended to be committed, or has been committed, within or without India."
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "exception1"
+     ],
+     "kind": "exception",
      "text": "Exception. - The provisions of this section do not extend to the case in which the harbour is by the spouse of the offender."
     }
    ],
@@ -12967,6 +13253,7 @@
     },
     {
      "path": [
+      "explanation1",
       "a"
      ],
      "kind": "clause",
@@ -12974,6 +13261,7 @@
     },
     {
      "path": [
+      "explanation1",
       "b"
      ],
      "kind": "clause",
@@ -13381,14 +13669,15 @@
     {
      "path": [
       "2",
-      "e"
+      "exception1"
      ],
-     "kind": "text",
+     "kind": "exception",
      "text": "Exception. - This section does not extend to -"
     },
     {
      "path": [
       "2",
+      "exception1",
       "a"
      ],
      "kind": "clause",
@@ -13397,6 +13686,7 @@
     {
      "path": [
       "2",
+      "exception1",
       "a",
       "i"
      ],
@@ -13406,6 +13696,7 @@
     {
      "path": [
       "2",
+      "exception1",
       "a",
       "ii"
      ],
@@ -13415,6 +13706,7 @@
     {
      "path": [
       "2",
+      "exception1",
       "b"
      ],
      "kind": "clause",
@@ -13423,6 +13715,7 @@
     {
      "path": [
       "2",
+      "exception1",
       "b",
       "i"
      ],
@@ -13432,6 +13725,7 @@
     {
      "path": [
       "2",
+      "exception1",
       "b",
       "ii"
      ],
@@ -14338,12 +14632,16 @@
      "text": "Explanation 2. - A person who finds property not in the possession of any other person, and takes such property for the purpose of protecting it for, or of restoring it to, the owner, does not take or misappropriate it dishonestly, and is not guilty of an offence; but he is guilty of the offence above defined, if he appropriates it to his own use, when he knows or has the means of discovering the owner, or before he has used reasonable means to discover and give notice to the owner and has kept the property a reasonable time to enable the owner to claim it."
     },
     {
-     "path": [],
+     "path": [
+      "explanation2"
+     ],
      "kind": "text",
      "text": "What are reasonable means or what is a reasonable time in such a case, is a question of fact."
     },
     {
-     "path": [],
+     "path": [
+      "explanation2"
+     ],
      "kind": "text",
      "text": "It is not necessary that the finder should know who is the owner of the property, or that any particular person is the owner of it; it is sufficient if, at the time of appropriating it, he does not believe it to be his own property, or in good faith believe that the real owner cannot be found."
     },
@@ -15500,12 +15798,15 @@
      "text": "A person is said to make a false document or false electronic record-"
     },
     {
-     "path": [],
-     "kind": "text",
+     "path": [
+      "A"
+     ],
+     "kind": "part",
      "text": "(A) Who dishonestly or fraudulently-"
     },
     {
      "path": [
+      "A",
       "i"
      ],
      "kind": "subclause",
@@ -15513,6 +15814,7 @@
     },
     {
      "path": [
+      "A",
       "ii"
      ],
      "kind": "subclause",
@@ -15520,6 +15822,7 @@
     },
     {
      "path": [
+      "A",
       "iii"
      ],
      "kind": "subclause",
@@ -15527,6 +15830,7 @@
     },
     {
      "path": [
+      "A",
       "iv"
      ],
      "kind": "subclause",
@@ -15534,16 +15838,16 @@
     },
     {
      "path": [
-      "iv"
+      "B"
      ],
-     "kind": "text",
+     "kind": "part",
      "text": "(B) Who without lawful authority, dishonestly or fraudulently, by cancellation or otherwise, alters a document or an electronic record in any material part thereof, after it has been made, executed or affixed with electronic signature either by himself or by any other person, whether such person be living or dead at the time of such alteration; or"
     },
     {
      "path": [
-      "iv"
+      "C"
      ],
-     "kind": "text",
+     "kind": "part",
      "text": "(C) Who dishonestly or fraudulently causes any person to sign, seal, execute or alter a document or an electronic record or to affix his electronic signature on any electronic record knowing that such person by reason of unsoundness of mind or intoxication cannot, or that by reason of deception practised upon him, he does not know the contents of the document or electronic record or the nature of the alteration."
     },
     {
@@ -15948,6 +16252,18 @@
        "scope": "act"
       }
      ]
+    },
+    {
+     "from": [
+      "341",
+      "2"
+     ],
+     "prov": 1,
+     "kind": "chapter",
+     "raw": "this Chapter",
+     "chapter": "XVIII",
+     "this": true,
+     "targets": []
     },
     {
      "from": [
@@ -16389,9 +16705,10 @@
     },
     {
      "path": [
-      "3"
+      "3",
+      "exception1"
      ],
-     "kind": "text",
+     "kind": "exception",
      "text": "Exception. - It does not amount to an offence, within the meaning of this section, when the person making, publishing or circulating any such statement, false information, rumour or report, has reasonable grounds for believing that such statement, false information, rumour or report is true and makes, publishes or circulates it in good faith and without any such intent as aforesaid."
     }
    ],
@@ -16551,30 +16868,31 @@
     {
      "path": [
       "1",
-      "illustration"
+      "exception1"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 1. - It is not defamation to impute anything which is true concerning any person, if it be for the public good that the imputation should be made or published. Whether or not it is for the public good is a question of fact."
     },
     {
      "path": [
       "1",
-      "illustration"
+      "exception2"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 2. - It is not defamation to express in good faith any opinion whatever respecting the conduct of a public servant in the discharge of his public functions, or respecting his character, so far as his character appears in that conduct, and no further."
     },
     {
      "path": [
       "1",
-      "illustration"
+      "exception3"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 3. - It is not defamation to express in good faith any opinion whatever respecting the conduct of any person touching any public question, and respecting his character, so far as his character appears in that conduct, and no further."
     },
     {
      "path": [
       "1",
+      "exception3",
       "illustration"
      ],
      "kind": "illustration",
@@ -16583,6 +16901,7 @@
     {
      "path": [
       "1",
+      "exception3",
       "illustration"
      ],
      "kind": "illustration",
@@ -16591,14 +16910,15 @@
     {
      "path": [
       "1",
-      "illustration"
+      "exception4"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 4. - It is not defamation to publish substantially true report of the proceedings of a Court, or of the result of any such proceedings."
     },
     {
      "path": [
       "1",
+      "exception4",
       "explanation1"
      ],
      "kind": "explanation",
@@ -16606,14 +16926,16 @@
     },
     {
      "path": [
-      "1"
+      "1",
+      "exception5"
      ],
-     "kind": "text",
+     "kind": "exception",
      "text": "Exception 5. - It is not defamation to express in good faith any opinion whatever respecting the merits of any case, civil or criminal, which has been decided by a Court, or respecting the conduct of any person as a party, witness or agent, in any such case, or respecting the character of such person, as far as his character appears in that conduct, and no further."
     },
     {
      "path": [
       "1",
+      "exception5",
       "illustration"
      ],
      "kind": "illustration",
@@ -16622,6 +16944,7 @@
     {
      "path": [
       "1",
+      "exception5",
       "illustration",
       "a"
      ],
@@ -16631,6 +16954,7 @@
     {
      "path": [
       "1",
+      "exception5",
       "illustration",
       "b"
      ],
@@ -16640,14 +16964,15 @@
     {
      "path": [
       "1",
-      "illustration"
+      "exception6"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 6. - It is not defamation to express in good faith any opinion respecting the merits of any performance which its author has submitted to the judgment of the public, or respecting the character of the author so far as his character appears in such performance, and no further."
     },
     {
      "path": [
       "1",
+      "exception6",
       "explanation1"
      ],
      "kind": "explanation",
@@ -16656,6 +16981,7 @@
     {
      "path": [
       "1",
+      "exception6",
       "illustration"
      ],
      "kind": "illustration",
@@ -16664,6 +16990,7 @@
     {
      "path": [
       "1",
+      "exception6",
       "illustration",
       "a"
      ],
@@ -16673,6 +17000,7 @@
     {
      "path": [
       "1",
+      "exception6",
       "illustration",
       "b"
      ],
@@ -16682,6 +17010,7 @@
     {
      "path": [
       "1",
+      "exception6",
       "illustration",
       "c"
      ],
@@ -16691,6 +17020,7 @@
     {
      "path": [
       "1",
+      "exception6",
       "illustration",
       "d"
      ],
@@ -16700,6 +17030,7 @@
     {
      "path": [
       "1",
+      "exception6",
       "illustration",
       "e"
      ],
@@ -16709,14 +17040,15 @@
     {
      "path": [
       "1",
-      "illustration"
+      "exception7"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 7. - It is not defamation in a person having over another any authority, either conferred by law or arising out of a lawful contract made with that other, to pass in good faith any censure on the conduct of that other in matters to which such lawful authority relates."
     },
     {
      "path": [
       "1",
+      "exception7",
       "illustration"
      ],
      "kind": "illustration",
@@ -16725,6 +17057,7 @@
     {
      "path": [
       "1",
+      "exception7",
       "illustration"
      ],
      "kind": "illustration",
@@ -16733,14 +17066,15 @@
     {
      "path": [
       "1",
-      "illustration"
+      "exception8"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 8. - It is not defamation to prefer in good faith an accusation against any person to any of those who have lawful authority over that person with respect to the subject-matter of accusation."
     },
     {
      "path": [
       "1",
+      "exception8",
       "illustration"
      ],
      "kind": "illustration",
@@ -16749,6 +17083,7 @@
     {
      "path": [
       "1",
+      "exception8",
       "illustration"
      ],
      "kind": "illustration",
@@ -16757,14 +17092,15 @@
     {
      "path": [
       "1",
-      "illustration"
+      "exception9"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 9. - It is not defamation to make an imputation on the character of another provided that the imputation be made in good faith for the protection of the interests of the person making it, or of any other person, or for the public good."
     },
     {
      "path": [
       "1",
+      "exception9",
       "illustration"
      ],
      "kind": "illustration",
@@ -16773,6 +17109,7 @@
     {
      "path": [
       "1",
+      "exception9",
       "illustration",
       "a"
      ],
@@ -16782,6 +17119,7 @@
     {
      "path": [
       "1",
+      "exception9",
       "illustration",
       "b"
      ],
@@ -16791,9 +17129,9 @@
     {
      "path": [
       "1",
-      "illustration"
+      "exception10"
      ],
-     "kind": "illustration",
+     "kind": "exception",
      "text": "Exception 10. - It is not defamation to convey a caution, in good faith, to one person against another, provided that such caution be intended for the good of the person to whom it is conveyed, or of some person in whom that person is interested, or for the public good."
     },
     {

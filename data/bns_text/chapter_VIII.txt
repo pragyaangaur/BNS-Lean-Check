@@ -18,7 +18,7 @@ CHAPTER VIII: Of Offences Relating To The Army, Navy And Air Force
 
 === Section 164. Harbouring deserter
 [164] (text) Whoever, except as hereinafter excepted, knowing or having reason to believe that an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, has deserted, harbours such officer, soldier, sailor or airman, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine or with both.
-[164] (text) Exception. - This provision does not extend to the case in which the harbour is given by the spouse of the deserter.
+[164.exception1] (exception) Exception. - This provision does not extend to the case in which the harbour is given by the spouse of the deserter.
 
 === Section 165. Deserter concealed on board merchant vessel through negligence of master
 [165] (text) The master or person in charge of a merchant vessel, on board of which any deserter from the Army, Navy or Air Force of the Government of India is concealed, shall, though ignorant of such concealment, be liable to a penalty not exceeding three thousand rupees, if he might have known of such concealment but for some neglect of his duty as such master or person in charge, or but for some want of discipline on board of the vessel.

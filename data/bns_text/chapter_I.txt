@@ -75,9 +75,9 @@ CHAPTER I: Preliminary
 [2.28.k.i] (subclause) (i) in the service or pay of the Government or remunerated by fees or commission for the performance of any public duty by the Government;
 [2.28.k.ii] (subclause) (ii) in the service or pay of a local authority as defined in clause (31) of section 3 of the General Clauses Act, 1897 (10 of 1897), a corporation established by or under a Central or State Act or a Government company as defined in clause (45) of section 2 of the Companies Act, 2013 (18 of 2013).
 [2.28.explanation1] (explanation) Explanation. -
-[2.28.a] (clause) (a) persons falling under any of the descriptions made in this clause are public servants, whether appointed by the Government or not;
-[2.28.b] (clause) (b) every person who is in actual possession of the situation of a public servant, whatever legal defect there may be in his right to hold that situation is a public servant;
-[2.28.c] (clause) (c) "election" means an election for the purpose of selecting members of any legislative, municipal or other public authority, of whatever character, the method of selection to which is by, or under any law for the time being in force.
+[2.28.explanation1.a] (clause) (a) persons falling under any of the descriptions made in this clause are public servants, whether appointed by the Government or not;
+[2.28.explanation1.b] (clause) (b) every person who is in actual possession of the situation of a public servant, whatever legal defect there may be in his right to hold that situation is a public servant;
+[2.28.explanation1.c] (clause) (c) "election" means an election for the purpose of selecting members of any legislative, municipal or other public authority, of whatever character, the method of selection to which is by, or under any law for the time being in force.
 [2.28.illustration] (illustration) Illustration.
 [2.28.illustration] (illustration) A Municipal Commissioner is a public servant;
 [2.29] (sub) (29) "reason to believe". - A person is said to have "reason to believe" a thing, if he has sufficient cause to believe that thing but not otherwise;

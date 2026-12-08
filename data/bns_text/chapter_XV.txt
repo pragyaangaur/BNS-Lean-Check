@@ -81,13 +81,13 @@ CHAPTER XV: Of Offences Affecting The Public Health, Safety, Convenience, Decenc
 [294.2.c] (clause) (c) takes part in or receives profits from any business in the course of which he knows or has reason to believe that any such obscene objects are, for any of the purposes aforesaid, made produced, purchased, kept, imported, exported, conveyed, publicly exhibited or in any manner put into circulation; or
 [294.2.d] (clause) (d) advertises or makes known by any means whatsoever that any person is engaged or is ready to engage in any act which is an offence under this section, or that any such obscene object can be procured from or through any person; or
 [294.2.e] (clause) (e) offers or attempts to do any act which is an offence under this section, shall be punished on first conviction with imprisonment of either description for a term which may extend to two years, and with fine which may extend to five thousand rupees, and, in the event of a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years, and also with fine which may extend to ten thousand rupees.
-[294.2.e] (text) Exception. - This section does not extend to -
-[294.2.a] (clause) (a) any book, pamphlet, paper, writing, drawing, painting, representation or figure-
-[294.2.a.i] (subclause) (i) the publication of which is proved to be justified as being for the public good on the ground that such book, pamphlet, paper, writing, drawing, painting, representation or figure is in the interest of science, literature, art or learning or other objects of general concern; or
-[294.2.a.ii] (subclause) (ii) which is kept or used bona fide for religious purposes;
-[294.2.b] (clause) (b) any representation sculptured, engraved, painted or otherwise represented on or in-
-[294.2.b.i] (subclause) (i) any ancient monument within the meaning of the Ancient Monuments and Archaeological Sites and Remains Act, 1958; (24 of 1958) or
-[294.2.b.ii] (subclause) (ii) any temple, or on any car used for the conveyance of idols, or kept or used for any religious purpose.
+[294.2.exception1] (exception) Exception. - This section does not extend to -
+[294.2.exception1.a] (clause) (a) any book, pamphlet, paper, writing, drawing, painting, representation or figure-
+[294.2.exception1.a.i] (subclause) (i) the publication of which is proved to be justified as being for the public good on the ground that such book, pamphlet, paper, writing, drawing, painting, representation or figure is in the interest of science, literature, art or learning or other objects of general concern; or
+[294.2.exception1.a.ii] (subclause) (ii) which is kept or used bona fide for religious purposes;
+[294.2.exception1.b] (clause) (b) any representation sculptured, engraved, painted or otherwise represented on or in-
+[294.2.exception1.b.i] (subclause) (i) any ancient monument within the meaning of the Ancient Monuments and Archaeological Sites and Remains Act, 1958; (24 of 1958) or
+[294.2.exception1.b.ii] (subclause) (ii) any temple, or on any car used for the conveyance of idols, or kept or used for any religious purpose.
 
 === Section 295. Sale, etc., of obscene objects to child
 [295] (text) Whoever sells, lets to hire, distributes, exhibits or circulates to any child any such obscene object as is referred to in section 294, or offers or attempts so to do, shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and with fine which may extend to two thousand rupees, and, in the event of a second or subsequent conviction, with imprisonment of either description for a term which may extend to seven years, and also with fine which may extend to five thousand rupees.

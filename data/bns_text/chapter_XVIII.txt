@@ -3,13 +3,13 @@ CHAPTER XVIII: Of Offences Relating To Documents And To Property Marks
 
 === Section 335. Making a false document
 [335] (text) A person is said to make a false document or false electronic record-
-[335] (text) (A) Who dishonestly or fraudulently-
-[335.i] (subclause) (i) makes, signs, seals or executes a document or part of a document;
-[335.ii] (subclause) (ii) makes or transmits any electronic record or part of any electronic record;
-[335.iii] (subclause) (iii) affixes any electronic signature on any electronic record;
-[335.iv] (subclause) (iv) makes any mark denoting the execution of a document or the authenticity of the electronic signature, with the intention of causing it to be believed that such document or part of document, electronic record or electronic signature was made, signed, sealed, executed, transmitted or affixed by or by the authority of a person by whom or by whose authority he knows that it was not made, signed, sealed, executed or affixed; or
-[335.iv] (text) (B) Who without lawful authority, dishonestly or fraudulently, by cancellation or otherwise, alters a document or an electronic record in any material part thereof, after it has been made, executed or affixed with electronic signature either by himself or by any other person, whether such person be living or dead at the time of such alteration; or
-[335.iv] (text) (C) Who dishonestly or fraudulently causes any person to sign, seal, execute or alter a document or an electronic record or to affix his electronic signature on any electronic record knowing that such person by reason of unsoundness of mind or intoxication cannot, or that by reason of deception practised upon him, he does not know the contents of the document or electronic record or the nature of the alteration.
+[335.A] (part) (A) Who dishonestly or fraudulently-
+[335.A.i] (subclause) (i) makes, signs, seals or executes a document or part of a document;
+[335.A.ii] (subclause) (ii) makes or transmits any electronic record or part of any electronic record;
+[335.A.iii] (subclause) (iii) affixes any electronic signature on any electronic record;
+[335.A.iv] (subclause) (iv) makes any mark denoting the execution of a document or the authenticity of the electronic signature, with the intention of causing it to be believed that such document or part of document, electronic record or electronic signature was made, signed, sealed, executed, transmitted or affixed by or by the authority of a person by whom or by whose authority he knows that it was not made, signed, sealed, executed or affixed; or
+[335.B] (part) (B) Who without lawful authority, dishonestly or fraudulently, by cancellation or otherwise, alters a document or an electronic record in any material part thereof, after it has been made, executed or affixed with electronic signature either by himself or by any other person, whether such person be living or dead at the time of such alteration; or
+[335.C] (part) (C) Who dishonestly or fraudulently causes any person to sign, seal, execute or alter a document or an electronic record or to affix his electronic signature on any electronic record knowing that such person by reason of unsoundness of mind or intoxication cannot, or that by reason of deception practised upon him, he does not know the contents of the document or electronic record or the nature of the alteration.
 [335.illustration] (illustration) Illustrations.
 [335.illustration.a] (illustration) (a) A has a letter of credit upon B for rupees 10,000, written by Z. A, in order to defraud B, adds cipher to the 10,000, and makes the sum 1,00,000 intending that it may be believed by B that Z so wrote the letter. A has committed forgery.
 [335.illustration.b] (illustration) (b) A, without Z's authority, affixes Z's seal to a document purporting to be a conveyance of an estate from Z to A, with the intention of selling the estate to B and thereby of obtaining from B the purchase-money. A has committed forgery.

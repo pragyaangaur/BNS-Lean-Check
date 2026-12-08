@@ -1169,7 +1169,7 @@ def r61 : Rule where
   section_ := "105"
   path := []
   text := "shall be punished with imprisonment for life, or imprisonment of either description for a term which shall not be less than five years but which may extend to ten years, and shall also be liable to fine, if the act by which the death is caused is done with the intention of causing death, or of causing such bodily injury as is likely to cause death; or with imprisonment of either description for a term which may extend to ten years and with fine, if the act is done with the knowledge that it is likely to cause death, but without any intention to cause death, or to cause such bodily injury as is likely to cause death"
-  death := true
+  death := false
   life := true
   lifeNatural := false
   imprisonment := "either"
@@ -3590,7 +3590,7 @@ def r188 : Rule where
   maxMonths := none
   fine := .optional
   fineMin := none
-  fineMax := none
+  fineMax := some 1000
   termToLife := false
   communityService := false
   relative := false
@@ -5965,7 +5965,7 @@ def r313 : Rule where
   maxMonths := some 60
   fine := .mandatory
   fineMin := none
-  fineMax := some 5000
+  fineMax := some 10000
   termToLife := false
   communityService := false
   relative := false
@@ -5984,7 +5984,7 @@ def r314 : Rule where
   maxMonths := some 84
   fine := .mandatory
   fineMin := none
-  fineMax := some 2000
+  fineMax := some 5000
   termToLife := false
   communityService := false
   relative := false
@@ -6399,7 +6399,7 @@ def r336 : Rule where
   lifeNatural := false
   imprisonment := "rigorous"
   minMonths := none
-  maxMonths := some 120
+  maxMonths := some 168
   fine := .mandatory
   fineMin := none
   fineMax := none
@@ -7330,7 +7330,7 @@ def r385 : Rule where
   lifeNatural := false
   imprisonment := "either"
   minMonths := none
-  maxMonths := some 36
+  maxMonths := some 120
   fine := .mandatory
   fineMin := none
   fineMax := none
@@ -7349,7 +7349,7 @@ def r386 : Rule where
   lifeNatural := false
   imprisonment := "either"
   minMonths := none
-  maxMonths := some 60
+  maxMonths := some 168
   fine := .mandatory
   fineMin := none
   fineMax := none
@@ -8147,7 +8147,7 @@ def r428 : Rule where
   lifeNatural := false
   imprisonment := "simple"
   minMonths := none
-  maxMonths := none
+  maxMonths := some 0
   fine := .optional
   fineMin := none
   fineMax := some 1000

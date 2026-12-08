@@ -17,8 +17,8 @@ CHAPTER V: Of Offences Against Woman and Child Of sexual offences
 [63.explanation1] (explanation) Explanation 1. - For the purposes of this section, "vagina" shall also include labia majora.
 [63.explanation2] (explanation) Explanation 2. - Consent means an unequivocal voluntary agreement when the woman by words, gestures or any form of verbal or non-verbal communication, communicates willingness to participate in the specific sexual act:
 [63.proviso1] (proviso) Provided that a woman who does not physically resist to the act of penetration shall not by the reason only of that fact, be regarded as consenting to the sexual activity.
-[63] (text) Exception 1. - A medical procedure or intervention shall not constitute rape.
-[63] (text) Exception 2. - Sexual intercourse or sexual acts by a man with his own wife, the wife not being under eighteen years of age, is not rape.
+[63.exception1] (exception) Exception 1. - A medical procedure or intervention shall not constitute rape.
+[63.exception2] (exception) Exception 2. - Sexual intercourse or sexual acts by a man with his own wife, the wife not being under eighteen years of age, is not rape.
 
 === Section 64. Punishment for rape
 [64.1] (sub) (1) Whoever, except in the cases provided for in sub-section (2), commits rape, shall be punished with rigorous imprisonment of either description for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine.
@@ -40,10 +40,10 @@ CHAPTER V: Of Offences Against Woman and Child Of sexual offences
 [64.2.l] (clause) (l) while committing rape causes grievous bodily harm or maims or disfigures or endangers the life of a woman; or
 [64.2.m] (clause) (m) commits rape repeatedly on the same woman, shall be punished with rigorous imprisonment for a term which shall not be less than ten years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and shall also be liable to fine.
 [64.2.explanation1] (explanation) Explanation. - For the purposes of this sub-section,-
-[64.2.a] (clause) (a) "armed forces" means the naval, army and air forces and includes any member of the Armed Forces constituted under any law for the time being in force, including the paramilitary forces and any auxiliary forces that are under the control of the Central Government or the State Government;
-[64.2.b] (clause) (b) "hospital" means the precincts of the hospital and includes the precincts of any institution for the reception and treatment of persons during convalescence or of persons requiring medical attention or rehabilitation;
-[64.2.c] (clause) (c) "police officer" shall have the same meaning as assigned to the expression "police" under the Police Act, 1861 (5 of 1861);
-[64.2.d] (clause) (d) "women's or children's institution" means an institution, whether called an orphanage or a home for neglected women or children or a widow's home or an institution called by any other name, which is established and maintained for the reception and care of women or children.
+[64.2.explanation1.a] (clause) (a) "armed forces" means the naval, army and air forces and includes any member of the Armed Forces constituted under any law for the time being in force, including the paramilitary forces and any auxiliary forces that are under the control of the Central Government or the State Government;
+[64.2.explanation1.b] (clause) (b) "hospital" means the precincts of the hospital and includes the precincts of any institution for the reception and treatment of persons during convalescence or of persons requiring medical attention or rehabilitation;
+[64.2.explanation1.c] (clause) (c) "police officer" shall have the same meaning as assigned to the expression "police" under the Police Act, 1861 (5 of 1861);
+[64.2.explanation1.d] (clause) (d) "women's or children's institution" means an institution, whether called an orphanage or a home for neglected women or children or a widow's home or an institution called by any other name, which is established and maintained for the reception and care of women or children.
 
 === Section 65. Punishment for rape in certain cases
 [65.1] (sub) (1) Whoever, commits rape on a woman under sixteen years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and shall also be liable to fine:
@@ -124,9 +124,9 @@ CHAPTER V: Of Offences Against Woman and Child Of sexual offences
 [78.1.i] (subclause) (i) follows a woman and contacts, or attempts to contact such woman to foster personal interaction repeatedly despite a clear indication of disinterest by such woman; or
 [78.1.ii] (subclause) (ii) monitors the use by a woman of the internet, e-mail or any other form of electronic communication, commits the offence of stalking:
 [78.1.proviso1] (proviso) Provided that such conduct shall not amount to stalking if the man who pursued it proves that-
-[78.1.i] (subclause) (i) it was pursued for the purpose of preventing or detecting crime and the man accused of stalking had been entrusted with the responsibility of prevention and detection of crime by the State; or
-[78.1.ii] (subclause) (ii) it was pursued under any law or to comply with any condition or requirement imposed by any person under any law; or
-[78.1.iii] (subclause) (iii) in the particular circumstances such conduct was reasonable and justified.
+[78.1.proviso1.i] (subclause) (i) it was pursued for the purpose of preventing or detecting crime and the man accused of stalking had been entrusted with the responsibility of prevention and detection of crime by the State; or
+[78.1.proviso1.ii] (subclause) (ii) it was pursued under any law or to comply with any condition or requirement imposed by any person under any law; or
+[78.1.proviso1.iii] (subclause) (iii) in the particular circumstances such conduct was reasonable and justified.
 [78.2] (sub) (2) Whoever commits the offence of stalking shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and be punished on a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine.
 
 === Section 79. Word, gesture or act intended to insult modesty of a woman
@@ -142,7 +142,7 @@ CHAPTER V: Of Offences Against Woman and Child Of sexual offences
 
 === Section 82. Marrying again during lifetime of husband or wife
 [82.1] (sub) (1) Whoever, having a husband or wife living, marries in any case in which such marriage is void by reason of its taking place during the life of such husband or wife, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.
-[82.1] (text) Exception. - This sub-section does not extend to any person whose marriage with such husband or wife has been declared void by a Court of competent jurisdiction, nor to any person who contracts a marriage during the life of a former husband or wife, if such husband or wife, at the time of the subsequent marriage, shall have been continually absent from such person for the space of seven years, and shall not have been heard of by such person as being alive within that time provided the person contracting such subsequent marriage shall, before such marriage takes place, inform the person with whom such marriage is contracted of the real state of facts so far as the same are within his or her knowledge.
+[82.1.exception1] (exception) Exception. - This sub-section does not extend to any person whose marriage with such husband or wife has been declared void by a Court of competent jurisdiction, nor to any person who contracts a marriage during the life of a former husband or wife, if such husband or wife, at the time of the subsequent marriage, shall have been continually absent from such person for the space of seven years, and shall not have been heard of by such person as being alive within that time provided the person contracting such subsequent marriage shall, before such marriage takes place, inform the person with whom such marriage is contracted of the real state of facts so far as the same are within his or her knowledge.
 [82.2] (sub) (2) Whoever commits the offence under sub-section (1) having concealed from the person with whom the subsequent marriage is contracted, the fact of the former marriage, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.
 
 === Section 83. Marriage ceremony fraudulently gone through without lawful marriage

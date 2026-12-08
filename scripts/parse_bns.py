@@ -171,24 +171,53 @@ def parse(path):
 
 
 def build_tree(s):
-    """Assign each block a path like ['2', 'b', 'i'] or ['2', 'proviso1'] or ['2', 'explanation2'].
-    Lettered Illustrations get paths like ['3', 'illustration', 'a'] and kind 'illustration'."""
+    """Assign each block a path.
+
+    Paths look like ['2', 'b', 'i'] for sub-section (2), clause (b), sub-clause (i). A proviso,
+    an Explanation or an Exception gets its own label, such as ['2', 'proviso1'],
+    ['explanation2'] or ['exception1'], and the lettered clauses written under it are placed
+    below that label, as in ['2', 'explanation1', 'a']. A proviso or Explanation that follows
+    an Exception belongs to that Exception, as in ['exception1', 'proviso1']. Unnumbered
+    Explanations under the same parent are numbered in order. Illustrations get paths like
+    ['3', 'illustration', 'a'] and kind 'illustration', below the Exception they follow.
+    """
     provs = []
     sub = clause = subclause = None
-    prov_n = {}
-    last_clause = {}  # parent tuple -> last clause letter seen under it
+    exc = []        # the current Exception, if any
+    anchor = []     # the current proviso, Explanation or Exception
+    counts = {}     # (parent path, kind) -> number of provisos or unnumbered Explanations so far
+    last_clause = {}  # parent path -> last clause letter seen under it
     in_illus = False
+
+    def base():
+        return ([sub] if sub else []) + exc
+
     for blk in s["blocks"]:
         m = LEAD.match(blk)
+        up = re.match(r"^\(([A-Z])\)\s", blk)
+        if up and not in_illus:
+            # Section 335 divides its definition into parts (A), (B) and (C).
+            clause, subclause, anchor = up.group(1), None, []
+            clause_path = ([sub] if sub else []) + exc + [clause]
+            provs.append({"path": clause_path, "kind": "part", "text": blk})
+            continue
+        if re.match(r"^Exception\b", blk):
+            in_illus = False
+            n = re.match(r"^Exception\s*(\d*)", blk).group(1) or "1"
+            exc = ["exception" + n]
+            anchor = base()
+            clause = subclause = None
+            provs.append({"path": base(), "kind": "exception", "text": blk})
+            continue
         if re.match(r"^Illustrations?\b", blk):
             in_illus = True
-            provs.append({"path": ([sub] if sub else []) + ["illustration"], "kind": "illustration", "text": blk})
+            provs.append({"path": base() + ["illustration"], "kind": "illustration", "text": blk})
             continue
         if m and in_illus and re.fullmatch(r"[a-z]{1,2}", m.group(1)) and classify(m.group(1), None) != "sub":
-            provs.append({"path": ([sub] if sub else []) + ["illustration", m.group(1)], "kind": "illustration", "text": blk})
+            provs.append({"path": base() + ["illustration", m.group(1)], "kind": "illustration", "text": blk})
             continue
         if in_illus and not m and not re.match(r"^(Provided|Explanation)\b", blk):
-            provs.append({"path": ([sub] if sub else []) + ["illustration"], "kind": "illustration", "text": blk})
+            provs.append({"path": base() + ["illustration"], "kind": "illustration", "text": blk})
             continue
         in_illus = False
         if m:
@@ -196,32 +225,44 @@ def build_tree(s):
             level = classify(label, clause)
             if level == "sub":
                 sub, clause, subclause = label, None, None
+                exc, anchor = [], []
                 path = [sub]
             elif level == "clause":
                 prev = chr(ord(label[0]) - 1) if len(label) == 1 and label != "a" else None
-                if prev and sub and last_clause.get((sub,)) != prev and last_clause.get(()) == prev:
-                    sub = None  # an outer list resumes after a nested numbered list
+                if anchor and (label == "a" or last_clause.get(tuple(anchor)) == prev):
+                    parent = list(anchor)
+                else:
+                    anchor = []
+                    if prev and sub and last_clause.get((sub,)) != prev and last_clause.get(()) == prev:
+                        sub = None  # an outer list resumes after a nested numbered list
+                    parent = ([sub] if sub else []) + exc
                 clause, subclause = label, None
-                last_clause[(sub,) if sub else ()] = label
-                path = ([sub] if sub else []) + [clause]
+                last_clause[tuple(parent)] = label
+                path = parent + [clause]
+                clause_path = path
             else:
                 subclause = label
-                path = ([sub] if sub else []) + ([clause] if clause else []) + [subclause]
+                path = (clause_path if clause else (anchor or base())) + [subclause]
             kind = level
         elif re.match(r"^Provided\b", blk):
-            key = tuple([sub] if sub else [])
-            prov_n[key] = prov_n.get(key, 0) + 1
-            path = list(key) + ["proviso%d" % prov_n[key]]
+            key = tuple(base())
+            counts[(key, "proviso")] = counts.get((key, "proviso"), 0) + 1
+            path = list(key) + ["proviso%d" % counts[(key, "proviso")]]
+            anchor = path
             kind = "proviso"
             clause = subclause = None
         elif re.match(r"^Explanation\b", blk):
-            m2 = re.match(r"^Explanation\s*(\d*)", blk)
-            n = m2.group(1) or "1"
-            path = ([sub] if sub else []) + ["explanation" + n]
+            key = tuple(base())
+            n = re.match(r"^Explanation\s*(\d*)", blk).group(1)
+            if not n:
+                counts[(key, "explanation")] = counts.get((key, "explanation"), 0) + 1
+                n = str(counts[(key, "explanation")])
+            path = list(key) + ["explanation" + n]
+            anchor = path
             kind = "explanation"
             clause = subclause = None
         else:
-            path = ([sub] if sub else []) + ([clause] if clause else []) + ([subclause] if subclause else [])
+            path = (clause_path + ([subclause] if subclause else [])) if clause else (anchor or base())
             kind = "text"
         provs.append({"path": [p for p in path if p], "kind": kind, "text": blk})
     return provs
@@ -252,6 +293,12 @@ def expand_body(kw, body):
         items.append({"labels": labels, "range_from_prev": i > 0 and seps[i - 1].strip() == "to"})
     out = []
     for i, it in enumerate(items):
+        if it["range_from_prev"] and out and kw.lower().startswith("clause"):
+            a, b = out[-1]["labels"], it["labels"]
+            if len(a) == 1 and len(b) == 1 and re.fullmatch(r"[a-z]", a[0]) and re.fullmatch(r"[a-z]", b[0]):
+                for c in range(ord(a[0]) + 1, ord(b[0]) + 1):
+                    out.append({"labels": [chr(c)], "range": True})
+                continue
         if it["range_from_prev"] and out and kw.lower().startswith("section"):
             a = out[-1]["labels"]
             b = it["labels"]
@@ -263,11 +310,59 @@ def expand_body(kw, body):
     return out
 
 
+ORDINAL = {"first": "1", "second": "2", "third": "3", "fourth": "4"}
+# A reference to a proviso, an Explanation or an Exception, optionally to clauses inside it:
+# "Explanation 1 to section 63", "clauses (b) and (d) of the Explanation to sub-section (2)
+# of section 64", "the same proviso as Exception 1 of section 101".
+STRUCT = re.compile(
+    r"(?:(?P<cl>clauses?\s+\([a-z]\)(?:\s*(?:,|and|or)\s*\([a-z]\))*)\s+of\s+)?"
+    r"(?:the\s+)?(?:(?P<prov>(?:(?:first|second|third|fourth)\s+)?proviso)\s+(?:to|as)\s+)?"
+    r"(?:(?P<kind>Explanation|Exception)(?:\s+(?P<n>\d+))?\s+(?:to|of)\s+)?"
+    r"(?:sub-section\s+\((?P<sub>\d+[A-Z]?)\)\s+of\s+)?section\s+(?P<sec>\d+[A-Z]?)", re.I)
+CHAPTER = re.compile(r"\b(?:Chapter\s+(?P<num>[IVXL]+[A-Z]?)\b|this\s+Chapter\b)")
+
+
+def find_struct_refs(sec, pi, prov):
+    """References whose target is a proviso, Explanation or Exception, or a Chapter."""
+    refs, spans = [], []
+    t = prov["text"]
+    for m in STRUCT.finditer(t):
+        if not (m.group("kind") or m.group("prov")):
+            continue
+        path = [m.group("sec")] + ([m.group("sub")] if m.group("sub") else [])
+        if m.group("kind"):
+            path.append(m.group("kind").lower() + (m.group("n") or "1"))
+        if m.group("prov"):
+            first = m.group("prov").split()[0].lower()
+            path.append("proviso" + ORDINAL.get(first, "1"))
+        clauses = re.findall(r"\(([a-z])\)", m.group("cl") or "")
+        targets = [{"path": path + [c], "range": False, "scope": "act"} for c in clauses] or \
+                  [{"path": path, "range": False, "scope": "act"}]
+        refs.append({"from": [sec["num"]] + prov["path"], "prov": pi, "kind": "internal",
+                     "raw": m.group(0).strip(), "targets": targets})
+        spans.append((m.start(), m.end()))
+    # "the following sections, namely, 103, 105, 307, sub-sections ..." begins with bare numbers.
+    for m in re.finditer(r"following sections,\s*namely,\s*((?:\d+[A-Z]?\s*,\s*)+)", t):
+        nums = re.findall(r"\d+[A-Z]?", m.group(1))
+        refs.append({"from": [sec["num"]] + prov["path"], "prov": pi, "kind": "internal",
+                     "raw": m.group(0).strip().rstrip(","),
+                     "targets": [{"path": [n], "range": False, "scope": "act"} for n in nums]})
+    for m in CHAPTER.finditer(t):
+        num = m.group("num") or sec["chapter"]
+        refs.append({"from": [sec["num"]] + prov["path"], "prov": pi, "kind": "chapter",
+                     "raw": m.group(0), "chapter": num, "this": m.group("num") is None, "targets": []})
+    return refs, spans
+
+
 def find_refs(sec):
     refs = []
     for pi, prov in enumerate(sec["provisions"]):
         t = prov["text"]
+        srefs, spans = find_struct_refs(sec, pi, prov)
+        refs += srefs
         for m in REF.finditer(t):
+            if any(a <= m.start() < b for a, b in spans):
+                continue
             kw = m.group("kw").lower()
             # Skip a chain such as "or sub-section (2)" so that a trailing "of section 64"
             # applies to every member of the chain.

@@ -10,6 +10,8 @@ Checks:
   termHasMax    a term with a stated minimum also has an upper limit (a number or life)
   fineBounds    the minimum fine is not above the maximum fine
   minimumBinds  a mandatory minimum term is not undercut by a fine-alone alternative
+  wording       an aggravated form related to its base offence by wording (a reviewed list)
+                allows at least the punishment of the base offence
   aggravation   a provision that builds on another offence ("commits the offence under
                 sub-section (1) and ...", "previously convicted of an offence punishable
                 under section 64") allows at least the punishment of the base offence,
@@ -125,6 +127,74 @@ def main():
                 if not ok:
                     flags.append({"check": "aggravation lighter than base", "section": s["num"], "path": prov["path"],
                                   "target": t["path"], "text": prov["text"]})
+    # Aggravated forms that the text relates to their base offence by wording, not by a
+    # cross-reference. Each pair is (heavier form, base form, description). The list was made
+    # by reading the Act. Mitigated forms (section 122) appear as the base of the pair.
+    WORDING = [
+        ("103(1)", "105", "murder, culpable homicide not amounting to murder"),
+        ("65(1)", "64(1)", "rape of a woman under sixteen, rape"), ("65(2)", "64(1)", "rape of a woman under twelve, rape"),
+        ("70(1)", "64(1)", "gang rape, rape"),
+        ("117(2)", "115(2)", "grievous hurt, hurt"), ("118(1)", "115(2)", "hurt by dangerous weapons, hurt"),
+        ("118(2)", "117(2)", "grievous hurt by dangerous weapons, grievous hurt"),
+        ("119(1)", "115(2)", "hurt to extort property, hurt"), ("119(2)", "117(2)", "grievous hurt to extort property, grievous hurt"),
+        ("120(1)", "115(2)", "hurt to extort confession, hurt"), ("120(2)", "117(2)", "grievous hurt to extort confession, grievous hurt"),
+        ("121(1)", "115(2)", "hurt to deter a public servant, hurt"), ("121(2)", "117(2)", "grievous hurt to deter a public servant, grievous hurt"),
+        ("115(2)", "122(1)", "hurt, hurt on grave and sudden provocation"),
+        ("117(2)", "122(2)", "grievous hurt, grievous hurt on grave and sudden provocation"),
+        ("127(2)", "126(2)", "wrongful confinement, wrongful restraint"),
+        ("127(3)", "127(2)", "confinement for three days, wrongful confinement"), ("127(4)", "127(3)", "confinement for ten days, for three days"),
+        ("127(7)", "127(2)", "confinement to extort property, wrongful confinement"),
+        ("127(8)", "127(2)", "confinement to extort confession, wrongful confinement"),
+        ("74", "131", "assault on a woman to outrage modesty, assault"), ("76", "131", "assault on a woman to disrobe, assault"),
+        ("140(1)", "137(2)", "kidnapping to murder, kidnapping"), ("140(2)", "137(2)", "kidnapping for ransom, kidnapping"),
+        ("140(3)", "137(2)", "kidnapping to confine, kidnapping"), ("140(4)", "137(2)", "kidnapping to subject to grievous hurt or slavery, kidnapping"),
+        ("305(e)", "303(2)", "theft in a dwelling house and other places, theft"), ("306", "303(2)", "theft by clerk or servant, theft"),
+        ("307", "303(2)", "theft after preparation for causing death or hurt, theft"),
+        ("309(4)", "303(2)", "robbery, theft"), ("309(4)", "308(2)", "robbery, extortion"), ("309(4)", "309(5)", "robbery, attempt to commit robbery"),
+        ("309(6)", "309(4)", "hurt in committing robbery, robbery"),
+        ("310(2)", "309(4)", "dacoity, robbery"), ("310(3)", "310(2)", "dacoity with murder, dacoity"),
+        ("308(5)", "308(2)", "extortion by fear of death or grievous hurt, extortion"),
+        ("308(7)", "308(2)", "extortion by threat of accusation, extortion"),
+        ("316(3)", "316(2)", "breach of trust by carrier, criminal breach of trust"),
+        ("316(4)", "316(2)", "breach of trust by clerk or servant, criminal breach of trust"),
+        ("316(5)", "316(2)", "breach of trust by public servant or banker, criminal breach of trust"),
+        ("318(3)", "318(2)", "cheating causing wrongful loss to a protected person, cheating"),
+        ("318(4)", "318(2)", "cheating and inducing delivery of property, cheating"), ("319(2)", "318(2)", "cheating by personation, cheating"),
+        ("324(3)", "324(2)", "mischief causing loss, mischief"), ("324(4)", "324(2)", "mischief causing loss of twenty thousand rupees or more, mischief"),
+        ("324(5)", "324(2)", "mischief causing loss of one lakh rupees or more, mischief"),
+        ("324(6)", "324(2)", "mischief after preparation for causing death or hurt, mischief"),
+        ("329(4)", "329(3)", "house-trespass, criminal trespass"), ("331(1)", "329(4)", "lurking house-trespass or house-breaking, house-trespass"),
+        ("331(2)", "331(1)", "the same after sunset, the same"), ("331(3)", "331(1)", "the same to commit an offence, the same"),
+        ("331(4)", "331(2)", "the same after sunset to commit an offence, the same after sunset"),
+        ("331(5)", "331(1)", "the same after preparation for hurt, the same"), ("331(6)", "331(2)", "the same after sunset after preparation for hurt, the same after sunset"),
+        ("331(7)", "331(1)", "the same causing grievous hurt, the same"), ("331(8)", "331(2)", "the same after sunset causing death or grievous hurt, the same after sunset"),
+        ("336(3)", "336(2)", "forgery for cheating, forgery"), ("336(4)", "336(2)", "forgery to harm reputation, forgery"),
+        ("337", "336(2)", "forgery of a court or public record, forgery"), ("338", "336(2)", "forgery of a valuable security or will, forgery"),
+        ("351(3)", "351(2)", "criminal intimidation by threat of death or grievous hurt, criminal intimidation"),
+    ]
+
+    def rules_at(where):
+        m = re.fullmatch(r"(\d+[A-Z]?)((?:\([^)]+\))*)", where)
+        sec, path = m.group(1), re.findall(r"\(([^)]+)\)", m.group(2))
+        got = [i for i, r in enumerate(R) if r["section"] == sec and r["path"] == path and not r["relative"]]
+        if not got:
+            raise SystemExit(f"no punishment rule at {where}")
+        return got
+
+    w = 0
+    for heavy, base, what in WORDING:
+        w += 1
+        hs, bs = rules_at(heavy), rules_at(base)
+        ok = max(R[i]["severity"] for i in hs) >= max(R[i]["severity"] for i in bs)
+        hl = "[" + ", ".join(f"r{i}" for i in hs) + "]"
+        bl = "[" + ", ".join(f"r{i}" for i in bs) + "]"
+        chk.append(f"/-- s.{heavy} is at least as severe as s.{base} ({what}) -/\n"
+                   f"theorem wording{w} : decide (maxSeverity {bl} ≤ maxSeverity {hl}) = {lbool(ok)} := by decide")
+        if not ok:
+            flags.append({"check": "aggravated form lighter than base (by wording)", "section": heavy, "path": [],
+                          "target": base, "text": what})
+    print("wording pairs", w)
+
     # A punishment stated by pointing elsewhere ("in addition to the punishment provided for
     # the offence under sub-section (1)") needs a punishment at the place it points to.
     POINT = re.compile(r"punish\w*\s+(?:provided\s+)?(?:for|under|by)\b[^.;]{0,60}$", re.I)
@@ -140,10 +210,15 @@ def main():
             for t in ref["targets"]:
                 q += 1
                 tgt = at(t["path"])
-                tgtl = "[" + ", ".join(f"r{i}" for i in tgt) + "]"
                 ok = bool(tgt)
-                chk.append(f"/-- s.{'.'.join(ref['from'])} takes its punishment from s.{'.'.join(t['path'])} -/\n"
-                           f"theorem ptr{q} : ({tgtl} : List Rule).isEmpty = {lbool(not ok)} := by decide")
+                sec, rest = t["path"][0], t["path"][1:]
+                restl = "[" + ", ".join(lstr(x) for x in rest) + "]"
+                # The kernel searches the whole list of rules for one at or below the target.
+                chk.append("set_option maxRecDepth 100000 in\n"
+                           f"/-- s.{'.'.join(ref['from'])} takes its punishment from s.{'.'.join(t['path'])}. "
+                           f"{'A rule exists there.' if ok else 'No rule exists there.'} -/\n"
+                           f"theorem ptr{q} : (rules.any (fun r => r.section_ == {lstr(sec)} && "
+                           f"r.path.take {len(rest)} == {restl})) = {lbool(ok)} := by decide")
                 if not ok:
                     flags.append({"check": "punishment points to a provision with no punishment", "section": s["num"],
                                   "path": prov["path"], "target": t["path"], "text": prov["text"]})
