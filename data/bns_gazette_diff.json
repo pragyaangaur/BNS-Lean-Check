@@ -1,0 +1,313 @@
+{
+ "parsed_words": 60505,
+ "gazette_words": 65753,
+ "matched": 60228,
+ "spans": [
+  {
+   "op": "delete",
+   "parsed": "exact",
+   "gazette": "",
+   "context": "is not essential to counterfeiting that the imitation should be"
+  },
+  {
+   "op": "delete",
+   "parsed": "2019 40 of",
+   "gazette": "",
+   "context": "section 2 of the transgender persons protection of rights act"
+  },
+  {
+   "op": "delete",
+   "parsed": "1897 10 of",
+   "gazette": "",
+   "context": "clause 31 of section 3 of the general clauses act"
+  },
+  {
+   "op": "delete",
+   "parsed": "2013 18 of",
+   "gazette": "",
+   "context": "in clause 45 of section 2 of the companies act"
+  },
+  {
+   "op": "delete",
+   "parsed": "21 of 2000",
+   "gazette": "",
+   "context": "this sanhita but defined in the information technology act 2000"
+  },
+  {
+   "op": "delete",
+   "parsed": "are",
+   "gazette": "",
+   "context": "which offenders are liable under the provisions of this sanhita"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "sec 1 the gazette of india 11 11 extraordinary _____________________________________________________________ _ ___________________________________________________________ _____________________________________________________________ ____________",
+   "context": "the commands of the law a has committed no offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "in incurring the risk of running down the boat c"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustration a a surgeon knowing that a particular operation is likely to cause the death of z who suffers under the painful complaint but not intending to cause z's death and intending",
+   "gazette": "act done",
+   "context": "that harm or to take the risk of that harm"
+  },
+  {
+   "op": "replace",
+   "parsed": "z's",
+   "gazette": "for",
+   "context": "intending to cause z's death and intending in good faith"
+  },
+  {
+   "op": "replace",
+   "parsed": "performs that operation on z with z's",
+   "gazette": "of child or person of unsound mind by or by",
+   "context": "cause z's death and intending in good faith z's benefit"
+  },
+  {
+   "op": "replace",
+   "parsed": "a has committed no offence",
+   "gazette": "of guardian 27",
+   "context": "z's benefit performs that operation on z with z's consent"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "power of judging for himself a has committed no offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "gives z a mortal wound a has committed no offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "good faith the child's benefit a has committed no offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "private defence which he would have if z were sane"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "so a is guilty of abetting b to commit murder"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "be committed or not is guilty of abetting an offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "and he is therefore subject to the punishment of death"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "and is liable to the punishment provided for that offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "offence and is liable to the same punishment as b"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "child to put the poison into the food of y"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "distinct act and not a probable consequence of the burning"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "sec 1 the gazette of india 21 21 extraordinary _____________________________________________________________ _ ___________________________________________________________ _____________________________________________________________ ____________",
+   "context": "the offence defined in this section and is punishable accordingly"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "of imprisonment provided for that offence and also to fine"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "commission of theft and therefore is guilty under this section"
+  },
+  {
+   "op": "delete",
+   "parsed": "5 of 1861",
+   "gazette": "",
+   "context": "assigned to the expression \"police\" under the police act 1861"
+  },
+  {
+   "op": "delete",
+   "parsed": "28 of 1961",
+   "gazette": "",
+   "context": "as in section 2 of the dowry prohibition act 1961"
+  },
+  {
+   "op": "delete",
+   "parsed": "30 of 2019",
+   "gazette": "",
+   "context": "medical qualification recognised under the national medical commission act 2019"
+  },
+  {
+   "op": "delete",
+   "parsed": "37",
+   "gazette": "",
+   "context": "this section or under the unlawful activities prevention act 1967"
+  },
+  {
+   "op": "replace",
+   "parsed": "1967",
+   "gazette": "hurt hurt voluntarily causing hurt hurt 114",
+   "context": "or under the unlawful activities prevention act 1967 37 of"
+  },
+  {
+   "op": "replace",
+   "parsed": "hurt",
+   "gazette": "115",
+   "context": "disease or infirmity to any person is said to cause"
+  },
+  {
+   "op": "delete",
+   "parsed": "victim",
+   "gazette": "",
+   "context": "imposed under this sub section shall be paid to the"
+  },
+  {
+   "op": "replace",
+   "parsed": "alms",
+   "gazette": "46 the gazette of india part ii 46 extraordinary _____________________________________________________________ _ ___________________________________________________________ _____________________________________________________________ ____________",
+   "context": "any private premises for the purpose of soliciting or receiving"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustration a joins an insurrection against the government of india a has committed the offence defined in this",
+   "gazette": "conspiracy to commit offences punishable by",
+   "context": "imprisonment for life and shall also be liable to fine"
+  },
+  {
+   "op": "delete",
+   "parsed": "45 of 1950",
+   "gazette": "",
+   "context": "both no person subject to the air force act 1950"
+  },
+  {
+   "op": "delete",
+   "parsed": "1950 46 of",
+   "gazette": "",
+   "context": "air force act 1950 45 of 1950 the army act"
+  },
+  {
+   "op": "delete",
+   "parsed": "1957 62 of",
+   "gazette": "",
+   "context": "army act 1950 46 of 1950 and the navy act"
+  },
+  {
+   "op": "delete",
+   "parsed": "11 of 2011",
+   "gazette": "",
+   "context": "to it in section 2 of the coinage act 2011"
+  },
+  {
+   "op": "replace",
+   "parsed": "explanation a declaration which is inadmissible merely upon the ground",
+   "gazette": "causing disappearance",
+   "context": "in the same manner as if he gave false evidence"
+  },
+  {
+   "op": "replace",
+   "parsed": "some informality is a declaration within the meaning",
+   "gazette": "evidence",
+   "context": "a declaration which is inadmissible merely upon the ground of"
+  },
+  {
+   "op": "replace",
+   "parsed": "section 236 and this section",
+   "gazette": "offence or giving false information to screen offender 238",
+   "context": "of some informality is a declaration within the meaning of"
+  },
+  {
+   "op": "delete",
+   "parsed": "1958 24 of",
+   "gazette": "",
+   "context": "of the ancient monuments and archaeological sites and remains act"
+  },
+  {
+   "op": "delete",
+   "parsed": "1952 19 of",
+   "gazette": "",
+   "context": "17 of the employees' provident funds and miscellaneous provisions act"
+  },
+  {
+   "op": "delete",
+   "parsed": "34 of 1948",
+   "gazette": "",
+   "context": "insurance corporation established under the employees' state insurance act 1948"
+  },
+  {
+   "op": "replace",
+   "parsed": "21 of 2000",
+   "gazette": "forgery 336",
+   "context": "1 of section 2 of the information technology act 2000"
+  },
+  {
+   "op": "replace",
+   "parsed": "21 of 2000",
+   "gazette": "338",
+   "context": "1 of section 2 of the information technology act 2000"
+  },
+  {
+   "op": "replace",
+   "parsed": "2 whoever counterfeits upon",
+   "gazette": "fraudulent cancellation destruction etc of will authority to adopt",
+   "context": "to seven years and shall also be liable to fine"
+  },
+  {
+   "op": "replace",
+   "parsed": "in the substance of any material any device or mark used for the purpose of authenticating any document or electronic record other than the documents described in section 338 intending that such device or mark shall be used for the purpose of giving the appearance of authenticity to any document then forged or thereafter to be forged on such material or who with such intent has in his possession any material upon or in the substance of which any such device or mark has been counterfeited shall be punished with imprisonment of either description for a term which may extend to seven years and shall also be liable to fine",
+   "gazette": "valuable security 343",
+   "context": "also be liable to fine 2 whoever counterfeits upon or"
+  },
+  {
+   "op": "delete",
+   "parsed": "is hereby repealed",
+   "gazette": "",
+   "context": "with both 1 the indian penal code 45 of 1860"
+  },
+  {
+   "op": "delete",
+   "parsed": "10 of 1897",
+   "gazette": "",
+   "context": "application of section 6 of the general clauses act 1897"
+  }
+ ]
+}
