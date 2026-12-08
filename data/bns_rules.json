@@ -2,6 +2,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -22,6 +23,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -43,6 +45,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -61,6 +64,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -79,6 +83,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -97,6 +102,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -115,6 +121,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -133,6 +140,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -151,6 +159,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -169,6 +178,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -189,6 +199,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -209,6 +220,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -229,6 +241,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -249,6 +262,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -270,6 +284,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -291,6 +306,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -309,6 +325,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 120,
@@ -329,6 +346,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": true,
   "kind": "rigorous",
   "min_months": 120,
@@ -350,6 +368,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": true,
   "kind": "rigorous",
   "min_months": 240,
@@ -370,6 +389,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": true,
   "life_natural": true,
   "kind": "rigorous",
   "min_months": 240,
@@ -390,6 +410,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": true,
   "life_natural": true,
   "kind": "rigorous",
   "min_months": 240,
@@ -408,6 +429,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 24,
@@ -426,6 +448,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 60,
@@ -446,6 +469,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -464,6 +488,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": true,
   "kind": "rigorous",
   "min_months": 240,
@@ -484,6 +509,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": true,
   "kind": "unspecified",
   "min_months": null,
@@ -504,6 +530,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": true,
   "kind": "unspecified",
   "min_months": null,
@@ -522,6 +549,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -542,6 +570,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -560,6 +589,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 12,
@@ -578,6 +608,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -598,6 +629,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -618,6 +650,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 36,
@@ -636,6 +669,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 12,
@@ -654,6 +688,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -674,6 +709,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -694,6 +730,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -712,6 +749,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 84,
@@ -732,6 +770,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -750,6 +789,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -770,6 +810,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -790,6 +831,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -808,6 +850,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -826,6 +869,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -844,6 +888,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -862,6 +907,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -880,6 +926,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -898,6 +945,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -918,6 +966,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -938,6 +987,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -956,6 +1006,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -974,6 +1025,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -992,6 +1044,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1010,6 +1063,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 36,
@@ -1028,6 +1082,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -1046,6 +1101,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1064,6 +1120,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1082,6 +1139,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 84,
@@ -1100,6 +1158,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -1120,6 +1179,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -1140,6 +1200,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": true,
   "kind": "unspecified",
   "min_months": null,
@@ -1158,6 +1219,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 60,
@@ -1176,6 +1238,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1196,6 +1259,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1216,6 +1280,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -1234,6 +1299,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1252,6 +1318,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1272,6 +1339,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": true,
   "kind": "unspecified",
   "min_months": null,
@@ -1292,6 +1360,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1310,6 +1379,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -1331,6 +1401,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 60,
@@ -1352,6 +1423,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 60,
@@ -1372,6 +1444,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 60,
@@ -1392,6 +1465,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 36,
@@ -1412,6 +1486,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 36,
@@ -1432,10 +1507,11 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 36,
-  "max_months": 36,
+  "max_months": 120,
   "fine": "mandatory",
   "fine_min": 100000,
   "fine_max": null,
@@ -1447,11 +1523,12 @@
   ],
   "text": "shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for ten years and shall also be liable to fine which shall not be less than one lakh rupees",
   "provision": "(7) If any person on behalf of a member of an organised crime syndicate is, or at any time has been in possession of movable or immovable property which he cannot satisfactorily account for, shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for ten years and shall also be liable to fine which shall not be less than one lakh rupees.",
-  "severity": 36
+  "severity": 120
  },
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 12,
@@ -1472,6 +1549,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -1493,6 +1571,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 60,
@@ -1514,6 +1593,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 60,
@@ -1534,6 +1614,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 60,
@@ -1554,6 +1635,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -1574,6 +1656,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": 36,
@@ -1594,6 +1677,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -1614,6 +1698,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1634,6 +1719,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1654,6 +1740,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": true,
   "kind": "rigorous",
   "min_months": 120,
@@ -1674,6 +1761,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1694,6 +1782,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1714,6 +1803,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 12,
@@ -1734,6 +1824,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1754,6 +1845,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1774,6 +1866,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1794,6 +1887,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1814,6 +1908,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1834,6 +1929,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 12,
@@ -1854,6 +1950,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1874,6 +1971,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1894,6 +1992,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1912,6 +2011,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "either",
   "min_months": 120,
@@ -1932,6 +2032,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 60,
@@ -1952,6 +2053,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1970,6 +2072,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -1990,6 +2093,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2010,6 +2114,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -2030,6 +2135,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2050,6 +2156,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2070,6 +2177,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2090,6 +2198,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2110,6 +2219,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2130,6 +2240,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2150,6 +2261,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2170,6 +2282,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2188,6 +2301,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2206,6 +2320,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2224,6 +2339,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2242,6 +2358,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2260,6 +2377,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -2278,6 +2396,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2298,6 +2417,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 120,
@@ -2317,11 +2437,12 @@
  },
  {
   "death": false,
-  "life": false,
+  "life": true,
+  "term_to_life": true,
   "life_natural": true,
   "kind": "unspecified",
   "min_months": 240,
-  "max_months": 240,
+  "max_months": null,
   "fine": "mandatory",
   "fine_min": null,
   "fine_max": null,
@@ -2338,6 +2459,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -2358,6 +2480,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -2378,6 +2501,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2398,6 +2522,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2418,6 +2543,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -2436,6 +2562,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -2454,6 +2581,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 84,
@@ -2474,6 +2602,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 120,
@@ -2494,6 +2623,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 120,
@@ -2514,6 +2644,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": true,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 168,
@@ -2534,6 +2665,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": true,
   "kind": "unspecified",
   "min_months": null,
@@ -2554,6 +2686,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": true,
   "kind": "unspecified",
   "min_months": null,
@@ -2574,6 +2707,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 60,
@@ -2594,6 +2728,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 36,
@@ -2614,6 +2749,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2632,6 +2768,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2650,6 +2787,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -2668,6 +2806,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2686,6 +2825,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2704,6 +2844,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2722,6 +2863,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2740,6 +2882,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -2758,6 +2901,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2776,6 +2920,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2794,6 +2939,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2812,6 +2958,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2830,6 +2977,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -2848,6 +2996,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2866,6 +3015,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2884,6 +3034,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2902,6 +3053,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2920,6 +3072,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2938,6 +3091,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2956,6 +3110,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -2974,6 +3129,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -2992,6 +3148,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3010,6 +3167,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3028,6 +3186,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3046,6 +3205,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3066,6 +3226,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3084,6 +3245,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3102,6 +3264,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3120,6 +3283,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3138,6 +3302,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3156,6 +3321,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3174,6 +3340,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3192,6 +3359,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3210,6 +3378,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3230,6 +3399,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3250,6 +3420,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3268,6 +3439,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3286,6 +3458,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3304,6 +3477,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3325,6 +3499,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3343,6 +3518,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3361,6 +3537,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3381,6 +3558,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3401,6 +3579,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3421,6 +3600,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3441,6 +3621,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3462,6 +3643,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3482,6 +3664,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3502,6 +3685,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3522,6 +3706,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3542,6 +3727,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3562,6 +3748,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3582,6 +3769,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3600,6 +3788,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3620,6 +3809,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3640,6 +3830,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -3660,6 +3851,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3680,6 +3872,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3700,6 +3893,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3720,6 +3914,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -3741,6 +3936,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -3761,6 +3957,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -3782,6 +3979,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -3802,6 +4000,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -3820,6 +4019,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 6,
@@ -3840,6 +4040,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -3858,6 +4059,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3876,6 +4078,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -3894,6 +4097,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -3912,6 +4116,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 6,
@@ -3930,6 +4135,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -3948,6 +4154,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -3968,6 +4175,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -3988,6 +4196,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4008,6 +4217,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4028,6 +4238,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -4046,6 +4257,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4066,6 +4278,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4086,6 +4299,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4106,6 +4320,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4124,6 +4339,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4142,6 +4358,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4160,6 +4377,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4178,6 +4396,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4198,6 +4417,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4216,6 +4436,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4234,6 +4455,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4252,6 +4474,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4270,6 +4493,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4290,6 +4514,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4310,6 +4535,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4330,6 +4556,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4350,6 +4577,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4368,6 +4596,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4386,6 +4615,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -4404,6 +4634,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4424,6 +4655,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4444,6 +4676,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -4464,6 +4697,7 @@
  {
   "death": true,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -4484,6 +4718,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -4502,6 +4737,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4522,6 +4758,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -4542,6 +4779,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -4560,6 +4798,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -4578,6 +4817,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -4596,6 +4836,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -4614,6 +4855,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -4632,6 +4874,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4652,6 +4895,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4672,6 +4916,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -4692,6 +4937,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4710,6 +4956,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4728,6 +4975,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4746,6 +4994,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4764,6 +5013,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4782,6 +5032,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4800,6 +5051,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4818,6 +5070,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4836,6 +5089,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4854,6 +5108,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4874,6 +5129,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4894,6 +5150,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4914,6 +5171,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4934,6 +5192,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -4954,6 +5213,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4974,6 +5234,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -4994,6 +5255,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -5014,6 +5276,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5034,6 +5297,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5054,6 +5318,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -5074,6 +5339,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5092,6 +5358,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -5110,6 +5377,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5130,6 +5398,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5150,6 +5419,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -5170,6 +5440,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -5188,6 +5459,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5206,6 +5478,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5224,6 +5497,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5242,6 +5516,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5260,6 +5535,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -5278,6 +5554,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -5296,6 +5573,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -5314,6 +5592,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5332,6 +5611,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5352,6 +5632,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5372,6 +5653,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5392,6 +5674,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5412,6 +5695,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5432,6 +5716,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -5450,6 +5735,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5468,6 +5754,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -5486,6 +5773,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -5504,6 +5792,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5522,6 +5811,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5540,6 +5830,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5558,6 +5849,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5576,6 +5868,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5594,6 +5887,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5612,6 +5906,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5630,6 +5925,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5648,6 +5944,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5666,6 +5963,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5684,6 +5982,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5702,6 +6001,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -5720,6 +6020,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5738,6 +6039,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5756,6 +6058,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5774,6 +6077,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5792,6 +6096,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -5810,6 +6115,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5828,6 +6134,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5846,6 +6153,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5864,6 +6172,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5882,6 +6191,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5900,6 +6210,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5918,6 +6229,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -5936,6 +6248,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -5954,6 +6267,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5975,6 +6289,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -5993,6 +6308,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6013,6 +6329,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6033,6 +6350,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -6053,6 +6371,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6071,6 +6390,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6089,6 +6409,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6107,6 +6428,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6125,6 +6447,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6143,6 +6466,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6163,6 +6487,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 12,
@@ -6183,6 +6508,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -6204,6 +6530,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6224,6 +6551,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6244,6 +6572,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6262,6 +6591,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6280,6 +6610,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6300,6 +6631,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6320,6 +6652,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6340,6 +6673,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6360,6 +6694,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6380,6 +6715,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6400,6 +6736,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6420,6 +6757,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6440,6 +6778,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6460,6 +6799,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6480,6 +6820,7 @@
  {
   "death": true,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": 120,
@@ -6500,6 +6841,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6520,6 +6862,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6540,6 +6883,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6560,42 +6904,45 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": 84,
-  "max_months": 84,
+  "max_months": null,
   "fine": "none",
   "fine_min": null,
   "fine_max": null,
   "community_service": false,
-  "relative": false,
+  "relative": true,
   "section": "311",
   "path": [],
   "text": "shall be punished shall not be less than seven years",
   "provision": "If, at the time of committing robbery or dacoity, the offender uses any deadly weapon, or causes grievous hurt to any person, or attempts to cause death or grievous hurt to any person, the imprisonment with which such offender shall be punished shall not be less than seven years.",
-  "severity": 84
+  "severity": 0
  },
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": 84,
-  "max_months": 84,
+  "max_months": null,
   "fine": "none",
   "fine_min": null,
   "fine_max": null,
   "community_service": false,
-  "relative": false,
+  "relative": true,
   "section": "312",
   "path": [],
   "text": "shall be punished shall not be less than seven years",
   "provision": "If, at the time of attempting to commit robbery or dacoity, the offender is armed with any deadly weapon, the imprisonment with which such offender shall be punished shall not be less than seven years.",
-  "severity": 84
+  "severity": 0
  },
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6614,6 +6961,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 6,
@@ -6632,6 +6980,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6650,6 +6999,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6670,6 +7020,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6690,6 +7041,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6710,6 +7062,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6730,6 +7083,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6750,6 +7104,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -6770,6 +7125,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6790,6 +7146,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6810,6 +7167,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6830,6 +7188,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6850,6 +7209,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6870,6 +7230,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6890,6 +7251,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": 6,
@@ -6908,6 +7270,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6926,6 +7289,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6944,6 +7308,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6962,6 +7327,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -6982,6 +7348,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7002,6 +7369,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7022,6 +7390,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7042,6 +7411,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7062,6 +7432,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7080,6 +7451,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7100,6 +7472,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7120,6 +7493,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7140,6 +7514,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7160,6 +7535,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7180,6 +7556,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7200,6 +7577,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7220,6 +7598,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7240,6 +7619,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7260,6 +7640,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7278,6 +7659,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7298,6 +7680,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7318,6 +7701,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7338,6 +7722,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7358,6 +7743,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7378,6 +7764,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7398,6 +7785,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7418,6 +7806,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7438,6 +7827,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7458,6 +7848,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7478,6 +7869,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "rigorous",
   "min_months": null,
@@ -7498,6 +7890,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7518,6 +7911,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7538,6 +7932,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7556,6 +7951,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7576,6 +7972,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7596,6 +7993,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7616,6 +8014,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7636,6 +8035,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7656,6 +8056,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7674,6 +8075,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7692,6 +8094,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7710,6 +8113,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -7730,6 +8134,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7750,6 +8155,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7770,6 +8176,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7790,6 +8197,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -7810,6 +8218,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7830,6 +8239,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7850,6 +8260,7 @@
  {
   "death": false,
   "life": true,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7868,6 +8279,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7886,6 +8298,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7906,6 +8319,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7924,6 +8338,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7944,6 +8359,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7964,6 +8380,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -7982,6 +8399,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -8002,6 +8420,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -8022,6 +8441,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "none",
   "min_months": null,
@@ -8042,6 +8462,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -8062,6 +8483,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -8082,6 +8504,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -8102,6 +8525,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -8120,6 +8544,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -8141,6 +8566,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -8161,6 +8587,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "unspecified",
   "min_months": null,
@@ -8181,6 +8608,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,
@@ -8199,6 +8627,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -8217,6 +8646,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -8237,6 +8667,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -8257,6 +8688,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "simple",
   "min_months": null,
@@ -8277,6 +8709,7 @@
  {
   "death": false,
   "life": false,
+  "term_to_life": false,
   "life_natural": false,
   "kind": "either",
   "min_months": null,

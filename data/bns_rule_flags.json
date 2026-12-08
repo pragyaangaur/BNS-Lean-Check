@@ -1,5 +1,13 @@
 [
  {
+  "check": "termHasMax",
+  "section": "310",
+  "path": [
+   "3"
+  ],
+  "text": "(3) If any one of five or more persons, who are conjointly committing dacoity, commits murder in so committing dacoity, every one of those persons shall be punished with death, or imprisonment for life, or rigorous imprisonment for a term which shall not be less than ten years, and shall also be liable to fine."
+ },
+ {
   "check": "minimumBinds",
   "section": "320",
   "path": [],
@@ -122,5 +130,25 @@
    "1"
   ],
   "text": "(4) Whoever commits the offence of criminal intimidation by an anonymous communication, or having taken precaution to conceal the name or abode of the person from whom the threat comes, shall be punished with imprisonment of either description for a term which may extend to two years, in addition to the punishment provided for the offence under sub-section (1)."
+ },
+ {
+  "check": "outside the grades of sections 249 and 259",
+  "section": "55",
+  "path": [],
+  "text": "Whoever abets the commission of an offence punishable with death or imprisonment for life, shall, if that offence be not committed in consequence of the abetment, and no express provision is made under this Sanhita for the punishment of such abetment, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; and if any act for which the abettor is liable in consequence of the abetment, and which causes hurt to any person, is done, the abettor shall be liable to imprisonment of either description for a term which may extend to fourteen years, and shall also be liable to fine."
+ },
+ {
+  "check": "outside the grades of sections 249 and 259",
+  "section": "99",
+  "path": [],
+  "text": "Whoever buys, hires or otherwise obtains possession of any child with intent that such child shall at any age be employed or used for the purpose of prostitution or illicit intercourse with any person or for any unlawful and immoral purpose, or knowing it to be likely that such child will at any age be employed or used for any such purpose, shall be punished with imprisonment of either description for a term which shall not be less than seven years but which may extend to fourteen years, and shall also be liable to fine."
+ },
+ {
+  "check": "outside the grades of sections 249 and 259",
+  "section": "331",
+  "path": [
+   "6"
+  ],
+  "text": "(6) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, having made preparation for causing hurt to any person or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt, or of assault, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to fourteen years, and shall also be liable to fine."
  }
 ]

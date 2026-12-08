@@ -59,6 +59,8 @@ structure Rule where
   fine : Fine
   fineMin : Option Nat
   fineMax : Option Nat
+  /-- The term "may extend to imprisonment for life". -/
+  termToLife : Bool
   communityService : Bool
   /-- The clause points to another punishment ("in the same manner as ...") instead of stating one. -/
   relative : Bool
@@ -72,11 +74,21 @@ def Rule.severity (r : Rule) : Nat :=
   else if r.life then 100000
   else r.maxMonths.getD 0
 
-/-- A stated minimum term is no longer than the stated maximum (or life). -/
+/-- A stated minimum term is no longer than the stated maximum term. -/
 def Rule.minLeMax (r : Rule) : Bool :=
-  match r.minMonths with
-  | none => true
-  | some m => decide (m ≤ r.severity)
+  match r.minMonths, r.maxMonths with
+  | some m, some x => decide (m ≤ x)
+  | _, _ => true
+
+/-- A term with a stated minimum also has an upper limit, either a number of months or
+imprisonment for life. Rules that only set a floor on another punishment are left out. -/
+def Rule.termHasMax (r : Rule) : Bool :=
+  r.relative || r.minMonths.isNone || r.maxMonths.isSome || r.termToLife
+
+/-- The rule states its own punishment and allows a term above ten years with neither death
+nor life, so it fits none of the grades in sections 249 and 259. -/
+def Rule.inTierGap (r : Rule) : Bool :=
+  !r.relative && !r.death && !r.life && !r.lifeNatural && decide (120 < r.maxMonths.getD 0)
 
 /-- A minimum fine is no larger than a maximum fine. -/
 def Rule.fineBounds (r : Rule) : Bool :=

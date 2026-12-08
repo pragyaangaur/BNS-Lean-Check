@@ -56,10 +56,14 @@ TERM = re.compile(r"(" + NUMWORD + r")\s*(years?|months?|days?)", re.I)
 CLAUSE = re.compile(r"(shall\s+(?:also\s+)?be\s+(?:punished|punishable)|be punished|be liable to a penalty)(.*?)(?=(?:;\s*and\s+(?:shall\s+)?be punished)|(?:\s+and\s+in\s+case\s+of\s+(?:a\s+)?second)|(?:\.\s|\.$)|$)", re.I | re.S)
 
 
+FLOOR = re.compile(r"the imprisonment with which such offender shall be punished shall not be less than", re.I)
+
+
 def parse_clause(c):
     low = c.lower()
     r = {"death": "death" in low,
-         "life": "imprisonment for life" in low,
+         "life": "imprisonment for life" in low or bool(re.search(r"extend\s+to\s+life", low)),
+         "term_to_life": bool(re.search(r"extend\s+to\s+(?:imprisonment\s+for\s+)?life", low)),
          "life_natural": "natural life" in low,
          "kind": "rigorous" if "rigorous imprisonment" in low else "simple" if "simple imprisonment" in low
          else "either" if "either description" in low else ("unspecified" if "imprisonment" in low else "none"),
@@ -74,14 +78,13 @@ def parse_clause(c):
         n = words_to_int(m.group(1))
         if n is not None:
             r["min_months"] = months(n, m.group(2))
-    for m in re.finditer(r"(?:may\s+extend\s+to|not\s+exceeding|for\s+a\s+term\s+of)\s+(" + NUMWORD + r")\s*(years?|months?|days?)", c, re.I):
+    for m in re.finditer(r"(?:may\s+extend\s+to|not\s+exceeding|for\s+a\s+term\s+of)\s+(?:imprisonment\s+for\s+)?(" + NUMWORD + r")\s*(years?|months?|days?)", c, re.I):
         n = words_to_int(m.group(1))
         if n is not None:
             v = months(n, m.group(2))
             r["max_months"] = max(r["max_months"] or 0, v)
-    if r["min_months"] is not None and r["max_months"] is None and not r["life"]:
-        # "not less than seven years" with no stated upper limit
-        r["max_months"] = r["min_months"]
+    # A minimum with no stated upper limit keeps max_months as None. Copying the minimum
+    # into the maximum would invent a limit that the statute does not state.
     pm = re.search(r"penalty\s+not\s+exceeding\s+(" + NUMWORD + r")\s*rupees", c, re.I)
     if pm:
         r["fine"], r["fine_max"], r["relative"] = "mandatory", words_to_int(pm.group(1)), False
@@ -122,6 +125,9 @@ def main():
             for m in CLAUSE.finditer(p["text"]):
                 text = (m.group(1) + m.group(2)).strip()
                 r = parse_clause(text)
+                if FLOOR.search(p["text"]):
+                    # Sections 311 and 312 set a floor on the punishment of another offence.
+                    r["relative"] = True
                 r.update({"section": s["num"], "path": p["path"], "text": text, "provision": p["text"]})
                 r["severity"] = severity(r)
                 rules.append(r)

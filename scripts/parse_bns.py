@@ -155,8 +155,15 @@ def parse(path):
     if os.path.exists(patches):
         for pt in json.load(open(patches)):
             sec = next(x for x in sections if x["num"] == pt["section"])
-            sec["blocks"].insert(0, pt["insert_before_first_provision"])
-            sec["patched"] = pt["why"]
+            if "insert_before_first_provision" in pt:
+                sec["blocks"].insert(0, pt["insert_before_first_provision"])
+            else:
+                # Replace consecutive blocks with the Gazette wording. Fail loudly if the
+                # source no longer has the expected blocks, so a stale patch is never applied.
+                old, new = pt["replace_blocks"], pt["with"]
+                i = next(k for k in range(len(sec["blocks"])) if sec["blocks"][k:k + len(old)] == old)
+                sec["blocks"][i:i + len(old)] = new
+            sec.setdefault("patched", []).append(pt["why"])
     for s in sections:
         s["provisions"] = build_tree(s)
         s["text"] = " ".join(s["blocks"])

@@ -232,15 +232,6 @@
    "ok": true
   },
   {
-   "section": "4",
-   "parent": [],
-   "kind": "sub",
-   "labels": [
-    "1"
-   ],
-   "ok": true
-  },
-  {
    "section": "5",
    "parent": [],
    "kind": "explanation",

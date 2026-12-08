@@ -130,8 +130,7 @@ def s4 : Sec := ⟨"4", "Punishments", "II",
   [⟨[], "text", "The punishments to which offenders are liable under the provisions of this Sanhita are"⟩,
     ⟨["a"], "clause", "(a) Death;"⟩,
     ⟨["b"], "clause", "(b) Imprisonment for life;"⟩,
-    ⟨["c"], "clause", "(c) Imprisonment, which is of two descriptions, namely:-"⟩,
-    ⟨["1"], "sub", "(1) Rigorous, that is, with hard labour; OR (2) Simple;"⟩,
+    ⟨["c"], "clause", "(c) Imprisonment, which is of two descriptions, namely:- (1) Rigorous, that is, with hard labour; (2) Simple;"⟩,
     ⟨["d"], "clause", "(d) Forfeiture of property;"⟩,
     ⟨["e"], "clause", "(e) Fine;"⟩,
     ⟨["f"], "clause", "(f) Community Service."⟩]⟩
@@ -522,8 +521,8 @@ def s59 : Sec := ⟨"59", "Public servant concealing design to commit offence wh
     ⟨["a"], "clause", "(a) if the offence be committed, be punished with imprisonment of any description provided for the offence, for a term which may extend to one-half of the longest term of such imprisonment, or with such fine as is provided for that offence, or with both; or"⟩,
     ⟨["b"], "clause", "(b) if the offence be punishable with death or imprisonment for life, with imprisonment of either description for a term which may extend to ten years; or"⟩,
     ⟨["c"], "clause", "(c) if the offence be not committed, shall be punished with imprisonment of any description provided for the offence for a term which may extend to one-fourth part of the longest term of such imprisonment or with such fine as is provided for the offence, or with both."⟩,
-    ⟨["c"], "text", "llustration."⟩,
-    ⟨["c"], "text", "A, an officer of police, being legally bound to give information of all designs to commit robbery which may come to his knowledge, and knowing that B designs to commit robbery, omits to give such information, with intent to so facilitate the commission of that offence. Here A has by an illegal omission concealed the existence of B's design, and is liable to punishment according to the provision of this section."⟩]⟩
+    ⟨["illustration"], "illustration", "Illustration."⟩,
+    ⟨["illustration"], "illustration", "A, an officer of police, being legally bound to give information of all designs to commit robbery which may come to his knowledge, and knowing that B designs to commit robbery, omits to give such information, with intent to so facilitate the commission of that offence. Here A has by an illegal omission concealed the existence of B's design, and is liable to punishment according to the provision of this section."⟩]⟩
 
 /-- Section 60. Concealing design to commit offence punishable with imprisonment -/
 def s60 : Sec := ⟨"60", "Concealing design to commit offence punishable with imprisonment", "IV",

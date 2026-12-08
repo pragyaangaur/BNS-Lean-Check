@@ -7,6 +7,7 @@ confirms both lists. Failures are also written to data/<mod>_rule_flags.json.
 
 Checks:
   minLeMax      the stated minimum term is not above the stated maximum
+  termHasMax    a term with a stated minimum also has an upper limit (a number or life)
   fineBounds    the minimum fine is not above the maximum fine
   minimumBinds  a mandatory minimum term is not undercut by a fine-alone alternative
   aggravation   a provision that builds on another offence ("commits the offence under
@@ -57,6 +58,7 @@ def main():
             f"  death := {lbool(r['death'])}\n  life := {lbool(r['life'])}\n  lifeNatural := {lbool(r['life_natural'])}\n"
             f"  imprisonment := {lstr(r['kind'])}\n  minMonths := {lopt(r['min_months'])}\n  maxMonths := {lopt(r['max_months'])}\n"
             f"  fine := .{r['fine']}\n  fineMin := {lopt(r['fine_min'])}\n  fineMax := {lopt(r['fine_max'])}\n"
+            f"  termToLife := {lbool(r['term_to_life'])}\n"
             f"  communityService := {lbool(r['community_service'])}\n  relative := {lbool(r['relative'])}\n  fineAlone := {lbool(fine_alone)}\n")
     out.append("set_option maxRecDepth 100000 in")
     out.append(f"def rules : List Rule := [{', '.join(names)}]\n")
@@ -69,12 +71,15 @@ def main():
            f"namespace IndiaCode.{mod}\n"]
 
     def minle(r):
-        sev = 100002 if r["death"] else 100001 if r["life_natural"] else 100000 if r["life"] else (r["max_months"] or 0)
-        return r["min_months"] is None or r["min_months"] <= sev
+        return r["min_months"] is None or r["max_months"] is None or r["min_months"] <= r["max_months"]
+
+    def hasmax(r):
+        return r["relative"] or r["min_months"] is None or r["max_months"] is not None or r["term_to_life"]
 
     for i, r in enumerate(R):
         for name, ok in (("minLeMax", minle(r)),
                          ("fineBounds", not (r["fine_min"] and r["fine_max"]) or r["fine_min"] <= r["fine_max"]),
+                         ("termHasMax", hasmax(r)),
                          ("minimumBinds", r["min_months"] is None or not r["fine_alone"])):
             chk.append(f"theorem r{i}_{name} : r{i}.{name} = {lbool(ok)} := by decide")
             if not ok:
@@ -142,6 +147,18 @@ def main():
                 if not ok:
                     flags.append({"check": "punishment points to a provision with no punishment", "section": s["num"],
                                   "path": prov["path"], "target": t["path"], "text": prov["text"]})
+    # Sections 249 and 259 grade a punishment by the punishment of the underlying offence:
+    # death, then life or a term up to ten years, then a term under ten years. An offence with
+    # a term above ten years and neither death nor life fits none of the grades.
+    gap = [i for i, r in enumerate(R) if not r["relative"] and not (r["death"] or r["life"] or r["life_natural"])
+           and (r["max_months"] or 0) > 120]
+    gl = "[" + ", ".join(f"({lstr(R[i]['section'])}, {lpath(R[i]['path'])})" for i in gap) + "]"
+    chk.append("set_option maxRecDepth 100000 in\n"
+               "/-- Rules that fall outside every grade of sections 249 and 259, by section and path. -/\n"
+               f"theorem tierGap : (rules.filter Rule.inTierGap).map (fun r => (r.section_, r.path)) = {gl} := by decide")
+    for i in gap:
+        flags.append({"check": "outside the grades of sections 249 and 259", "section": R[i]["section"],
+                      "path": R[i]["path"], "text": R[i]["provision"]})
     print("pointer checks", q)
     chk.append(f"end IndiaCode.{mod}\n")
     open(f"lean/IndiaCode/{mod}/Checks.lean", "w").write("\n".join(chk))

@@ -19,6 +19,7 @@ def r0 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -37,6 +38,7 @@ def r1 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -55,6 +57,7 @@ def r2 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -73,6 +76,7 @@ def r3 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -91,6 +95,7 @@ def r4 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -109,6 +114,7 @@ def r5 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -127,6 +133,7 @@ def r6 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -145,6 +152,7 @@ def r7 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -163,6 +171,7 @@ def r8 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -181,6 +190,7 @@ def r9 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -199,6 +209,7 @@ def r10 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -217,6 +228,7 @@ def r11 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -235,6 +247,7 @@ def r12 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -253,6 +266,7 @@ def r13 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -271,6 +285,7 @@ def r14 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -289,6 +304,7 @@ def r15 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -307,6 +323,7 @@ def r16 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -325,6 +342,7 @@ def r17 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -343,6 +361,7 @@ def r18 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -361,6 +380,7 @@ def r19 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -379,6 +399,7 @@ def r20 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -397,6 +418,7 @@ def r21 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -415,6 +437,7 @@ def r22 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -433,6 +456,7 @@ def r23 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -451,6 +475,7 @@ def r24 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -469,6 +494,7 @@ def r25 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -487,6 +513,7 @@ def r26 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -505,6 +532,7 @@ def r27 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -523,6 +551,7 @@ def r28 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -541,6 +570,7 @@ def r29 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -559,6 +589,7 @@ def r30 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -577,6 +608,7 @@ def r31 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -595,6 +627,7 @@ def r32 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -613,6 +646,7 @@ def r33 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -631,6 +665,7 @@ def r34 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -649,6 +684,7 @@ def r35 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -667,6 +703,7 @@ def r36 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -685,6 +722,7 @@ def r37 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -703,6 +741,7 @@ def r38 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -721,6 +760,7 @@ def r39 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -739,6 +779,7 @@ def r40 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -757,6 +798,7 @@ def r41 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -775,6 +817,7 @@ def r42 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -793,6 +836,7 @@ def r43 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -811,6 +855,7 @@ def r44 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -829,6 +874,7 @@ def r45 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -847,6 +893,7 @@ def r46 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -865,6 +912,7 @@ def r47 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -883,6 +931,7 @@ def r48 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -901,6 +950,7 @@ def r49 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -919,6 +969,7 @@ def r50 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -937,6 +988,7 @@ def r51 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -955,6 +1007,7 @@ def r52 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -973,6 +1026,7 @@ def r53 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -991,6 +1045,7 @@ def r54 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1009,6 +1064,7 @@ def r55 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1027,6 +1083,7 @@ def r56 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1045,6 +1102,7 @@ def r57 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1063,6 +1121,7 @@ def r58 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1081,6 +1140,7 @@ def r59 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1099,6 +1159,7 @@ def r60 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1117,6 +1178,7 @@ def r61 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1135,6 +1197,7 @@ def r62 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1153,6 +1216,7 @@ def r63 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1171,6 +1235,7 @@ def r64 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1189,6 +1254,7 @@ def r65 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1207,6 +1273,7 @@ def r66 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1225,6 +1292,7 @@ def r67 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1243,6 +1311,7 @@ def r68 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1261,6 +1330,7 @@ def r69 : Rule where
   fine := .mandatory
   fineMin := some 1000000
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1279,6 +1349,7 @@ def r70 : Rule where
   fine := .mandatory
   fineMin := some 500000
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1297,6 +1368,7 @@ def r71 : Rule where
   fine := .mandatory
   fineMin := some 500000
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1315,6 +1387,7 @@ def r72 : Rule where
   fine := .mandatory
   fineMin := some 500000
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1333,6 +1406,7 @@ def r73 : Rule where
   fine := .mandatory
   fineMin := some 500000
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1351,6 +1425,7 @@ def r74 : Rule where
   fine := .mandatory
   fineMin := some 200000
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1365,10 +1440,11 @@ def r75 : Rule where
   lifeNatural := false
   imprisonment := "unspecified"
   minMonths := some 36
-  maxMonths := some 36
+  maxMonths := some 120
   fine := .mandatory
   fineMin := some 100000
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1387,6 +1463,7 @@ def r76 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1405,6 +1482,7 @@ def r77 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1423,6 +1501,7 @@ def r78 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1441,6 +1520,7 @@ def r79 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1459,6 +1539,7 @@ def r80 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1477,6 +1558,7 @@ def r81 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1495,6 +1577,7 @@ def r82 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1513,6 +1596,7 @@ def r83 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1531,6 +1615,7 @@ def r84 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1549,6 +1634,7 @@ def r85 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1567,6 +1653,7 @@ def r86 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1585,6 +1672,7 @@ def r87 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1603,6 +1691,7 @@ def r88 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 20000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1621,6 +1710,7 @@ def r89 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1639,6 +1729,7 @@ def r90 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1657,6 +1748,7 @@ def r91 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1675,6 +1767,7 @@ def r92 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1693,6 +1786,7 @@ def r93 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1711,6 +1805,7 @@ def r94 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1729,6 +1824,7 @@ def r95 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1747,6 +1843,7 @@ def r96 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1765,6 +1862,7 @@ def r97 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1783,6 +1881,7 @@ def r98 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1801,6 +1900,7 @@ def r99 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -1819,6 +1919,7 @@ def r100 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1837,6 +1938,7 @@ def r101 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 2500
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1855,6 +1957,7 @@ def r102 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1873,6 +1976,7 @@ def r103 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1891,6 +1995,7 @@ def r104 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1909,6 +2014,7 @@ def r105 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1927,6 +2033,7 @@ def r106 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -1945,6 +2052,7 @@ def r107 : Rule where
   fine := .mandatory
   fineMin := some 10000
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1963,6 +2071,7 @@ def r108 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1981,6 +2090,7 @@ def r109 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -1999,6 +2109,7 @@ def r110 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2017,6 +2128,7 @@ def r111 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2035,6 +2147,7 @@ def r112 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 1000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2053,6 +2166,7 @@ def r113 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2071,6 +2185,7 @@ def r114 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2089,6 +2204,7 @@ def r115 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2107,6 +2223,7 @@ def r116 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2125,6 +2242,7 @@ def r117 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 1000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2143,6 +2261,7 @@ def r118 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2161,6 +2280,7 @@ def r119 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -2171,14 +2291,15 @@ def r120 : Rule where
   path := ["2"]
   text := "shall be punishable with imprisonment which shall not be less than twenty years, but which may extend to life which shall mean imprisonment for the remainder of that person's natural life, and with fine"
   death := false
-  life := false
+  life := true
   lifeNatural := true
   imprisonment := "unspecified"
   minMonths := some 240
-  maxMonths := some 240
+  maxMonths := none
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -2197,6 +2318,7 @@ def r121 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2215,6 +2337,7 @@ def r122 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2233,6 +2356,7 @@ def r123 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2251,6 +2375,7 @@ def r124 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2269,6 +2394,7 @@ def r125 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2287,6 +2413,7 @@ def r126 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -2305,6 +2432,7 @@ def r127 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2323,6 +2451,7 @@ def r128 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -2341,6 +2470,7 @@ def r129 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -2359,6 +2489,7 @@ def r130 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := true
   communityService := false
   relative := false
   fineAlone := false
@@ -2377,6 +2508,7 @@ def r131 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2395,6 +2527,7 @@ def r132 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2413,6 +2546,7 @@ def r133 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2431,6 +2565,7 @@ def r134 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2449,6 +2584,7 @@ def r135 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2467,6 +2603,7 @@ def r136 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2485,6 +2622,7 @@ def r137 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2503,6 +2641,7 @@ def r138 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2521,6 +2660,7 @@ def r139 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2539,6 +2679,7 @@ def r140 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2557,6 +2698,7 @@ def r141 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2575,6 +2717,7 @@ def r142 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2593,6 +2736,7 @@ def r143 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2611,6 +2755,7 @@ def r144 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2629,6 +2774,7 @@ def r145 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2647,6 +2793,7 @@ def r146 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2665,6 +2812,7 @@ def r147 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2683,6 +2831,7 @@ def r148 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2701,6 +2850,7 @@ def r149 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2719,6 +2869,7 @@ def r150 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2737,6 +2888,7 @@ def r151 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2755,6 +2907,7 @@ def r152 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2773,6 +2926,7 @@ def r153 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2791,6 +2945,7 @@ def r154 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2809,6 +2964,7 @@ def r155 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := some 3000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2827,6 +2983,7 @@ def r156 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2845,6 +3002,7 @@ def r157 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 2000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2863,6 +3021,7 @@ def r158 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2881,6 +3040,7 @@ def r159 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2899,6 +3059,7 @@ def r160 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -2917,6 +3078,7 @@ def r161 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2935,6 +3097,7 @@ def r162 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2953,6 +3116,7 @@ def r163 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2971,6 +3135,7 @@ def r164 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -2989,6 +3154,7 @@ def r165 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3007,6 +3173,7 @@ def r166 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3025,6 +3192,7 @@ def r167 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3043,6 +3211,7 @@ def r168 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 300
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3061,6 +3230,7 @@ def r169 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 600
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3079,6 +3249,7 @@ def r170 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3097,6 +3268,7 @@ def r171 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3115,6 +3287,7 @@ def r172 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3133,6 +3306,7 @@ def r173 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 200
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3151,6 +3325,7 @@ def r174 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3169,6 +3344,7 @@ def r175 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3187,6 +3363,7 @@ def r176 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3205,6 +3382,7 @@ def r177 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3223,6 +3401,7 @@ def r178 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3241,6 +3420,7 @@ def r179 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3259,6 +3439,7 @@ def r180 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -3277,6 +3458,7 @@ def r181 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -3295,6 +3477,7 @@ def r182 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3313,6 +3496,7 @@ def r183 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3331,6 +3515,7 @@ def r184 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3349,6 +3534,7 @@ def r185 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3367,6 +3553,7 @@ def r186 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3385,6 +3572,7 @@ def r187 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3403,6 +3591,7 @@ def r188 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3421,6 +3610,7 @@ def r189 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3439,6 +3629,7 @@ def r190 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3457,6 +3648,7 @@ def r191 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 1000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3475,6 +3667,7 @@ def r192 : Rule where
   fine := .optional
   fineMin := some 25000
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3493,6 +3686,7 @@ def r193 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3511,6 +3705,7 @@ def r194 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3529,6 +3724,7 @@ def r195 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3547,6 +3743,7 @@ def r196 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3565,6 +3762,7 @@ def r197 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3583,6 +3781,7 @@ def r198 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3601,6 +3800,7 @@ def r199 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3619,6 +3819,7 @@ def r200 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3637,6 +3838,7 @@ def r201 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3655,6 +3857,7 @@ def r202 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := true
   relative := false
   fineAlone := true
@@ -3673,6 +3876,7 @@ def r203 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3691,6 +3895,7 @@ def r204 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3709,6 +3914,7 @@ def r205 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3727,6 +3933,7 @@ def r206 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3745,6 +3952,7 @@ def r207 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3763,6 +3971,7 @@ def r208 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3781,6 +3990,7 @@ def r209 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3799,6 +4009,7 @@ def r210 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := true
   relative := false
   fineAlone := true
@@ -3817,6 +4028,7 @@ def r211 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3835,6 +4047,7 @@ def r212 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3853,6 +4066,7 @@ def r213 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3871,6 +4085,7 @@ def r214 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3889,6 +4104,7 @@ def r215 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3907,6 +4123,7 @@ def r216 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 3000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3925,6 +4142,7 @@ def r217 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -3943,6 +4161,7 @@ def r218 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3961,6 +4180,7 @@ def r219 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3979,6 +4199,7 @@ def r220 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -3997,6 +4218,7 @@ def r221 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 200
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4015,6 +4237,7 @@ def r222 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 2500
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4033,6 +4256,7 @@ def r223 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 2500
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4051,6 +4275,7 @@ def r224 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4069,6 +4294,7 @@ def r225 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 2500
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4087,6 +4313,7 @@ def r226 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4105,6 +4332,7 @@ def r227 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4123,6 +4351,7 @@ def r228 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4141,6 +4370,7 @@ def r229 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := true
   relative := false
   fineAlone := true
@@ -4159,6 +4389,7 @@ def r230 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4177,6 +4408,7 @@ def r231 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4195,6 +4427,7 @@ def r232 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := some 50000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4213,6 +4446,7 @@ def r233 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4231,6 +4465,7 @@ def r234 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -4249,6 +4484,7 @@ def r235 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4267,6 +4503,7 @@ def r236 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -4285,6 +4522,7 @@ def r237 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -4303,6 +4541,7 @@ def r238 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -4321,6 +4560,7 @@ def r239 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -4339,6 +4579,7 @@ def r240 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -4357,6 +4598,7 @@ def r241 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -4375,6 +4617,7 @@ def r242 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4393,6 +4636,7 @@ def r243 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4411,6 +4655,7 @@ def r244 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := true
@@ -4429,6 +4674,7 @@ def r245 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4447,6 +4693,7 @@ def r246 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4465,6 +4712,7 @@ def r247 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4483,6 +4731,7 @@ def r248 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4501,6 +4750,7 @@ def r249 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4519,6 +4769,7 @@ def r250 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4537,6 +4788,7 @@ def r251 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4555,6 +4807,7 @@ def r252 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4573,6 +4826,7 @@ def r253 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4591,6 +4845,7 @@ def r254 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 200000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4609,6 +4864,7 @@ def r255 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4627,6 +4883,7 @@ def r256 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4645,6 +4902,7 @@ def r257 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4663,6 +4921,7 @@ def r258 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := true
@@ -4681,6 +4940,7 @@ def r259 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4699,6 +4959,7 @@ def r260 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4717,6 +4978,7 @@ def r261 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := true
@@ -4735,6 +4997,7 @@ def r262 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4753,6 +5016,7 @@ def r263 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4771,6 +5035,7 @@ def r264 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := true
@@ -4789,6 +5054,7 @@ def r265 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4807,6 +5073,7 @@ def r266 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -4825,6 +5092,7 @@ def r267 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4843,6 +5111,7 @@ def r268 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4861,6 +5130,7 @@ def r269 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := true
@@ -4879,6 +5149,7 @@ def r270 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -4897,6 +5168,7 @@ def r271 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4915,6 +5187,7 @@ def r272 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4933,6 +5206,7 @@ def r273 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4951,6 +5225,7 @@ def r274 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -4969,6 +5244,7 @@ def r275 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -4987,6 +5263,7 @@ def r276 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -5005,6 +5282,7 @@ def r277 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5023,6 +5301,7 @@ def r278 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5041,6 +5320,7 @@ def r279 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5059,6 +5339,7 @@ def r280 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5077,6 +5358,7 @@ def r281 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5095,6 +5377,7 @@ def r282 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5113,6 +5396,7 @@ def r283 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5131,6 +5415,7 @@ def r284 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -5149,6 +5434,7 @@ def r285 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5167,6 +5453,7 @@ def r286 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -5185,6 +5472,7 @@ def r287 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5203,6 +5491,7 @@ def r288 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5221,6 +5510,7 @@ def r289 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5239,6 +5529,7 @@ def r290 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5257,6 +5548,7 @@ def r291 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5275,6 +5567,7 @@ def r292 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5293,6 +5586,7 @@ def r293 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5311,6 +5605,7 @@ def r294 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5329,6 +5624,7 @@ def r295 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5347,6 +5643,7 @@ def r296 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5365,6 +5662,7 @@ def r297 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5383,6 +5681,7 @@ def r298 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5401,6 +5700,7 @@ def r299 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 1000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5419,6 +5719,7 @@ def r300 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 1000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5437,6 +5738,7 @@ def r301 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 10000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5455,6 +5757,7 @@ def r302 : Rule where
   fine := .mandatory
   fineMin := some 10000
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5473,6 +5776,7 @@ def r303 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5491,6 +5795,7 @@ def r304 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5509,6 +5814,7 @@ def r305 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5527,6 +5833,7 @@ def r306 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 2000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5545,6 +5852,7 @@ def r307 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5563,6 +5871,7 @@ def r308 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5581,6 +5890,7 @@ def r309 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5599,6 +5909,7 @@ def r310 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5617,6 +5928,7 @@ def r311 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 1000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5635,6 +5947,7 @@ def r312 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5653,6 +5966,7 @@ def r313 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5671,6 +5985,7 @@ def r314 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := some 2000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5689,6 +6004,7 @@ def r315 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 1000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5707,6 +6023,7 @@ def r316 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5725,6 +6042,7 @@ def r317 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5743,6 +6061,7 @@ def r318 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5761,6 +6080,7 @@ def r319 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5779,6 +6099,7 @@ def r320 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5797,6 +6118,7 @@ def r321 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5815,6 +6137,7 @@ def r322 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5833,6 +6156,7 @@ def r323 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5851,6 +6175,7 @@ def r324 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5869,6 +6194,7 @@ def r325 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := true
   relative := false
   fineAlone := false
@@ -5887,6 +6213,7 @@ def r326 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5905,6 +6232,7 @@ def r327 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5923,6 +6251,7 @@ def r328 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5941,6 +6270,7 @@ def r329 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -5959,6 +6289,7 @@ def r330 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5977,6 +6308,7 @@ def r331 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -5995,6 +6327,7 @@ def r332 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6013,6 +6346,7 @@ def r333 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6031,6 +6365,7 @@ def r334 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6049,6 +6384,7 @@ def r335 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6067,6 +6403,7 @@ def r336 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6085,6 +6422,7 @@ def r337 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6103,6 +6441,7 @@ def r338 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6121,6 +6460,7 @@ def r339 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6139,6 +6479,7 @@ def r340 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6157,6 +6498,7 @@ def r341 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6175,6 +6517,7 @@ def r342 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6193,6 +6536,7 @@ def r343 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6207,12 +6551,13 @@ def r344 : Rule where
   lifeNatural := false
   imprisonment := "none"
   minMonths := some 84
-  maxMonths := some 84
+  maxMonths := none
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
-  relative := false
+  relative := true
   fineAlone := false
 
 /-- Section 312 -/
@@ -6225,12 +6570,13 @@ def r345 : Rule where
   lifeNatural := false
   imprisonment := "none"
   minMonths := some 84
-  maxMonths := some 84
+  maxMonths := none
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
-  relative := false
+  relative := true
   fineAlone := false
 
 /-- Section 313 -/
@@ -6247,6 +6593,7 @@ def r346 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6265,6 +6612,7 @@ def r347 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6283,6 +6631,7 @@ def r348 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6301,6 +6650,7 @@ def r349 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6319,6 +6669,7 @@ def r350 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6337,6 +6688,7 @@ def r351 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6355,6 +6707,7 @@ def r352 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6373,6 +6726,7 @@ def r353 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6391,6 +6745,7 @@ def r354 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6409,6 +6764,7 @@ def r355 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6427,6 +6783,7 @@ def r356 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6445,6 +6802,7 @@ def r357 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6463,6 +6821,7 @@ def r358 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6481,6 +6840,7 @@ def r359 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6499,6 +6859,7 @@ def r360 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6517,6 +6878,7 @@ def r361 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6535,6 +6897,7 @@ def r362 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6553,6 +6916,7 @@ def r363 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6571,6 +6935,7 @@ def r364 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6589,6 +6954,7 @@ def r365 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6607,6 +6973,7 @@ def r366 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6625,6 +6992,7 @@ def r367 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6643,6 +7011,7 @@ def r368 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6661,6 +7030,7 @@ def r369 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6679,6 +7049,7 @@ def r370 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6697,6 +7068,7 @@ def r371 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6715,6 +7087,7 @@ def r372 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6733,6 +7106,7 @@ def r373 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6751,6 +7125,7 @@ def r374 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6769,6 +7144,7 @@ def r375 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6787,6 +7163,7 @@ def r376 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6805,6 +7182,7 @@ def r377 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6823,6 +7201,7 @@ def r378 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6841,6 +7220,7 @@ def r379 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6859,6 +7239,7 @@ def r380 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6877,6 +7258,7 @@ def r381 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6895,6 +7277,7 @@ def r382 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -6913,6 +7296,7 @@ def r383 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6931,6 +7315,7 @@ def r384 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6949,6 +7334,7 @@ def r385 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6967,6 +7353,7 @@ def r386 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -6985,6 +7372,7 @@ def r387 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7003,6 +7391,7 @@ def r388 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7021,6 +7410,7 @@ def r389 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7039,6 +7429,7 @@ def r390 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7057,6 +7448,7 @@ def r391 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7075,6 +7467,7 @@ def r392 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7093,6 +7486,7 @@ def r393 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7111,6 +7505,7 @@ def r394 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7129,6 +7524,7 @@ def r395 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7147,6 +7543,7 @@ def r396 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7165,6 +7562,7 @@ def r397 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7183,6 +7581,7 @@ def r398 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7201,6 +7600,7 @@ def r399 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7219,6 +7619,7 @@ def r400 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7237,6 +7638,7 @@ def r401 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7255,6 +7657,7 @@ def r402 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7273,6 +7676,7 @@ def r403 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -7291,6 +7695,7 @@ def r404 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7309,6 +7714,7 @@ def r405 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7327,6 +7733,7 @@ def r406 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7345,6 +7752,7 @@ def r407 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -7363,6 +7771,7 @@ def r408 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7381,6 +7790,7 @@ def r409 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7399,6 +7809,7 @@ def r410 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7417,6 +7828,7 @@ def r411 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7435,6 +7847,7 @@ def r412 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7453,6 +7866,7 @@ def r413 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7471,6 +7885,7 @@ def r414 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7489,6 +7904,7 @@ def r415 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7507,6 +7923,7 @@ def r416 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7525,6 +7942,7 @@ def r417 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7543,6 +7961,7 @@ def r418 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7561,6 +7980,7 @@ def r419 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -7579,6 +7999,7 @@ def r420 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7597,6 +8018,7 @@ def r421 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7615,6 +8037,7 @@ def r422 : Rule where
   fine := .none
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := true
   fineAlone := false
@@ -7633,6 +8056,7 @@ def r423 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7651,6 +8075,7 @@ def r424 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7669,6 +8094,7 @@ def r425 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7687,6 +8113,7 @@ def r426 : Rule where
   fine := .mandatory
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := false
@@ -7705,6 +8132,7 @@ def r427 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7723,6 +8151,7 @@ def r428 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 1000
+  termToLife := false
   communityService := true
   relative := false
   fineAlone := true
@@ -7741,6 +8170,7 @@ def r429 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := true
   relative := false
   fineAlone := true
@@ -7759,6 +8189,7 @@ def r430 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7777,6 +8208,7 @@ def r431 : Rule where
   fine := .optional
   fineMin := none
   fineMax := none
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true
@@ -7795,6 +8227,7 @@ def r432 : Rule where
   fine := .optional
   fineMin := none
   fineMax := some 5000
+  termToLife := false
   communityService := false
   relative := false
   fineAlone := true

@@ -1510,6 +1510,9 @@
    "num": "4",
    "heading": "Punishments",
    "chapter": "II",
+   "patched": [
+    "Indian Kanoon doc 149679501 adds the word \"OR\" between the two descriptions of imprisonment and splits them out of clause (c), so they were read as sub-sections."
+   ],
    "provisions": [
     {
      "path": [],
@@ -1535,14 +1538,7 @@
       "c"
      ],
      "kind": "clause",
-     "text": "(c) Imprisonment, which is of two descriptions, namely:-"
-    },
-    {
-     "path": [
-      "1"
-     ],
-     "kind": "sub",
-     "text": "(1) Rigorous, that is, with hard labour; OR (2) Simple;"
+     "text": "(c) Imprisonment, which is of two descriptions, namely:- (1) Rigorous, that is, with hard labour; (2) Simple;"
     },
     {
      "path": [
@@ -1566,7 +1562,7 @@
      "text": "(f) Community Service."
     }
    ],
-   "text": "The punishments to which offenders are liable under the provisions of this Sanhita are (a) Death; (b) Imprisonment for life; (c) Imprisonment, which is of two descriptions, namely:- (1) Rigorous, that is, with hard labour; OR (2) Simple; (d) Forfeiture of property; (e) Fine; (f) Community Service.",
+   "text": "The punishments to which offenders are liable under the provisions of this Sanhita are (a) Death; (b) Imprisonment for life; (c) Imprisonment, which is of two descriptions, namely:- (1) Rigorous, that is, with hard labour; (2) Simple; (d) Forfeiture of property; (e) Fine; (f) Community Service.",
    "refs": []
   },
   {
@@ -3740,6 +3736,9 @@
    "num": "59",
    "heading": "Public servant concealing design to commit offence which it is his duty to prevent",
    "chapter": "IV",
+   "patched": [
+    "Indian Kanoon doc 149679501 drops the first letter of the Illustration heading, so the Illustration was read as part of clause (c)."
+   ],
    "provisions": [
     {
      "path": [],
@@ -3769,20 +3768,20 @@
     },
     {
      "path": [
-      "c"
+      "illustration"
      ],
-     "kind": "text",
-     "text": "llustration."
+     "kind": "illustration",
+     "text": "Illustration."
     },
     {
      "path": [
-      "c"
+      "illustration"
      ],
-     "kind": "text",
+     "kind": "illustration",
      "text": "A, an officer of police, being legally bound to give information of all designs to commit robbery which may come to his knowledge, and knowing that B designs to commit robbery, omits to give such information, with intent to so facilitate the commission of that offence. Here A has by an illegal omission concealed the existence of B's design, and is liable to punishment according to the provision of this section."
     }
    ],
-   "text": "Whoever, being a public servant, intending to facilitate or knowing it to be likely that he will thereby facilitate the commission of an offence which it is his duty as such public servant to prevent, voluntarily conceals, by any act or omission or by the use of encryption or any other information hiding tool, the existence of a design to commit such offence, or makes any representation which he knows to be false respecting such design shall, (a) if the offence be committed, be punished with imprisonment of any description provided for the offence, for a term which may extend to one-half of the longest term of such imprisonment, or with such fine as is provided for that offence, or with both; or (b) if the offence be punishable with death or imprisonment for life, with imprisonment of either description for a term which may extend to ten years; or (c) if the offence be not committed, shall be punished with imprisonment of any description provided for the offence for a term which may extend to one-fourth part of the longest term of such imprisonment or with such fine as is provided for the offence, or with both. llustration. A, an officer of police, being legally bound to give information of all designs to commit robbery which may come to his knowledge, and knowing that B designs to commit robbery, omits to give such information, with intent to so facilitate the commission of that offence. Here A has by an illegal omission concealed the existence of B's design, and is liable to punishment according to the provision of this section.",
+   "text": "Whoever, being a public servant, intending to facilitate or knowing it to be likely that he will thereby facilitate the commission of an offence which it is his duty as such public servant to prevent, voluntarily conceals, by any act or omission or by the use of encryption or any other information hiding tool, the existence of a design to commit such offence, or makes any representation which he knows to be false respecting such design shall, (a) if the offence be committed, be punished with imprisonment of any description provided for the offence, for a term which may extend to one-half of the longest term of such imprisonment, or with such fine as is provided for that offence, or with both; or (b) if the offence be punishable with death or imprisonment for life, with imprisonment of either description for a term which may extend to ten years; or (c) if the offence be not committed, shall be punished with imprisonment of any description provided for the offence for a term which may extend to one-fourth part of the longest term of such imprisonment or with such fine as is provided for the offence, or with both. Illustration. A, an officer of police, being legally bound to give information of all designs to commit robbery which may come to his knowledge, and knowing that B designs to commit robbery, omits to give such information, with intent to so facilitate the commission of that offence. Here A has by an illegal omission concealed the existence of B's design, and is liable to punishment according to the provision of this section.",
    "refs": []
   },
   {
@@ -10428,7 +10427,9 @@
    "num": "212",
    "heading": "Furnishing false information",
    "chapter": "XIII",
-   "patched": "Indian Kanoon doc 149679501 omits the opening words of section 212 and starts at clause (a).",
+   "patched": [
+    "Indian Kanoon doc 149679501 omits the opening words of section 212 and starts at clause (a)."
+   ],
    "provisions": [
     {
      "path": [],
