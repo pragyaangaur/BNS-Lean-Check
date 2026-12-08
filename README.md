@@ -1,5 +1,7 @@
 # BNS Lean Check
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24983275.svg)](https://doi.org/10.5281/zenodo.24983275)
+
 A formal model of the Bharatiya Nyaya Sanhita, 2023 (Act No. 45 of 2023), India's criminal code, in the Lean 4 proof assistant, and a machine-checked review of its text for drafting defects.
 
 The Sanhita replaced the Indian Penal Code, 1860 on 1 July 2024. Most of its sections carry over provisions of the Code under new numbers, and renumbering on that scale makes it easy for a cross-reference to point to the wrong provision. This repository turns the whole Act into objects a computer can check: every section with the exact text of each provision, every cross-reference, every defined term and every punishment clause. The Lean kernel then decides statements about them, such as "every provision cited in this list states a punishment".
@@ -38,7 +40,7 @@ Every cross-reference resolves, every aggravated offence allows at least the pun
 8. The proviso to section 303(2) has no grammatical subject and repeats "shall".
 9. Section 106(2) reads "of a term" where the rest of the Act reads "for a term", and "rash and negligent" where section 106(1) reads "rash or negligent".
 
-Findings 1 to 6 come from the machine checks, and findings 7 to 9 come from reading the text. The formal report on these findings, with the analysis, likely judicial reading and suggested amendment for each, is kept outside this repository.
+Findings 1 to 6 come from the machine checks, and findings 7 to 9 come from reading the text. The formal report on these findings, with the analysis, likely judicial reading and suggested amendment for each, is published on Zenodo as Gaur, P. (2026), *Drafting Defects in the Bharatiya Nyaya Sanhita, 2023*, https://doi.org/10.5281/zenodo.24983275. It is kept outside this repository.
 
 ## How it works
 
