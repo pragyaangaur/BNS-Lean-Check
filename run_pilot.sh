@@ -8,10 +8,22 @@ python3 -I scripts/gen_lean.py data/bns.json Bns
 python3 -I scripts/gen_rules.py data/bns.json data/bns_rules.json Bns
 python3 -I scripts/scan_structure.py data/bns.json Bns > /dev/null
 python3 -I scripts/gen_structure.py data/bns.json Bns
+python3 -I scripts/gen_defs.py data/bns.json Bns
 python3 -I scripts/write_text.py data/bns.json data/bns_text
 (cd lean && lake build)
+python3 -I scripts/check_axioms.py Bns
 # Compare with the official Gazette copy when it has been saved (see README.md).
 if [ -f sources/GazetteBNS2023.pdf ]; then
   pdftotext sources/GazetteBNS2023.pdf sources/GazetteBNS2023.txt
   python3 -I scripts/compare_gazette.py data/bns.json sources/GazetteBNS2023.txt data/bns_gazette_diff.json
+fi
+# Compare with the consolidated India Code copy when it has been saved.
+if [ -f sources/BNS_indiacode_2025-10-06.pdf ]; then
+  pdftotext sources/BNS_indiacode_2025-10-06.pdf sources/BNS_indiacode_2025-10-06.txt
+  python3 -I scripts/compare_gazette.py data/bns.json sources/BNS_indiacode_2025-10-06.txt data/bns_indiacode_diff.json
+fi
+# Check every quotation in the report against its source, then build the report.
+python3 -I scripts/verify_quotes.py docs/bns-findings.tex
+if command -v latexmk > /dev/null; then
+  (cd docs && latexmk -pdf -interaction=nonstopmode -halt-on-error bns-findings.tex > /dev/null && latexmk -c bns-findings.tex > /dev/null)
 fi

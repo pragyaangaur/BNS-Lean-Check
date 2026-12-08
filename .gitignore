@@ -11,3 +11,11 @@ lean/.lake/
 
 # Python
 __pycache__/
+
+# LaTeX build files (the PDF is kept)
+docs/*.aux
+docs/*.log
+docs/*.out
+docs/*.fls
+docs/*.fdb_latexmk
+docs/*.toc

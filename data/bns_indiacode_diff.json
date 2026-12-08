@@ -1,0 +1,187 @@
+{
+ "parsed_words": 60505,
+ "gazette_words": 69239,
+ "matched": 60469,
+ "spans": [
+  {
+   "op": "replace",
+   "parsed": "date",
+   "gazette": "date1",
+   "context": "sanhita 2023 2 it shall come into force on such"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "e",
+   "context": "for or may be used in a court or not"
+  },
+  {
+   "op": "delete",
+   "parsed": "k every person",
+   "gazette": "",
+   "context": "or to conduct an election or part of an election"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "in di ac",
+   "context": "singly or jointly with any other person commits that offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "the commands of the law a has committed no offence"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "in di ac",
+   "context": "with the knowledge that it was likely to cause harm"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "in incurring the risk of running down the boat c"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "power of judging for himself a has committed no offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "gives z a mortal wound a has committed no offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "good faith the child's benefit a has committed no offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "private defence which he would have if z were sane"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "so a is guilty of abetting b to commit murder"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "di ac",
+   "context": "that of the abettor or any guilty intention or knowledge"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "in",
+   "context": "be committed or not is guilty of abetting an offence"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "and he is therefore subject to the punishment of death"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "and is liable to the punishment provided for that offence"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustration",
+   "gazette": "ac",
+   "context": "india which would constitute an offence if committed in india"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "offence and is liable to the same punishment as b"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "child to put the poison into the food of y"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "distinct act and not a probable consequence of the burning"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "e",
+   "context": "the offence defined in this section and is punishable accordingly"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "ac od",
+   "context": "of imprisonment provided for that offence and also to fine"
+  },
+  {
+   "op": "delete",
+   "parsed": "illustrations",
+   "gazette": "",
+   "context": "commission of theft and therefore is guilty under this section"
+  },
+  {
+   "op": "replace",
+   "parsed": "currency notes",
+   "gazette": "currencynotes",
+   "context": "\"economic offence\" includes criminal breach of trust forgery counterfeiting of"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "in di",
+   "context": "person having for that purpose authority either express or implied"
+  },
+  {
+   "op": "replace",
+   "parsed": "illustrations",
+   "gazette": "di ac",
+   "context": "commits the act or to that person and others jointly"
+  },
+  {
+   "op": "replace",
+   "parsed": "house trespass",
+   "gazette": "housetrespass",
+   "context": "passage made by himself or by any abettor of the"
+  },
+  {
+   "op": "replace",
+   "parsed": "house trespass",
+   "gazette": "housetrespass",
+   "context": "a forces a passage by knocking z down and commits"
+  },
+  {
+   "op": "replace",
+   "parsed": "house trespass",
+   "gazette": "housetrespass",
+   "context": "beat him this is house breaking 1 whoever commits lurking"
+  },
+  {
+   "op": "replace",
+   "parsed": "c\"",
+   "gazette": "c \"",
+   "context": "my remaining property be equally divided between a b and"
+  }
+ ]
+}
