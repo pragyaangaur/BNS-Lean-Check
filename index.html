@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>I checked India's new criminal code in a proof checker, and it found nine drafting errors | Pragyaan Gaur</title>
+<meta name="description" content="The whole Bharatiya Nyaya Sanhita, 2023 in the Lean 4 proof checker. 2,278 statements decided by the kernel, and nine drafting errors, two of which change what the law says as written.">
+<meta name="author" content="Pragyaan Gaur">
+<link rel="canonical" href="https://pragyaangaur.dev/BNS-Lean-Check/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I checked India's new criminal code in a proof checker, and it found nine drafting errors">
+<meta property="og:description" content="The whole Bharatiya Nyaya Sanhita in Lean 4. 2,278 kernel-decided statements and nine drafting errors.">
+<meta property="og:url" content="https://pragyaangaur.dev/BNS-Lean-Check/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="https://pragyaangaur.dev/favicon.png">
+<style>
+@font-face { font-family: "Latin Modern"; font-weight: 400; font-display: swap; src: url("https://pragyaangaur.dev/assets/fonts/LM-regular.woff2") format("woff2"); }
+@font-face { font-family: "Latin Modern"; font-style: italic; font-weight: 400; font-display: swap; src: url("https://pragyaangaur.dev/assets/fonts/LM-italic.woff2") format("woff2"); }
+@font-face { font-family: "Latin Modern"; font-weight: 700; font-display: swap; src: url("https://pragyaangaur.dev/assets/fonts/LM-bold.woff2") format("woff2"); }
+:root { --bg: #fdfdfc; --ink: #111210; --muted: #4a4c46; --rule: #d9d9d3; --code: #f2f2ee; --link: #1f5fbf; --bad: #b3261e; --badbg: #fbeceb; --good: #1e7a3c; --goodbg: #e9f5ec; --def: #f3f1ea; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 20px/1.6 "Latin Modern", "CMU Serif", "Computer Modern", Georgia, serif; text-rendering: optimizeLegibility; hyphens: auto; }
+main { max-width: 860px; margin: 0 auto; padding: 56px 22px 80px; }
+h1 { font-size: 2.05em; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 1.3em; margin: 2em 0 0.5em; }
+p, li { margin: 0 0 1em; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+em { color: var(--muted); }
+code { font: 0.8em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code); padding: 0.12em 0.35em; border-radius: 4px; }
+pre { background: var(--code); padding: 16px 18px; border-radius: 8px; overflow-x: auto; line-height: 1.45; }
+pre code { background: none; padding: 0; font-size: 0.78em; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 1.5em 0; }
+.stat { border: 1px solid var(--rule); border-radius: 10px; padding: 12px; text-align: center; }
+.stat b { display: block; font-size: 1.5em; line-height: 1.2; }
+.stat span { font-size: 0.72em; color: var(--muted); }
+/* the reference tracer */
+.tracer { border: 1px solid var(--rule); border-radius: 12px; padding: 18px; margin: 1.5em 0; background: #fff; }
+.tabs, .modes { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.tabs button, .modes button { font: inherit; font-size: 0.75em; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--rule); background: var(--bg); cursor: pointer; color: var(--ink); }
+.tabs button[aria-pressed="true"], .modes button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.citer { font-size: 0.8em; background: var(--code); border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; }
+.citer mark { background: none; color: var(--bad); font-weight: 700; border-bottom: 2px solid var(--bad); }
+.citer.fixed mark { color: var(--good); border-color: var(--good); }
+.subs { display: grid; gap: 8px; }
+.sub { display: grid; grid-template-columns: 74px 1fr 96px; gap: 10px; align-items: start; border: 1px solid var(--rule); border-radius: 8px; padding: 8px 10px; font-size: 0.72em; line-height: 1.45; transition: background .25s, border-color .25s, opacity .25s; }
+.sub .num { font-weight: 700; }
+.sub .tag { font-size: 0.85em; text-align: right; color: var(--muted); }
+.sub.cited.def { background: var(--badbg); border-color: var(--bad); }
+.sub.cited.pun { background: var(--goodbg); border-color: var(--good); }
+.sub.missed { border-style: dashed; border-color: var(--bad); }
+.sub.dim { opacity: 0.45; }
+.verdict { margin-top: 14px; font-size: 0.8em; padding: 10px 14px; border-radius: 8px; }
+.verdict.bad { background: var(--badbg); color: var(--bad); }
+.verdict.good { background: var(--goodbg); color: var(--good); }
+table { width: 100%; border-collapse: collapse; font-size: 0.78em; margin: 1em 0; }
+th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--rule); }
+th { font-size: 0.9em; }
+footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85em; }
+@media (max-width: 600px) { body { font-size: 18px; } h1 { font-size: 1.7em; } .stats { grid-template-columns: repeat(2, 1fr); } .sub { grid-template-columns: 56px 1fr; } .sub .tag { grid-column: 2; text-align: left; } }
+</style>
+</head>
+<body>
+<main>
+<h1>I checked India's new criminal code in a proof checker, and it found nine drafting errors</h1>
+<p><em>December 2026. The full report is at <a href="https://doi.org/10.5281/zenodo.24983275">doi.org/10.5281/zenodo.24983275</a> and the code is at <a href="https://github.com/pragyaangaur/BNS-Lean-Check">github.com/pragyaangaur/BNS-Lean-Check</a>.</em></p>
+
+<p>The Bharatiya Nyaya Sanhita, 2023 replaced the Indian Penal Code on 1 July 2024. Most of its 358 sections are old IPC sections under new numbers. Renumbering on that scale is risky, because a section that cites another by number has to be updated every time the cited section moves. Each section can be correct on its own while the link between two of them is wrong, and that kind of error is very hard to see by reading.</p>
+
+<p>So I turned the whole Act into something a computer can check. Every provision, cross-reference, defined term and punishment went into Lean 4, a language for checking mathematical proofs. The Lean kernel then decided 2,278 statements about the Act, such as "every provision cited in this list states a punishment".</p>
+
+<div class="stats">
+<div class="stat"><b>358</b><span>sections</span></div>
+<div class="stat"><b>1,421</b><span>provisions, exact text</span></div>
+<div class="stat"><b>2,278</b><span>kernel-decided theorems</span></div>
+<div class="stat"><b>9</b><span>drafting errors</span></div>
+</div>
+
+<h2>Follow the reference yourself</h2>
+<p>Pick an error, then switch between the text as enacted and the one-line fix. Red boxes only define an offence. Green boxes state a punishment.</p>
+
+<div class="tracer" id="tracer">
+<div class="tabs" role="group" aria-label="Finding">
+<button data-case="robbery" aria-pressed="true">Sections 212, 240, 249 to 309</button>
+<button data-case="intim" aria-pressed="false">Section 351(4)</button>
+</div>
+<div class="modes" role="group" aria-label="Version">
+<button data-mode="enacted" aria-pressed="true">As enacted</button>
+<button data-mode="fixed" aria-pressed="false">With the fix</button>
+</div>
+<div class="citer" id="citer"></div>
+<div class="subs" id="subs"></div>
+<div class="verdict" id="verdict"></div>
+</div>
+
+<p>The Lean statement behind the first error is short. It searches all 433 punishment rules in the Act and checks that none of them sits in section 309(2):</p>
+<pre><code>/-- s.212.explanation1 takes its punishment from s.309.2. No rule exists there. -/
+theorem ptr18 : (rules.any (fun r =&gt; r.section_ == "309" &amp;&amp; r.path.take 1 == ["2"])) = false := by decide</code></pre>
+
+<h2>All nine</h2>
+<table>
+<thead><tr><th>#</th><th>Where</th><th>What is wrong</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>212, 240, 249</td><td>The lists of offences cite 309(2), (3) and (4). The IPC lists named robbery, attempted robbery and hurt in robbery, which are now 309(4), (5) and (6).</td></tr>
+<tr><td>2</td><td>351(4)</td><td>Adds two years to "the punishment provided for the offence under sub-section (1)", which states no punishment.</td></tr>
+<tr><td>3</td><td>111</td><td>"Organised crime syndicate" and "continuing unlawful activity" are defined through each other. The circle comes from Maharashtra's MCOCA.</td></tr>
+<tr><td>4</td><td>249, 259</td><td>The grades of offence skip offences punishable with more than ten years but not life or death.</td></tr>
+<tr><td>5</td><td>310(3)</td><td>A minimum of ten years with no maximum, the only such term in the Act.</td></tr>
+<tr><td>6</td><td>320</td><td>A six-month minimum next to "or with fine", so a fine alone avoids it. This may be intended.</td></tr>
+<tr><td>7</td><td>167</td><td>A stray "or".</td></tr>
+<tr><td>8</td><td>303(2)</td><td>The proviso has no subject and says "shall" twice.</td></tr>
+<tr><td>9</td><td>106</td><td>"Of a term" for "for a term", and "rash and negligent" where 106(1) says "rash or negligent".</td></tr>
+</tbody>
+</table>
+<p>Errors 1 and 2 change what the law says as written. Errors 3 to 6 are gaps that a court would probably fill by reading in the evident meaning, and errors 7 to 9 are slips of grammar. The report gives each one its text, its IPC predecessor, the likely reading by a court and a suggested amendment.</p>
+
+<h2>How sure is this</h2>
+<p>The text in the model agrees with the Gazette of India on 99.54 per cent of words in order, and with India Code on 99.94 per cent. The rest is page layout, and every differing span was read by hand. Every cross-reference was also read next to its target, and every quotation in the report is checked against the Gazette by a script. No proof uses <code>sorry</code> or any axiom beyond Lean's standard three.</p>
+<p>Lean can tell that a reference points to a provision with no punishment. It cannot tell what a court will do about it. That judgement is mine and is written out in the report, and a court may well read errors 1 and 2 the way Parliament meant them. Nothing has been sent to the government yet.</p>
+
+<footer>Pragyaan Gaur. Report: <a href="https://doi.org/10.5281/zenodo.24983275">Drafting Defects in the Bharatiya Nyaya Sanhita, 2023</a> (Zenodo, CC BY 4.0). Code: <a href="https://github.com/pragyaangaur/BNS-Lean-Check">BNS-Lean-Check</a> (MIT).</footer>
+</main>
+
+<script>
+const CASES = {
+  robbery: {
+    citer: { enacted: 'Explanation to section 212 (the same list is in 240 and 249): "the word "offence" include any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, <mark>sub-sections (2), (3) and (4) of section 309</mark>, ..."',
+             fixed: 'Explanation to section 212, with the fix: "... 103, 105, 307, <mark>sub-sections (4), (5) and (6) of section 309</mark>, ..."' },
+    cite: { enacted: ['2','3','4'], fixed: ['4','5','6'] },
+    subs: [
+      ['309(1)', 'In all robbery there is either theft or extortion.', 'def'],
+      ['309(2)', 'Theft is robbery if ... the offender ... causes or attempts to cause to any person death or hurt or wrongful restraint ...', 'def'],
+      ['309(3)', 'Extortion is robbery if the offender ... is in the presence of the person put in fear ...', 'def'],
+      ['309(4)', 'Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years ...', 'pun'],
+      ['309(5)', 'Whoever attempts to commit robbery shall be punished with rigorous imprisonment for a term which may extend to seven years ...', 'pun'],
+      ['309(6)', 'If any person, in committing or in attempting to commit robbery, voluntarily causes hurt ... imprisonment for life ...', 'pun'],
+    ],
+    verdict: { enacted: ['bad', 'Two of the three cited sub-sections only define robbery and punish nothing. Attempted robbery, 309(5), and hurt in robbery, 309(6), are not in the list at all, so read as written they drop out of sections 212, 240 and 249 for acts committed abroad.'],
+               fixed: ['good', 'All three cited sub-sections state a punishment, and the list again covers robbery, attempted robbery and hurt in robbery, as the IPC list did.'] }
+  },
+  intim: {
+    citer: { enacted: 'Section 351(4): "... shall be punished with imprisonment of either description for a term which may extend to two years, in addition to the punishment provided for the offence <mark>under sub-section (1)</mark>."',
+             fixed: 'Section 351(4), with the fix: "... in addition to the punishment provided for the offence <mark>under sub-section (2) or sub-section (3), as the case may be</mark>."' },
+    cite: { enacted: ['1'], fixed: ['2','3'] },
+    subs: [
+      ['351(1)', 'Whoever threatens another by any means, with any injury to his person, reputation or property ... commits criminal intimidation.', 'def'],
+      ['351(2)', 'Whoever commits the offence of criminal intimidation shall be punished with imprisonment ... which may extend to two years ...', 'pun'],
+      ['351(3)', 'Whoever commits the offence of criminal intimidation by threatening to cause death or grievous hurt ... seven years ...', 'pun'],
+      ['351(4)', 'Whoever commits the offence of criminal intimidation by an anonymous communication ... two years, in addition to ...', 'self'],
+    ],
+    verdict: { enacted: ['bad', 'Sub-section (1) defines criminal intimidation and states no punishment, so there is nothing for the two extra years to be added to.'],
+               fixed: ['good', 'The two extra years are added to the punishment in (2), or in (3) for the graver threats.'] }
+  }
+};
+let cur = 'robbery', mode = 'enacted';
+function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+function render(){
+  const c = CASES[cur], cited = c.cite[mode];
+  const citer = document.getElementById('citer');
+  citer.innerHTML = c.citer[mode]; citer.className = 'citer' + (mode === 'fixed' ? ' fixed' : '');
+  document.getElementById('subs').innerHTML = c.subs.map(([n, t, k]) => {
+    const sub = n.match(/\((\d+)\)/)[1], isCited = cited.includes(sub);
+    const missed = mode === 'enacted' && k === 'pun' && !isCited && cur === 'robbery';
+    const cls = ['sub', isCited ? 'cited ' + k : (missed ? 'missed' : 'dim')].join(' ');
+    const tag = k === 'def' ? 'defines' : k === 'pun' ? 'punishes' : 'the citing provision';
+    return `<div class="${cls}"><span class="num">${n}</span><span>${esc(t)}</span><span class="tag">${isCited ? 'cited, ' : (missed ? 'left out, ' : '')}${tag}</span></div>`;
+  }).join('');
+  const v = document.getElementById('verdict');
+  v.className = 'verdict ' + c.verdict[mode][0]; v.textContent = c.verdict[mode][1];
+}
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => { cur = b.dataset.case; document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+document.querySelectorAll('.modes button').forEach(b => b.onclick = () => { mode = b.dataset.mode; document.querySelectorAll('.modes button').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+render();
+</script>
+</body>
+</html>
